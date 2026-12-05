@@ -42,5 +42,7 @@ def governments(s: Session, code: str, today: dt.date) -> list[dict]:
         done = sum(p.status in (m.Status.DELIVERED, m.Status.PARTLY_DELIVERED) for p in ps)
         out.append({"id": t.id, "label": t.label, "party": t.party_id, "leader": t.leader.name if t.leader else None,
                     "start": t.sworn_in, "end": t.ended, "current": t.ended is None,
-                    "promises": len(ps), "delivered_pct": round(100 * done / len(ps)) if ps else None})
+                    "promises": len(ps), "delivered_pct": round(100 * done / len(ps)) if ps else None,
+                    "promise_list": [{"id": p.id, "title": p.title, "status": p.status.value}
+                                     for p in sorted(ps, key=lambda p: p.made_on)] if t.ended else []})
     return out

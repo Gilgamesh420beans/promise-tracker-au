@@ -4489,6 +4489,1788 @@
      "made_on": "2024-10-26"
     }
    ]
+  },
+  "fed-alp-introduce-medicare-universal-public-health-insurance": {
+   "id": "fed-alp-introduce-medicare-universal-public-health-insurance",
+   "title": "Introduce Medicare, universal public health insurance",
+   "jurisdiction": "FED",
+   "party": "alp",
+   "portfolio": "Health",
+   "topics": [
+    "health"
+   ],
+   "issues": [
+    "health"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "1983-03-05",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Delivered",
+   "board_column": "Delivered",
+   "outcome": null,
+   "delivered_on": "1984-02-01",
+   "last_change": "1984-02-01",
+   "days_overdue": 0,
+   "confidence": 68.5,
+   "confidence_band": "Moderate",
+   "needs_primary_source": true,
+   "tried_elsewhere": [],
+   "in_government": true,
+   "last_activity": "1984-02-01",
+   "inactive_days": 0,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://en.wikipedia.org/wiki/Medicare_(Australia)",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "1983-03-05",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "Delivered",
+     "outcome": null,
+     "date": "1984-02-01",
+     "reason": "Initial research: Medicare began on 1 February 1984.",
+     "approved_by": "initial research (sourced)",
+     "automatic": false,
+     "evidence_source_ids": [
+      278
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 278,
+     "title": "Medicare began on 1 February 1984.",
+     "url": "https://en.wikipedia.org/wiki/Medicare_(Australia)",
+     "publisher": "en.wikipedia.org",
+     "kind": "analysis",
+     "published_at": "1984-02-01",
+     "reliability": 68.5,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 75.0,
+       "I": 100.0,
+       "H": 70.0,
+       "C": 20.0,
+       "X": 25.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 68.5,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": null,
+     "label": null,
+     "government_claim": false,
+     "relation": null,
+     "ai_summary": "Medicare began on 1 February 1984.",
+     "ai_quote": null,
+     "figures": []
+    }
+   ],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
+  },
+  "fed-alp-by-1990-no-australian-child-will-be-living-in-poverty": {
+   "id": "fed-alp-by-1990-no-australian-child-will-be-living-in-poverty",
+   "title": "'By 1990, no Australian child will be living in poverty'",
+   "jurisdiction": "FED",
+   "party": "alp",
+   "portfolio": "Social services",
+   "topics": [
+    "social services"
+   ],
+   "issues": [
+    "social-services",
+    "cost-of-living"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "1987-06-23",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Broken",
+   "board_column": "Off track",
+   "outcome": null,
+   "delivered_on": null,
+   "last_change": "1990-12-31",
+   "days_overdue": 0,
+   "confidence": 68.5,
+   "confidence_band": "Moderate",
+   "needs_primary_source": true,
+   "tried_elsewhere": [],
+   "in_government": true,
+   "last_activity": "1990-12-31",
+   "inactive_days": 0,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://en.wikipedia.org/wiki/Bob_Hawke",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "1987-06-23",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "Broken",
+     "outcome": null,
+     "date": "1990-12-31",
+     "reason": "Initial research: Family payments rose and child poverty fell, but it was not eliminated by 1990; Hawke later said he regretted the wording.",
+     "approved_by": "initial research (sourced)",
+     "automatic": false,
+     "evidence_source_ids": [
+      279
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 279,
+     "title": "Family payments rose and child poverty fell, but it was not eliminated by 1990; Hawke later said he regretted the wording.",
+     "url": "https://en.wikipedia.org/wiki/Bob_Hawke",
+     "publisher": "en.wikipedia.org",
+     "kind": "analysis",
+     "published_at": "1990-12-31",
+     "reliability": 68.5,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 75.0,
+       "I": 100.0,
+       "H": 70.0,
+       "C": 20.0,
+       "X": 25.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 68.5,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": null,
+     "label": null,
+     "government_claim": false,
+     "relation": null,
+     "ai_summary": "Family payments rose and child poverty fell, but it was not eliminated by 1990; Hawke later said he regretted the wording.",
+     "ai_quote": null,
+     "figures": []
+    }
+   ],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
+  },
+  "fed-alp-two-stage-income-tax-cuts-legislated-before-the-election-l-a": {
+   "id": "fed-alp-two-stage-income-tax-cuts-legislated-before-the-election-l-a",
+   "title": "Two-stage income tax cuts, legislated before the election ('L-A-W law')",
+   "jurisdiction": "FED",
+   "party": "alp",
+   "portfolio": "Tax",
+   "topics": [
+    "tax"
+   ],
+   "issues": [
+    "budget-tax"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "1993-03-13",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Partly delivered",
+   "board_column": "Partly delivered",
+   "outcome": null,
+   "delivered_on": "1995-05-09",
+   "last_change": "1995-05-09",
+   "days_overdue": 0,
+   "confidence": 68.5,
+   "confidence_band": "Moderate",
+   "needs_primary_source": false,
+   "tried_elsewhere": [],
+   "in_government": true,
+   "last_activity": "1995-05-09",
+   "inactive_days": 0,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://en.wikipedia.org/wiki/L-A-W_tax_cuts",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "1993-03-13",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "Partly delivered",
+     "outcome": null,
+     "date": "1995-05-09",
+     "reason": "Initial research: The first stage took effect in 1994; the second stage was replaced by superannuation contributions in the 1995 Budget.",
+     "approved_by": "initial research (sourced)",
+     "automatic": false,
+     "evidence_source_ids": [
+      280
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 280,
+     "title": "The first stage took effect in 1994; the second stage was replaced by superannuation contributions in the 1995 Budget.",
+     "url": "https://en.wikipedia.org/wiki/L-A-W_tax_cuts",
+     "publisher": "en.wikipedia.org",
+     "kind": "analysis",
+     "published_at": "1995-05-09",
+     "reliability": 68.5,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 75.0,
+       "I": 100.0,
+       "H": 70.0,
+       "C": 20.0,
+       "X": 25.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 68.5,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": null,
+     "label": null,
+     "government_claim": false,
+     "relation": null,
+     "ai_summary": "The first stage took effect in 1994; the second stage was replaced by superannuation contributions in the 1995 Budget.",
+     "ai_quote": null,
+     "figures": []
+    }
+   ],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
+  },
+  "fed-lib-sell-one-third-of-telstra": {
+   "id": "fed-lib-sell-one-third-of-telstra",
+   "title": "Sell one-third of Telstra",
+   "jurisdiction": "FED",
+   "party": "lib",
+   "portfolio": "Communications",
+   "topics": [
+    "communications"
+   ],
+   "issues": [
+    "budget-tax",
+    "transport"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "1996-03-02",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Delivered",
+   "board_column": "Delivered",
+   "outcome": null,
+   "delivered_on": "1997-11-17",
+   "last_change": "1997-11-17",
+   "days_overdue": 0,
+   "confidence": 68.5,
+   "confidence_band": "Moderate",
+   "needs_primary_source": true,
+   "tried_elsewhere": [],
+   "in_government": true,
+   "last_activity": "1997-11-17",
+   "inactive_days": 0,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://en.wikipedia.org/wiki/Telstra",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "1996-03-02",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "Delivered",
+     "outcome": null,
+     "date": "1997-11-17",
+     "reason": "Initial research: The first one-third (T1) share offer was floated in November 1997.",
+     "approved_by": "initial research (sourced)",
+     "automatic": false,
+     "evidence_source_ids": [
+      281
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 281,
+     "title": "The first one-third (T1) share offer was floated in November 1997.",
+     "url": "https://en.wikipedia.org/wiki/Telstra",
+     "publisher": "en.wikipedia.org",
+     "kind": "analysis",
+     "published_at": "1997-11-17",
+     "reliability": 68.5,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 75.0,
+       "I": 100.0,
+       "H": 70.0,
+       "C": 20.0,
+       "X": 25.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 68.5,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": null,
+     "label": null,
+     "government_claim": false,
+     "relation": null,
+     "ai_summary": "The first one-third (T1) share offer was floated in November 1997.",
+     "ai_quote": null,
+     "figures": []
+    }
+   ],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
+  },
+  "fed-lib-introduce-a-goods-and-services-tax-with-income-tax-cuts": {
+   "id": "fed-lib-introduce-a-goods-and-services-tax-with-income-tax-cuts",
+   "title": "Introduce a goods and services tax with income tax cuts",
+   "jurisdiction": "FED",
+   "party": "lib",
+   "portfolio": "Tax",
+   "topics": [
+    "tax"
+   ],
+   "issues": [
+    "budget-tax"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "1998-10-03",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Delivered",
+   "board_column": "Delivered",
+   "outcome": null,
+   "delivered_on": "2000-07-01",
+   "last_change": "2000-07-01",
+   "days_overdue": 0,
+   "confidence": 68.5,
+   "confidence_band": "Moderate",
+   "needs_primary_source": true,
+   "tried_elsewhere": [],
+   "in_government": true,
+   "last_activity": "2000-07-01",
+   "inactive_days": 0,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://en.wikipedia.org/wiki/Goods_and_Services_Tax_(Australia)",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "1998-10-03",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "Delivered",
+     "outcome": null,
+     "date": "2000-07-01",
+     "reason": "Initial research: The GST started on 1 July 2000 (food was exempted in a deal with the Democrats).",
+     "approved_by": "initial research (sourced)",
+     "automatic": false,
+     "evidence_source_ids": [
+      282
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 282,
+     "title": "The GST started on 1 July 2000 (food was exempted in a deal with the Democrats).",
+     "url": "https://en.wikipedia.org/wiki/Goods_and_Services_Tax_(Australia)",
+     "publisher": "en.wikipedia.org",
+     "kind": "analysis",
+     "published_at": "2000-07-01",
+     "reliability": 68.5,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 75.0,
+       "I": 100.0,
+       "H": 70.0,
+       "C": 20.0,
+       "X": 25.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 68.5,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": null,
+     "label": null,
+     "government_claim": false,
+     "relation": null,
+     "ai_summary": "The GST started on 1 July 2000 (food was exempted in a deal with the Democrats).",
+     "ai_quote": null,
+     "figures": []
+    }
+   ],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
+  },
+  "fed-alp-ratify-the-kyoto-protocol": {
+   "id": "fed-alp-ratify-the-kyoto-protocol",
+   "title": "Ratify the Kyoto Protocol",
+   "jurisdiction": "FED",
+   "party": "alp",
+   "portfolio": "Climate",
+   "topics": [
+    "climate"
+   ],
+   "issues": [
+    "energy-climate",
+    "defence-foreign"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "2007-11-24",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Delivered",
+   "board_column": "Delivered",
+   "outcome": null,
+   "delivered_on": "2007-12-03",
+   "last_change": "2007-12-03",
+   "days_overdue": 0,
+   "confidence": 68.5,
+   "confidence_band": "Moderate",
+   "needs_primary_source": true,
+   "tried_elsewhere": [],
+   "in_government": true,
+   "last_activity": "2007-12-03",
+   "inactive_days": 0,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://en.wikipedia.org/wiki/Kevin_Rudd",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2007-11-24",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "Delivered",
+     "outcome": null,
+     "date": "2007-12-03",
+     "reason": "Initial research: Signed on the new government's first day in office.",
+     "approved_by": "initial research (sourced)",
+     "automatic": false,
+     "evidence_source_ids": [
+      283
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 283,
+     "title": "Signed on the new government's first day in office.",
+     "url": "https://en.wikipedia.org/wiki/Kevin_Rudd",
+     "publisher": "en.wikipedia.org",
+     "kind": "analysis",
+     "published_at": "2007-12-03",
+     "reliability": 68.5,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 75.0,
+       "I": 100.0,
+       "H": 70.0,
+       "C": 20.0,
+       "X": 25.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 68.5,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": null,
+     "label": null,
+     "government_claim": false,
+     "relation": null,
+     "ai_summary": "Signed on the new government's first day in office.",
+     "ai_quote": null,
+     "figures": []
+    }
+   ],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
+  },
+  "fed-alp-introduce-an-emissions-trading-scheme-by-2010": {
+   "id": "fed-alp-introduce-an-emissions-trading-scheme-by-2010",
+   "title": "Introduce an emissions trading scheme by 2010",
+   "jurisdiction": "FED",
+   "party": "alp",
+   "portfolio": "Climate",
+   "topics": [
+    "climate"
+   ],
+   "issues": [
+    "energy-climate"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "2007-11-24",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Cancelled",
+   "board_column": "Off track",
+   "outcome": null,
+   "delivered_on": null,
+   "last_change": "2010-04-27",
+   "days_overdue": 0,
+   "confidence": 68.5,
+   "confidence_band": "Moderate",
+   "needs_primary_source": false,
+   "tried_elsewhere": [],
+   "in_government": true,
+   "last_activity": "2010-04-27",
+   "inactive_days": 0,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://en.wikipedia.org/wiki/Carbon_Pollution_Reduction_Scheme",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2007-11-24",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "Cancelled",
+     "outcome": null,
+     "date": "2010-04-27",
+     "reason": "Initial research: The scheme was twice rejected by the Senate and shelved in April 2010.",
+     "approved_by": "initial research (sourced)",
+     "automatic": false,
+     "evidence_source_ids": [
+      284
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 284,
+     "title": "The scheme was twice rejected by the Senate and shelved in April 2010.",
+     "url": "https://en.wikipedia.org/wiki/Carbon_Pollution_Reduction_Scheme",
+     "publisher": "en.wikipedia.org",
+     "kind": "analysis",
+     "published_at": "2010-04-27",
+     "reliability": 68.5,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 75.0,
+       "I": 100.0,
+       "H": 70.0,
+       "C": 20.0,
+       "X": 25.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 68.5,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": null,
+     "label": null,
+     "government_claim": false,
+     "relation": null,
+     "ai_summary": "The scheme was twice rejected by the Senate and shelved in April 2010.",
+     "ai_quote": null,
+     "figures": []
+    }
+   ],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
+  },
+  "fed-alp-there-will-be-no-carbon-tax-under-the-government-i-lead": {
+   "id": "fed-alp-there-will-be-no-carbon-tax-under-the-government-i-lead",
+   "title": "'There will be no carbon tax under the government I lead'",
+   "jurisdiction": "FED",
+   "party": "alp",
+   "portfolio": "Climate",
+   "topics": [
+    "climate"
+   ],
+   "issues": [
+    "energy-climate"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "2010-08-16",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Broken",
+   "board_column": "Off track",
+   "outcome": null,
+   "delivered_on": null,
+   "last_change": "2012-07-01",
+   "days_overdue": 0,
+   "confidence": 68.5,
+   "confidence_band": "Moderate",
+   "needs_primary_source": true,
+   "tried_elsewhere": [],
+   "in_government": true,
+   "last_activity": "2012-07-01",
+   "inactive_days": 0,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://en.wikipedia.org/wiki/Carbon_pricing_in_Australia",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2010-08-16",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "Broken",
+     "outcome": null,
+     "date": "2012-07-01",
+     "reason": "Initial research: A fixed carbon price began on 1 July 2012, legislated with the Greens and independents after the 2010 election produced a hung parliament.",
+     "approved_by": "initial research (sourced)",
+     "automatic": false,
+     "evidence_source_ids": [
+      285
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 285,
+     "title": "A fixed carbon price began on 1 July 2012, legislated with the Greens and independents after the 2010 election produced a hung parliament.",
+     "url": "https://en.wikipedia.org/wiki/Carbon_pricing_in_Australia",
+     "publisher": "en.wikipedia.org",
+     "kind": "analysis",
+     "published_at": "2012-07-01",
+     "reliability": 68.5,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 75.0,
+       "I": 100.0,
+       "H": 70.0,
+       "C": 20.0,
+       "X": 25.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 68.5,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": null,
+     "label": null,
+     "government_claim": false,
+     "relation": null,
+     "ai_summary": "A fixed carbon price began on 1 July 2012, legislated with the Greens and independents after the 2010 election produced a hung parliament.",
+     "ai_quote": null,
+     "figures": []
+    }
+   ],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
+  },
+  "fed-lib-repeal-the-carbon-tax": {
+   "id": "fed-lib-repeal-the-carbon-tax",
+   "title": "Repeal the carbon tax",
+   "jurisdiction": "FED",
+   "party": "lib",
+   "portfolio": "Climate",
+   "topics": [
+    "climate"
+   ],
+   "issues": [
+    "energy-climate",
+    "cost-of-living"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "2013-09-07",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Delivered",
+   "board_column": "Delivered",
+   "outcome": null,
+   "delivered_on": "2014-07-17",
+   "last_change": "2014-07-17",
+   "days_overdue": 0,
+   "confidence": 68.5,
+   "confidence_band": "Moderate",
+   "needs_primary_source": true,
+   "tried_elsewhere": [],
+   "in_government": true,
+   "last_activity": "2013-09-18",
+   "inactive_days": 0,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://en.wikipedia.org/wiki/Carbon_pricing_in_Australia",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2013-09-07",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "Delivered",
+     "outcome": null,
+     "date": "2014-07-17",
+     "reason": "Initial research: Repeal passed the Senate on 17 July 2014.",
+     "approved_by": "initial research (sourced)",
+     "automatic": false,
+     "evidence_source_ids": [
+      285
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 285,
+     "title": "A fixed carbon price began on 1 July 2012, legislated with the Greens and independents after the 2010 election produced a hung parliament.",
+     "url": "https://en.wikipedia.org/wiki/Carbon_pricing_in_Australia",
+     "publisher": "en.wikipedia.org",
+     "kind": "analysis",
+     "published_at": "2012-07-01",
+     "reliability": 68.5,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 75.0,
+       "I": 100.0,
+       "H": 70.0,
+       "C": 20.0,
+       "X": 25.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 68.5,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": null,
+     "label": null,
+     "government_claim": false,
+     "relation": null,
+     "ai_summary": "Repeal passed the Senate on 17 July 2014.",
+     "ai_quote": null,
+     "figures": []
+    }
+   ],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
+  },
+  "fed-lib-repeal-the-mining-tax": {
+   "id": "fed-lib-repeal-the-mining-tax",
+   "title": "Repeal the mining tax",
+   "jurisdiction": "FED",
+   "party": "lib",
+   "portfolio": "Tax",
+   "topics": [
+    "tax"
+   ],
+   "issues": [
+    "budget-tax",
+    "jobs-economy"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "2013-09-07",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Delivered",
+   "board_column": "Delivered",
+   "outcome": null,
+   "delivered_on": "2014-09-02",
+   "last_change": "2014-09-02",
+   "days_overdue": 0,
+   "confidence": 68.5,
+   "confidence_band": "Moderate",
+   "needs_primary_source": true,
+   "tried_elsewhere": [],
+   "in_government": true,
+   "last_activity": "2014-09-02",
+   "inactive_days": 0,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://en.wikipedia.org/wiki/Mineral_Resources_Rent_Tax",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2013-09-07",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "Delivered",
+     "outcome": null,
+     "date": "2014-09-02",
+     "reason": "Initial research: Repeal passed in September 2014.",
+     "approved_by": "initial research (sourced)",
+     "automatic": false,
+     "evidence_source_ids": [
+      286
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 286,
+     "title": "Repeal passed in September 2014.",
+     "url": "https://en.wikipedia.org/wiki/Mineral_Resources_Rent_Tax",
+     "publisher": "en.wikipedia.org",
+     "kind": "analysis",
+     "published_at": "2014-09-02",
+     "reliability": 68.5,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 75.0,
+       "I": 100.0,
+       "H": 70.0,
+       "C": 20.0,
+       "X": 25.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 68.5,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": null,
+     "label": null,
+     "government_claim": false,
+     "relation": null,
+     "ai_summary": "Repeal passed in September 2014.",
+     "ai_quote": null,
+     "figures": []
+    }
+   ],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
+  },
+  "fed-lib-no-cuts-to-the-abc-or-sbs": {
+   "id": "fed-lib-no-cuts-to-the-abc-or-sbs",
+   "title": "No cuts to the ABC or SBS",
+   "jurisdiction": "FED",
+   "party": "lib",
+   "portfolio": "Communications",
+   "topics": [
+    "communications"
+   ],
+   "issues": [
+    "budget-tax"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "2013-09-06",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Broken",
+   "board_column": "Off track",
+   "outcome": null,
+   "delivered_on": null,
+   "last_change": "2014-11-19",
+   "days_overdue": 0,
+   "confidence": 68.5,
+   "confidence_band": "Moderate",
+   "needs_primary_source": true,
+   "tried_elsewhere": [],
+   "in_government": true,
+   "last_activity": "2014-11-19",
+   "inactive_days": 0,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://en.wikipedia.org/wiki/Abbott_government",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2013-09-06",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "Broken",
+     "outcome": null,
+     "date": "2014-11-19",
+     "reason": "Initial research: Funding cuts to both broadcasters were announced in November 2014.",
+     "approved_by": "initial research (sourced)",
+     "automatic": false,
+     "evidence_source_ids": [
+      287
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 287,
+     "title": "Funding cuts to both broadcasters were announced in November 2014.",
+     "url": "https://en.wikipedia.org/wiki/Abbott_government",
+     "publisher": "en.wikipedia.org",
+     "kind": "analysis",
+     "published_at": "2014-11-19",
+     "reliability": 68.5,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 75.0,
+       "I": 100.0,
+       "H": 70.0,
+       "C": 20.0,
+       "X": 25.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 68.5,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": null,
+     "label": null,
+     "government_claim": false,
+     "relation": null,
+     "ai_summary": "Funding cuts to both broadcasters were announced in November 2014.",
+     "ai_quote": null,
+     "figures": []
+    }
+   ],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
+  },
+  "fed-lib-hold-a-national-vote-on-same-sex-marriage-plebiscite": {
+   "id": "fed-lib-hold-a-national-vote-on-same-sex-marriage-plebiscite",
+   "title": "Hold a national vote on same-sex marriage (plebiscite)",
+   "jurisdiction": "FED",
+   "party": "lib",
+   "portfolio": "Social policy",
+   "topics": [
+    "social policy"
+   ],
+   "issues": [
+    "integrity"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "2016-07-02",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Partly delivered",
+   "board_column": "Partly delivered",
+   "outcome": null,
+   "delivered_on": "2017-12-08",
+   "last_change": "2017-12-08",
+   "days_overdue": 0,
+   "confidence": 68.5,
+   "confidence_band": "Moderate",
+   "needs_primary_source": false,
+   "tried_elsewhere": [],
+   "in_government": true,
+   "last_activity": "2017-12-08",
+   "inactive_days": 0,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://en.wikipedia.org/wiki/Australian_Marriage_Law_Postal_Survey",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2016-07-02",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "Partly delivered",
+     "outcome": null,
+     "date": "2017-12-08",
+     "reason": "Initial research: The Senate blocked the plebiscite; a voluntary postal survey was held instead and same-sex marriage was legislated in December 2017.",
+     "approved_by": "initial research (sourced)",
+     "automatic": false,
+     "evidence_source_ids": [
+      288
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 288,
+     "title": "The Senate blocked the plebiscite; a voluntary postal survey was held instead and same-sex marriage was legislated in December 2017.",
+     "url": "https://en.wikipedia.org/wiki/Australian_Marriage_Law_Postal_Survey",
+     "publisher": "en.wikipedia.org",
+     "kind": "analysis",
+     "published_at": "2017-12-08",
+     "reliability": 68.5,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 75.0,
+       "I": 100.0,
+       "H": 70.0,
+       "C": 20.0,
+       "X": 25.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 68.5,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": null,
+     "label": null,
+     "government_claim": false,
+     "relation": null,
+     "ai_summary": "The Senate blocked the plebiscite; a voluntary postal survey was held instead and same-sex marriage was legislated in December 2017.",
+     "ai_quote": null,
+     "figures": []
+    }
+   ],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
+  },
+  "fed-lib-cut-company-tax-to-25-for-all-businesses": {
+   "id": "fed-lib-cut-company-tax-to-25-for-all-businesses",
+   "title": "Cut company tax to 25% for all businesses",
+   "jurisdiction": "FED",
+   "party": "lib",
+   "portfolio": "Tax",
+   "topics": [
+    "tax"
+   ],
+   "issues": [
+    "budget-tax",
+    "jobs-economy"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "2016-07-02",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Partly delivered",
+   "board_column": "Partly delivered",
+   "outcome": null,
+   "delivered_on": "2018-08-22",
+   "last_change": "2018-08-22",
+   "days_overdue": 0,
+   "confidence": 68.5,
+   "confidence_band": "Moderate",
+   "needs_primary_source": false,
+   "tried_elsewhere": [],
+   "in_government": true,
+   "last_activity": "2018-08-22",
+   "inactive_days": 0,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://en.wikipedia.org/wiki/Turnbull_government",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2016-07-02",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "Partly delivered",
+     "outcome": null,
+     "date": "2018-08-22",
+     "reason": "Initial research: Cuts for small and medium businesses were legislated; the cut for large businesses was abandoned after the Senate rejected it in 2018.",
+     "approved_by": "initial research (sourced)",
+     "automatic": false,
+     "evidence_source_ids": [
+      289
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 289,
+     "title": "Cuts for small and medium businesses were legislated; the cut for large businesses was abandoned after the Senate rejected it in 2018.",
+     "url": "https://en.wikipedia.org/wiki/Turnbull_government",
+     "publisher": "en.wikipedia.org",
+     "kind": "analysis",
+     "published_at": "2018-08-22",
+     "reliability": 68.5,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 75.0,
+       "I": 100.0,
+       "H": 70.0,
+       "C": 20.0,
+       "X": 25.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 68.5,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": null,
+     "label": null,
+     "government_claim": false,
+     "relation": null,
+     "ai_summary": "Cuts for small and medium businesses were legislated; the cut for large businesses was abandoned after the Senate rejected it in 2018.",
+     "ai_quote": null,
+     "figures": []
+    }
+   ],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
+  },
+  "fed-lib-set-up-a-commonwealth-integrity-commission": {
+   "id": "fed-lib-set-up-a-commonwealth-integrity-commission",
+   "title": "Set up a Commonwealth Integrity Commission",
+   "jurisdiction": "FED",
+   "party": "lib",
+   "portfolio": "Integrity",
+   "topics": [
+    "integrity"
+   ],
+   "issues": [
+    "integrity"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "2018-12-13",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Broken",
+   "board_column": "Off track",
+   "outcome": null,
+   "delivered_on": null,
+   "last_change": "2022-05-21",
+   "days_overdue": 0,
+   "confidence": 68.5,
+   "confidence_band": "Moderate",
+   "needs_primary_source": true,
+   "tried_elsewhere": [],
+   "in_government": true,
+   "last_activity": "2022-05-21",
+   "inactive_days": 0,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://en.wikipedia.org/wiki/National_Anti-Corruption_Commission",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2018-12-13",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "Broken",
+     "outcome": null,
+     "date": "2022-05-21",
+     "reason": "Initial research: A draft was released but no bill was introduced to Parliament before the 2022 election.",
+     "approved_by": "initial research (sourced)",
+     "automatic": false,
+     "evidence_source_ids": [
+      290
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 290,
+     "title": "A draft was released but no bill was introduced to Parliament before the 2022 election.",
+     "url": "https://en.wikipedia.org/wiki/National_Anti-Corruption_Commission",
+     "publisher": "en.wikipedia.org",
+     "kind": "analysis",
+     "published_at": "2022-05-21",
+     "reliability": 68.5,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 75.0,
+       "I": 100.0,
+       "H": 70.0,
+       "C": 20.0,
+       "X": 25.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 68.5,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": null,
+     "label": null,
+     "government_claim": false,
+     "relation": null,
+     "ai_summary": "A draft was released but no bill was introduced to Parliament before the 2022 election.",
+     "ai_quote": null,
+     "figures": []
+    }
+   ],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
+  },
+  "fed-lib-return-the-budget-to-surplus-in-2019-20": {
+   "id": "fed-lib-return-the-budget-to-surplus-in-2019-20",
+   "title": "Return the Budget to surplus in 2019-20",
+   "jurisdiction": "FED",
+   "party": "lib",
+   "portfolio": "Budget",
+   "topics": [
+    "budget"
+   ],
+   "issues": [
+    "budget-tax"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "2019-05-18",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Broken",
+   "board_column": "Off track",
+   "outcome": null,
+   "delivered_on": null,
+   "last_change": "2020-07-23",
+   "days_overdue": 0,
+   "confidence": 68.5,
+   "confidence_band": "Moderate",
+   "needs_primary_source": true,
+   "tried_elsewhere": [],
+   "in_government": true,
+   "last_activity": "2020-07-23",
+   "inactive_days": 0,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://en.wikipedia.org/wiki/Morrison_government",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2019-05-18",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "Broken",
+     "outcome": null,
+     "date": "2020-07-23",
+     "reason": "Initial research: The Budget went into deep deficit as the COVID-19 pandemic hit.",
+     "approved_by": "initial research (sourced)",
+     "automatic": false,
+     "evidence_source_ids": [
+      291
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 291,
+     "title": "The Budget went into deep deficit as the COVID-19 pandemic hit.",
+     "url": "https://en.wikipedia.org/wiki/Morrison_government",
+     "publisher": "en.wikipedia.org",
+     "kind": "analysis",
+     "published_at": "2020-07-23",
+     "reliability": 68.5,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 75.0,
+       "I": 100.0,
+       "H": 70.0,
+       "C": 20.0,
+       "X": 25.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 68.5,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": null,
+     "label": null,
+     "government_claim": false,
+     "relation": null,
+     "ai_summary": "The Budget went into deep deficit as the COVID-19 pandemic hit.",
+     "ai_quote": null,
+     "figures": []
+    }
+   ],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
+  },
+  "fed-alp-legislate-a-national-anti-corruption-commission-by-the-end-o": {
+   "id": "fed-alp-legislate-a-national-anti-corruption-commission-by-the-end-o",
+   "title": "Legislate a National Anti-Corruption Commission by the end of 2022",
+   "jurisdiction": "FED",
+   "party": "alp",
+   "portfolio": "Integrity",
+   "topics": [
+    "integrity"
+   ],
+   "issues": [
+    "integrity"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "2022-05-21",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Delivered",
+   "board_column": "Delivered",
+   "outcome": null,
+   "delivered_on": "2022-11-30",
+   "last_change": "2022-11-30",
+   "days_overdue": 0,
+   "confidence": 68.5,
+   "confidence_band": "Moderate",
+   "needs_primary_source": true,
+   "tried_elsewhere": [],
+   "in_government": true,
+   "last_activity": "2022-05-23",
+   "inactive_days": 0,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://en.wikipedia.org/wiki/National_Anti-Corruption_Commission",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2022-05-21",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "Delivered",
+     "outcome": null,
+     "date": "2022-11-30",
+     "reason": "Initial research: Legislation passed in November 2022; the commission began on 1 July 2023.",
+     "approved_by": "initial research (sourced)",
+     "automatic": false,
+     "evidence_source_ids": [
+      290
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 290,
+     "title": "A draft was released but no bill was introduced to Parliament before the 2022 election.",
+     "url": "https://en.wikipedia.org/wiki/National_Anti-Corruption_Commission",
+     "publisher": "en.wikipedia.org",
+     "kind": "analysis",
+     "published_at": "2022-05-21",
+     "reliability": 68.5,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 75.0,
+       "I": 100.0,
+       "H": 70.0,
+       "C": 20.0,
+       "X": 25.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 68.5,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": null,
+     "label": null,
+     "government_claim": false,
+     "relation": null,
+     "ai_summary": "Legislation passed in November 2022; the commission began on 1 July 2023.",
+     "ai_quote": null,
+     "figures": []
+    }
+   ],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
   }
  },
  "boards": {
@@ -6637,7 +8419,7 @@
      {
       "key": "2022-05-23",
       "label": "Albanese Labor Government (term 1)",
-      "x": 2022.3890410958904
+      "x": 2024.9153005464482
      },
      {
       "key": "2025-05-13",
@@ -6702,6 +8484,39 @@
     "zoom": "decade",
     "rows": [
      {
+      "id": "term-40",
+      "title": "Hawke Labor Government",
+      "start": 1983.1890410958904,
+      "party": "alp",
+      "leader": "Bob Hawke",
+      "end": 1991.9671232876713,
+      "status": "government",
+      "delivery_rate": 50,
+      "promises": 2
+     },
+     {
+      "id": "term-41",
+      "title": "Keating Labor Government",
+      "start": 1991.9671232876713,
+      "party": "alp",
+      "leader": "Paul Keating",
+      "end": 1996.191256830601,
+      "status": "government",
+      "delivery_rate": 100,
+      "promises": 1
+     },
+     {
+      "id": "term-42",
+      "title": "Howard Coalition Government (1996\u20132004)",
+      "start": 1996.191256830601,
+      "party": "lib",
+      "leader": "John Howard",
+      "end": 2004.8169398907103,
+      "status": "government",
+      "delivery_rate": 100,
+      "promises": 2
+     },
+     {
       "id": "term-13",
       "title": "Howard Coalition Government (4th term)",
       "start": 2004.8169398907103,
@@ -6720,8 +8535,8 @@
       "leader": "Kevin Rudd",
       "end": 2010.4767123287672,
       "status": "government",
-      "delivery_rate": null,
-      "promises": 0
+      "delivery_rate": 50,
+      "promises": 2
      },
      {
       "id": "term-15",
@@ -6731,8 +8546,8 @@
       "leader": "Julia Gillard",
       "end": 2013.4849315068493,
       "status": "government",
-      "delivery_rate": null,
-      "promises": 0
+      "delivery_rate": 0,
+      "promises": 1
      },
      {
       "id": "term-16",
@@ -6753,8 +8568,8 @@
       "leader": "Tony Abbott",
       "end": 2015.704109589041,
       "status": "government",
-      "delivery_rate": null,
-      "promises": 0
+      "delivery_rate": 67,
+      "promises": 3
      },
      {
       "id": "term-18",
@@ -6764,8 +8579,8 @@
       "leader": "Malcolm Turnbull",
       "end": 2018.6438356164383,
       "status": "government",
-      "delivery_rate": null,
-      "promises": 0
+      "delivery_rate": 100,
+      "promises": 2
      },
      {
       "id": "term-19",
@@ -6775,8 +8590,8 @@
       "leader": "Scott Morrison",
       "end": 2019.4054794520548,
       "status": "government",
-      "delivery_rate": null,
-      "promises": 0
+      "delivery_rate": 0,
+      "promises": 1
      },
      {
       "id": "term-11",
@@ -6786,8 +8601,8 @@
       "leader": "Scott Morrison",
       "end": 2022.3890410958904,
       "status": "government",
-      "delivery_rate": null,
-      "promises": 0
+      "delivery_rate": 0,
+      "promises": 1
      },
      {
       "id": "term-10",
@@ -6797,8 +8612,8 @@
       "leader": "Anthony Albanese",
       "end": 2025.3616438356164,
       "status": "government",
-      "delivery_rate": null,
-      "promises": 0
+      "delivery_rate": 100,
+      "promises": 1
      },
      {
       "id": "term-1",
@@ -6813,6 +8628,16 @@
      }
     ],
     "ticks": [
+     {
+      "key": "1980s",
+      "label": "1980s",
+      "x": 1980.0
+     },
+     {
+      "key": "1990s",
+      "label": "1990s",
+      "x": 1990.0
+     },
      {
       "key": "2000s",
       "label": "2000s",
@@ -7500,7 +9325,7 @@
      {
       "key": "2021-10-05",
       "label": "Perrottet Liberal\u2013National Government",
-      "x": 2021.7589041095891
+      "x": 2023.227397260274
      },
      {
       "key": "2023-03-28",
@@ -7582,6 +9407,105 @@
     "zoom": "decade",
     "rows": [
      {
+      "id": "term-43",
+      "title": "Wran Labor Government",
+      "start": 1976.3661202185792,
+      "party": "alp",
+      "leader": "Neville Wran",
+      "end": 1986.504109589041,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-44",
+      "title": "Unsworth Labor Government",
+      "start": 1986.504109589041,
+      "party": "alp",
+      "leader": "Barrie Unsworth",
+      "end": 1988.2295081967213,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-45",
+      "title": "Greiner Liberal\u2013National Government",
+      "start": 1988.2295081967213,
+      "party": "lib",
+      "leader": "Nick Greiner",
+      "end": 1992.4781420765028,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-46",
+      "title": "Fahey Liberal\u2013National Government",
+      "start": 1992.4781420765028,
+      "party": "lib",
+      "leader": "John Fahey",
+      "end": 1995.2547945205479,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-47",
+      "title": "Carr Labor Government",
+      "start": 1995.2547945205479,
+      "party": "alp",
+      "leader": "Bob Carr",
+      "end": 2005.5863013698631,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-48",
+      "title": "Iemma Labor Government",
+      "start": 2005.5863013698631,
+      "party": "alp",
+      "leader": "Morris Iemma",
+      "end": 2008.6775956284152,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-49",
+      "title": "Rees Labor Government",
+      "start": 2008.6775956284152,
+      "party": "alp",
+      "leader": "Nathan Rees",
+      "end": 2009.9232876712329,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-50",
+      "title": "Keneally Labor Government",
+      "start": 2009.9232876712329,
+      "party": "alp",
+      "leader": "Kristina Keneally",
+      "end": 2011.2356164383561,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-51",
+      "title": "O'Farrell Liberal\u2013National Government",
+      "start": 2011.2356164383561,
+      "party": "lib",
+      "leader": "Barry O'Farrell",
+      "end": 2014.3068493150686,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
       "id": "term-20",
       "title": "Baird Liberal\u2013National Government",
       "start": 2014.3068493150686,
@@ -7627,6 +9551,26 @@
      }
     ],
     "ticks": [
+     {
+      "key": "1970s",
+      "label": "1970s",
+      "x": 1970.0
+     },
+     {
+      "key": "1980s",
+      "label": "1980s",
+      "x": 1980.0
+     },
+     {
+      "key": "1990s",
+      "label": "1990s",
+      "x": 1990.0
+     },
+     {
+      "key": "2000s",
+      "label": "2000s",
+      "x": 2000.0
+     },
      {
       "key": "2010s",
       "label": "2010s",
@@ -8015,7 +9959,7 @@
      {
       "key": "2022-11-26",
       "label": "Andrews\u2013Allan\u2013Carroll Labor Government (2022\u201326 term)",
-      "x": 2022.9013698630138
+      "x": 2026.4136986301369
      },
      {
       "key": "2026-11-28",
@@ -8096,6 +10040,83 @@
     "zoom": "decade",
     "rows": [
      {
+      "id": "term-52",
+      "title": "Cain Labor Government",
+      "start": 1982.2657534246575,
+      "party": "alp",
+      "leader": "John Cain",
+      "end": 1990.6054794520549,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-53",
+      "title": "Kirner Labor Government",
+      "start": 1990.6054794520549,
+      "party": "alp",
+      "leader": "Joan Kirner",
+      "end": 1992.7622950819673,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-54",
+      "title": "Kennett Liberal\u2013National Government",
+      "start": 1992.7622950819673,
+      "party": "lib",
+      "leader": "Jeff Kennett",
+      "end": 1999.8,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-55",
+      "title": "Bracks Labor Government",
+      "start": 1999.8,
+      "party": "alp",
+      "leader": "Steve Bracks",
+      "end": 2007.5753424657535,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-56",
+      "title": "Brumby Labor Government",
+      "start": 2007.5753424657535,
+      "party": "alp",
+      "leader": "John Brumby",
+      "end": 2010.9178082191781,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-57",
+      "title": "Baillieu Liberal\u2013National Government",
+      "start": 2010.9178082191781,
+      "party": "lib",
+      "leader": "Ted Baillieu",
+      "end": 2013.1753424657534,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-58",
+      "title": "Napthine Liberal\u2013National Government",
+      "start": 2013.1753424657534,
+      "party": "lib",
+      "leader": "Denis Napthine",
+      "end": 2014.9232876712329,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
       "id": "term-23",
       "title": "Andrews Labor Government",
       "start": 2014.9232876712329,
@@ -8130,6 +10151,21 @@
      }
     ],
     "ticks": [
+     {
+      "key": "1980s",
+      "label": "1980s",
+      "x": 1980.0
+     },
+     {
+      "key": "1990s",
+      "label": "1990s",
+      "x": 1990.0
+     },
+     {
+      "key": "2000s",
+      "label": "2000s",
+      "x": 2000.0
+     },
      {
       "key": "2010s",
       "label": "2010s",
@@ -8663,7 +10699,7 @@
      {
       "key": "2023-12-15",
       "label": "Miles Labor Government",
-      "x": 2023.9534246575342
+      "x": 2024.8169398907103
      },
      {
       "key": "2024-10-28",
@@ -8744,6 +10780,94 @@
     "zoom": "decade",
     "rows": [
      {
+      "id": "term-59",
+      "title": "Bjelke-Petersen National Government",
+      "start": 1968.6010928961748,
+      "party": "nat",
+      "leader": "Joh Bjelke-Petersen",
+      "end": 1987.9150684931508,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-60",
+      "title": "Ahern National Government",
+      "start": 1987.9150684931508,
+      "party": "nat",
+      "leader": "Mike Ahern",
+      "end": 1989.731506849315,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-61",
+      "title": "Cooper National Government",
+      "start": 1989.731506849315,
+      "party": "nat",
+      "leader": "Russell Cooper",
+      "end": 1989.9315068493152,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-62",
+      "title": "Goss Labor Government",
+      "start": 1989.9315068493152,
+      "party": "alp",
+      "leader": "Wayne Goss",
+      "end": 1996.1338797814208,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-63",
+      "title": "Borbidge National\u2013Liberal Government",
+      "start": 1996.1338797814208,
+      "party": "nat",
+      "leader": "Rob Borbidge",
+      "end": 1998.482191780822,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-64",
+      "title": "Beattie Labor Government",
+      "start": 1998.482191780822,
+      "party": "alp",
+      "leader": "Peter Beattie",
+      "end": 2007.6986301369864,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-65",
+      "title": "Bligh Labor Government",
+      "start": 2007.6986301369864,
+      "party": "alp",
+      "leader": "Anna Bligh",
+      "end": 2012.2322404371585,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-66",
+      "title": "Newman LNP Government",
+      "start": 2012.2322404371585,
+      "party": "lnp",
+      "leader": "Campbell Newman",
+      "end": 2015.1205479452055,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
       "id": "term-24",
       "title": "Palaszczuk Labor Government",
       "start": 2015.1205479452055,
@@ -8778,6 +10902,31 @@
      }
     ],
     "ticks": [
+     {
+      "key": "1960s",
+      "label": "1960s",
+      "x": 1960.0
+     },
+     {
+      "key": "1970s",
+      "label": "1970s",
+      "x": 1970.0
+     },
+     {
+      "key": "1980s",
+      "label": "1980s",
+      "x": 1980.0
+     },
+     {
+      "key": "1990s",
+      "label": "1990s",
+      "x": 1990.0
+     },
+     {
+      "key": "2000s",
+      "label": "2000s",
+      "x": 2000.0
+     },
      {
       "key": "2010s",
       "label": "2010s",
@@ -9234,11 +11383,6 @@
     "today": 2026.9260273972602,
     "ticks": [
      {
-      "key": "2023-06-08",
-      "label": "Cook Labor Government (term 1)",
-      "x": 2023.4328767123288
-     },
-     {
       "key": "2025-03-08",
       "label": "Cook Labor Government",
       "x": 2025.1808219178083
@@ -9307,6 +11451,72 @@
     "zoom": "decade",
     "rows": [
      {
+      "id": "term-67",
+      "title": "Burke Labor Government",
+      "start": 1983.150684931507,
+      "party": "alp",
+      "leader": "Brian Burke",
+      "end": 1988.1502732240438,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-68",
+      "title": "Dowding Labor Government",
+      "start": 1988.1502732240438,
+      "party": "alp",
+      "leader": "Peter Dowding",
+      "end": 1990.1150684931506,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-69",
+      "title": "Lawrence Labor Government",
+      "start": 1990.1150684931506,
+      "party": "alp",
+      "leader": "Carmen Lawrence",
+      "end": 1993.1260273972603,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-70",
+      "title": "Court Liberal\u2013National Government",
+      "start": 1993.1260273972603,
+      "party": "lib",
+      "leader": "Richard Court",
+      "end": 2001.1260273972603,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-71",
+      "title": "Gallop Labor Government",
+      "start": 2001.1260273972603,
+      "party": "alp",
+      "leader": "Geoff Gallop",
+      "end": 2006.0657534246575,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-72",
+      "title": "Carpenter Labor Government",
+      "start": 2006.0657534246575,
+      "party": "alp",
+      "leader": "Alan Carpenter",
+      "end": 2008.7267759562842,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
       "id": "term-26",
       "title": "Barnett Liberal Government",
       "start": 2008.7267759562842,
@@ -9352,6 +11562,16 @@
      }
     ],
     "ticks": [
+     {
+      "key": "1980s",
+      "label": "1980s",
+      "x": 1980.0
+     },
+     {
+      "key": "1990s",
+      "label": "1990s",
+      "x": 1990.0
+     },
      {
       "key": "2000s",
       "label": "2000s",
@@ -9631,11 +11851,6 @@
     "today": 2026.9260273972602,
     "ticks": [
      {
-      "key": "2022-03-21",
-      "label": "Malinauskas Labor Government (term 1)",
-      "x": 2022.2164383561644
-     },
-     {
       "key": "2026-03-21",
       "label": "Malinauskas Labor Government (term 2)",
       "x": 2026.2164383561644
@@ -9680,6 +11895,72 @@
    "decade": {
     "zoom": "decade",
     "rows": [
+     {
+      "id": "term-73",
+      "title": "Bannon Labor Government",
+      "start": 1982.8575342465754,
+      "party": "alp",
+      "leader": "John Bannon",
+      "end": 1992.6748633879781,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-74",
+      "title": "Arnold Labor Government",
+      "start": 1992.6748633879781,
+      "party": "alp",
+      "leader": "Lynn Arnold",
+      "end": 1993.9506849315069,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-75",
+      "title": "Brown Liberal Government",
+      "start": 1993.9506849315069,
+      "party": "lib",
+      "leader": "Dean Brown",
+      "end": 1996.9071038251366,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-76",
+      "title": "Olsen Liberal Government",
+      "start": 1996.9071038251366,
+      "party": "lib",
+      "leader": "John Olsen",
+      "end": 2001.805479452055,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-77",
+      "title": "Kerin Liberal Government",
+      "start": 2001.805479452055,
+      "party": "lib",
+      "leader": "Rob Kerin",
+      "end": 2002.1753424657534,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-78",
+      "title": "Rann Labor Government",
+      "start": 2002.1753424657534,
+      "party": "alp",
+      "leader": "Mike Rann",
+      "end": 2011.8027397260273,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
      {
       "id": "term-29",
       "title": "Weatherill Labor Government",
@@ -9726,6 +12007,21 @@
      }
     ],
     "ticks": [
+     {
+      "key": "1980s",
+      "label": "1980s",
+      "x": 1980.0
+     },
+     {
+      "key": "1990s",
+      "label": "1990s",
+      "x": 1990.0
+     },
+     {
+      "key": "2000s",
+      "label": "2000s",
+      "x": 2000.0
+     },
      {
       "key": "2010s",
       "label": "2010s",
@@ -10099,11 +12395,6 @@
     "today": 2026.9260273972602,
     "ticks": [
      {
-      "key": "2022-04-08",
-      "label": "Rockliff Liberal Government (2022\u201325)",
-      "x": 2022.2657534246575
-     },
-     {
       "key": "2025-07-19",
       "label": "Rockliff Liberal Government",
       "x": 2025.545205479452
@@ -10160,6 +12451,94 @@
     "zoom": "decade",
     "rows": [
      {
+      "id": "term-79",
+      "title": "Gray Liberal Government",
+      "start": 1982.3972602739725,
+      "party": "lib",
+      "leader": "Robin Gray",
+      "end": 1989.490410958904,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-80",
+      "title": "Field Labor Government",
+      "start": 1989.490410958904,
+      "party": "alp",
+      "leader": "Michael Field",
+      "end": 1992.1284153005465,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-81",
+      "title": "Groom Liberal Government",
+      "start": 1992.1284153005465,
+      "party": "lib",
+      "leader": "Ray Groom",
+      "end": 1996.2103825136612,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-82",
+      "title": "Rundle Liberal Government",
+      "start": 1996.2103825136612,
+      "party": "lib",
+      "leader": "Tony Rundle",
+      "end": 1998.7013698630137,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-83",
+      "title": "Bacon Labor Government",
+      "start": 1998.7013698630137,
+      "party": "alp",
+      "leader": "Jim Bacon",
+      "end": 2004.2185792349726,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-84",
+      "title": "Lennon Labor Government",
+      "start": 2004.2185792349726,
+      "party": "alp",
+      "leader": "Paul Lennon",
+      "end": 2008.3989071038252,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-85",
+      "title": "Bartlett Labor Government",
+      "start": 2008.3989071038252,
+      "party": "alp",
+      "leader": "David Bartlett",
+      "end": 2011.0630136986301,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-86",
+      "title": "Giddings Labor Government",
+      "start": 2011.0630136986301,
+      "party": "alp",
+      "leader": "Lara Giddings",
+      "end": 2014.2438356164384,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
       "id": "term-32",
       "title": "Hodgman Liberal Government",
       "start": 2014.2438356164384,
@@ -10205,6 +12584,21 @@
      }
     ],
     "ticks": [
+     {
+      "key": "1980s",
+      "label": "1980s",
+      "x": 1980.0
+     },
+     {
+      "key": "1990s",
+      "label": "1990s",
+      "x": 1990.0
+     },
+     {
+      "key": "2000s",
+      "label": "2000s",
+      "x": 2000.0
+     },
      {
       "key": "2010s",
       "label": "2010s",
@@ -10828,11 +13222,6 @@
     "today": 2026.9260273972602,
     "ticks": [
      {
-      "key": "2014-12-11",
-      "label": "Barr Labor Government (2014\u201324)",
-      "x": 2014.9424657534246
-     },
-     {
       "key": "2024-10-19",
       "label": "Barr Labor Government",
       "x": 2024.7978142076502
@@ -10934,6 +13323,83 @@
     "zoom": "decade",
     "rows": [
      {
+      "id": "term-87",
+      "title": "Follett Labor Government (1989)",
+      "start": 1989.3561643835617,
+      "party": "alp",
+      "leader": "Rosemary Follett",
+      "end": 1989.9260273972602,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-88",
+      "title": "Kaine Liberal Alliance Government",
+      "start": 1989.9260273972602,
+      "party": "lib",
+      "leader": "Trevor Kaine",
+      "end": 1991.427397260274,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-89",
+      "title": "Follett Labor Government (1991\u201395)",
+      "start": 1991.427397260274,
+      "party": "alp",
+      "leader": "Rosemary Follett",
+      "end": 1995.164383561644,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-90",
+      "title": "Carnell Liberal Government",
+      "start": 1995.164383561644,
+      "party": "lib",
+      "leader": "Kate Carnell",
+      "end": 2000.795081967213,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-91",
+      "title": "Humphries Liberal Government",
+      "start": 2000.795081967213,
+      "party": "lib",
+      "leader": "Gary Humphries",
+      "end": 2001.86301369863,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-92",
+      "title": "Stanhope Labor Government",
+      "start": 2001.86301369863,
+      "party": "alp",
+      "leader": "Jon Stanhope",
+      "end": 2011.358904109589,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-93",
+      "title": "Gallagher Labor Government",
+      "start": 2011.358904109589,
+      "party": "alp",
+      "leader": "Katy Gallagher",
+      "end": 2014.9424657534246,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
       "id": "term-35",
       "title": "Barr Labor Government (2014\u201324)",
       "start": 2014.9424657534246,
@@ -10957,6 +13423,21 @@
      }
     ],
     "ticks": [
+     {
+      "key": "1980s",
+      "label": "1980s",
+      "x": 1980.0
+     },
+     {
+      "key": "1990s",
+      "label": "1990s",
+      "x": 1990.0
+     },
+     {
+      "key": "2000s",
+      "label": "2000s",
+      "x": 2000.0
+     },
      {
       "key": "2010s",
       "label": "2010s",
@@ -11415,11 +13896,6 @@
     "today": 2026.9260273972602,
     "ticks": [
      {
-      "key": "2023-12-21",
-      "label": "Lawler Labor Government",
-      "x": 2023.9698630136986
-     },
-     {
       "key": "2024-08-24",
       "label": "Finocchiaro CLP Government",
       "x": 2024.6448087431695
@@ -11475,6 +13951,105 @@
    "decade": {
     "zoom": "decade",
     "rows": [
+     {
+      "id": "term-94",
+      "title": "Everingham CLP Government",
+      "start": 1978.495890410959,
+      "party": "clp",
+      "leader": "Paul Everingham",
+      "end": 1984.792349726776,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-95",
+      "title": "Tuxworth CLP Government",
+      "start": 1984.792349726776,
+      "party": "clp",
+      "leader": "Ian Tuxworth",
+      "end": 1986.3671232876711,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-96",
+      "title": "Hatton CLP Government",
+      "start": 1986.3671232876711,
+      "party": "clp",
+      "leader": "Stephen Hatton",
+      "end": 1988.532786885246,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-97",
+      "title": "Perron CLP Government",
+      "start": 1988.532786885246,
+      "party": "clp",
+      "leader": "Marshall Perron",
+      "end": 1995.3972602739725,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-98",
+      "title": "Stone CLP Government",
+      "start": 1995.3972602739725,
+      "party": "clp",
+      "leader": "Shane Stone",
+      "end": 1999.1068493150685,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-99",
+      "title": "Burke CLP Government",
+      "start": 1999.1068493150685,
+      "party": "clp",
+      "leader": "Denis Burke",
+      "end": 2001.6520547945206,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-100",
+      "title": "Martin Labor Government",
+      "start": 2001.6520547945206,
+      "party": "alp",
+      "leader": "Clare Martin",
+      "end": 2007.9013698630138,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-101",
+      "title": "Henderson Labor Government",
+      "start": 2007.9013698630138,
+      "party": "alp",
+      "leader": "Paul Henderson",
+      "end": 2012.6584699453551,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-102",
+      "title": "Mills CLP Government",
+      "start": 2012.6584699453551,
+      "party": "clp",
+      "leader": "Terry Mills",
+      "end": 2013.1972602739727,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
      {
       "id": "term-36",
       "title": "Giles CLP Government",
@@ -11532,6 +14107,26 @@
      }
     ],
     "ticks": [
+     {
+      "key": "1970s",
+      "label": "1970s",
+      "x": 1970.0
+     },
+     {
+      "key": "1980s",
+      "label": "1980s",
+      "x": 1980.0
+     },
+     {
+      "key": "1990s",
+      "label": "1990s",
+      "x": 1990.0
+     },
+     {
+      "key": "2000s",
+      "label": "2000s",
+      "x": 2000.0
+     },
      {
       "key": "2010s",
       "label": "2010s",
@@ -11609,14 +14204,14 @@
    "name": "Cost of living",
    "description": "Prices, bills, household support, inflation relief",
    "origin": "config",
-   "promises": 1
+   "promises": 3
   },
   {
    "id": "health",
    "name": "Health",
    "description": "Hospitals, Medicare, aged care, mental health",
    "origin": "config",
-   "promises": 3
+   "promises": 4
   },
   {
    "id": "skills-education",
@@ -11630,21 +14225,21 @@
    "name": "Jobs & the economy",
    "description": "Wages, employment, industry, productivity, interest rates",
    "origin": "config",
-   "promises": 3
+   "promises": 5
   },
   {
    "id": "energy-climate",
    "name": "Energy & climate",
    "description": "Power prices, renewables, emissions, gas",
    "origin": "config",
-   "promises": 1
+   "promises": 5
   },
   {
    "id": "transport",
    "name": "Transport & infrastructure",
    "description": "Roads, rail, public transport, ports, public assets",
    "origin": "config",
-   "promises": 7
+   "promises": 8
   },
   {
    "id": "crime-justice",
@@ -11665,7 +14260,7 @@
    "name": "Integrity & democracy",
    "description": "Anti-corruption, elections, donations, transparency",
    "origin": "config",
-   "promises": 0
+   "promises": 3
   },
   {
    "id": "first-nations",
@@ -11686,21 +14281,21 @@
    "name": "Defence & foreign affairs",
    "description": "Defence, trade, aid, foreign relations",
    "origin": "config",
-   "promises": 0
+   "promises": 1
   },
   {
    "id": "social-services",
    "name": "Social services",
    "description": "Welfare, NDIS, childcare, families",
    "origin": "config",
-   "promises": 0
+   "promises": 1
   },
   {
    "id": "budget-tax",
    "name": "Budget & tax",
    "description": "Tax, spending, debt, public service size",
    "origin": "config",
-   "promises": 0
+   "promises": 7
   },
   {
    "id": "regions",
@@ -11818,6 +14413,70 @@
  "governments": {
   "FED": [
    {
+    "id": 40,
+    "label": "Hawke Labor Government",
+    "party": "alp",
+    "leader": "Bob Hawke",
+    "start": "1983-03-11",
+    "end": "1991-12-20",
+    "current": false,
+    "promises": 2,
+    "delivered_pct": 50,
+    "promise_list": [
+     {
+      "id": "fed-alp-introduce-medicare-universal-public-health-insurance",
+      "title": "Introduce Medicare, universal public health insurance",
+      "status": "Delivered"
+     },
+     {
+      "id": "fed-alp-by-1990-no-australian-child-will-be-living-in-poverty",
+      "title": "'By 1990, no Australian child will be living in poverty'",
+      "status": "Broken"
+     }
+    ]
+   },
+   {
+    "id": 41,
+    "label": "Keating Labor Government",
+    "party": "alp",
+    "leader": "Paul Keating",
+    "start": "1991-12-20",
+    "end": "1996-03-11",
+    "current": false,
+    "promises": 1,
+    "delivered_pct": 100,
+    "promise_list": [
+     {
+      "id": "fed-alp-two-stage-income-tax-cuts-legislated-before-the-election-l-a",
+      "title": "Two-stage income tax cuts, legislated before the election ('L-A-W law')",
+      "status": "Partly delivered"
+     }
+    ]
+   },
+   {
+    "id": 42,
+    "label": "Howard Coalition Government (1996\u20132004)",
+    "party": "lib",
+    "leader": "John Howard",
+    "start": "1996-03-11",
+    "end": "2004-10-26",
+    "current": false,
+    "promises": 2,
+    "delivered_pct": 100,
+    "promise_list": [
+     {
+      "id": "fed-lib-sell-one-third-of-telstra",
+      "title": "Sell one-third of Telstra",
+      "status": "Delivered"
+     },
+     {
+      "id": "fed-lib-introduce-a-goods-and-services-tax-with-income-tax-cuts",
+      "title": "Introduce a goods and services tax with income tax cuts",
+      "status": "Delivered"
+     }
+    ]
+   },
+   {
     "id": 13,
     "label": "Howard Coalition Government (4th term)",
     "party": "lib",
@@ -11826,7 +14485,8 @@
     "end": "2007-12-03",
     "current": false,
     "promises": 0,
-    "delivered_pct": null
+    "delivered_pct": null,
+    "promise_list": []
    },
    {
     "id": 14,
@@ -11836,8 +14496,20 @@
     "start": "2007-12-03",
     "end": "2010-06-24",
     "current": false,
-    "promises": 0,
-    "delivered_pct": null
+    "promises": 2,
+    "delivered_pct": 50,
+    "promise_list": [
+     {
+      "id": "fed-alp-ratify-the-kyoto-protocol",
+      "title": "Ratify the Kyoto Protocol",
+      "status": "Delivered"
+     },
+     {
+      "id": "fed-alp-introduce-an-emissions-trading-scheme-by-2010",
+      "title": "Introduce an emissions trading scheme by 2010",
+      "status": "Cancelled"
+     }
+    ]
    },
    {
     "id": 15,
@@ -11847,8 +14519,15 @@
     "start": "2010-06-24",
     "end": "2013-06-27",
     "current": false,
-    "promises": 0,
-    "delivered_pct": null
+    "promises": 1,
+    "delivered_pct": 0,
+    "promise_list": [
+     {
+      "id": "fed-alp-there-will-be-no-carbon-tax-under-the-government-i-lead",
+      "title": "'There will be no carbon tax under the government I lead'",
+      "status": "Broken"
+     }
+    ]
    },
    {
     "id": 16,
@@ -11859,7 +14538,8 @@
     "end": "2013-09-18",
     "current": false,
     "promises": 0,
-    "delivered_pct": null
+    "delivered_pct": null,
+    "promise_list": []
    },
    {
     "id": 17,
@@ -11869,8 +14549,25 @@
     "start": "2013-09-18",
     "end": "2015-09-15",
     "current": false,
-    "promises": 0,
-    "delivered_pct": null
+    "promises": 3,
+    "delivered_pct": 67,
+    "promise_list": [
+     {
+      "id": "fed-lib-no-cuts-to-the-abc-or-sbs",
+      "title": "No cuts to the ABC or SBS",
+      "status": "Broken"
+     },
+     {
+      "id": "fed-lib-repeal-the-carbon-tax",
+      "title": "Repeal the carbon tax",
+      "status": "Delivered"
+     },
+     {
+      "id": "fed-lib-repeal-the-mining-tax",
+      "title": "Repeal the mining tax",
+      "status": "Delivered"
+     }
+    ]
    },
    {
     "id": 18,
@@ -11880,8 +14577,20 @@
     "start": "2015-09-15",
     "end": "2018-08-24",
     "current": false,
-    "promises": 0,
-    "delivered_pct": null
+    "promises": 2,
+    "delivered_pct": 100,
+    "promise_list": [
+     {
+      "id": "fed-lib-hold-a-national-vote-on-same-sex-marriage-plebiscite",
+      "title": "Hold a national vote on same-sex marriage (plebiscite)",
+      "status": "Partly delivered"
+     },
+     {
+      "id": "fed-lib-cut-company-tax-to-25-for-all-businesses",
+      "title": "Cut company tax to 25% for all businesses",
+      "status": "Partly delivered"
+     }
+    ]
    },
    {
     "id": 19,
@@ -11891,8 +14600,15 @@
     "start": "2018-08-24",
     "end": "2019-05-29",
     "current": false,
-    "promises": 0,
-    "delivered_pct": null
+    "promises": 1,
+    "delivered_pct": 0,
+    "promise_list": [
+     {
+      "id": "fed-lib-set-up-a-commonwealth-integrity-commission",
+      "title": "Set up a Commonwealth Integrity Commission",
+      "status": "Broken"
+     }
+    ]
    },
    {
     "id": 11,
@@ -11902,8 +14618,15 @@
     "start": "2019-05-29",
     "end": "2022-05-23",
     "current": false,
-    "promises": 0,
-    "delivered_pct": null
+    "promises": 1,
+    "delivered_pct": 0,
+    "promise_list": [
+     {
+      "id": "fed-lib-return-the-budget-to-surplus-in-2019-20",
+      "title": "Return the Budget to surplus in 2019-20",
+      "status": "Broken"
+     }
+    ]
    },
    {
     "id": 10,
@@ -11913,8 +14636,15 @@
     "start": "2022-05-23",
     "end": "2025-05-13",
     "current": false,
-    "promises": 0,
-    "delivered_pct": null
+    "promises": 1,
+    "delivered_pct": 100,
+    "promise_list": [
+     {
+      "id": "fed-alp-legislate-a-national-anti-corruption-commission-by-the-end-o",
+      "title": "Legislate a National Anti-Corruption Commission by the end of 2022",
+      "status": "Delivered"
+     }
+    ]
    },
    {
     "id": 1,
@@ -11925,10 +14655,119 @@
     "end": null,
     "current": true,
     "promises": 2,
-    "delivered_pct": 100
+    "delivered_pct": 100,
+    "promise_list": []
    }
   ],
   "NSW": [
+   {
+    "id": 43,
+    "label": "Wran Labor Government",
+    "party": "alp",
+    "leader": "Neville Wran",
+    "start": "1976-05-14",
+    "end": "1986-07-04",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 44,
+    "label": "Unsworth Labor Government",
+    "party": "alp",
+    "leader": "Barrie Unsworth",
+    "start": "1986-07-04",
+    "end": "1988-03-25",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 45,
+    "label": "Greiner Liberal\u2013National Government",
+    "party": "lib",
+    "leader": "Nick Greiner",
+    "start": "1988-03-25",
+    "end": "1992-06-24",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 46,
+    "label": "Fahey Liberal\u2013National Government",
+    "party": "lib",
+    "leader": "John Fahey",
+    "start": "1992-06-24",
+    "end": "1995-04-04",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 47,
+    "label": "Carr Labor Government",
+    "party": "alp",
+    "leader": "Bob Carr",
+    "start": "1995-04-04",
+    "end": "2005-08-03",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 48,
+    "label": "Iemma Labor Government",
+    "party": "alp",
+    "leader": "Morris Iemma",
+    "start": "2005-08-03",
+    "end": "2008-09-05",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 49,
+    "label": "Rees Labor Government",
+    "party": "alp",
+    "leader": "Nathan Rees",
+    "start": "2008-09-05",
+    "end": "2009-12-04",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 50,
+    "label": "Keneally Labor Government",
+    "party": "alp",
+    "leader": "Kristina Keneally",
+    "start": "2009-12-04",
+    "end": "2011-03-28",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 51,
+    "label": "O'Farrell Liberal\u2013National Government",
+    "party": "lib",
+    "leader": "Barry O'Farrell",
+    "start": "2011-03-28",
+    "end": "2014-04-23",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
    {
     "id": 20,
     "label": "Baird Liberal\u2013National Government",
@@ -11938,7 +14777,8 @@
     "end": "2017-01-23",
     "current": false,
     "promises": 0,
-    "delivered_pct": null
+    "delivered_pct": null,
+    "promise_list": []
    },
    {
     "id": 21,
@@ -11949,7 +14789,8 @@
     "end": "2021-10-05",
     "current": false,
     "promises": 0,
-    "delivered_pct": null
+    "delivered_pct": null,
+    "promise_list": []
    },
    {
     "id": 22,
@@ -11960,7 +14801,8 @@
     "end": "2023-03-28",
     "current": false,
     "promises": 0,
-    "delivered_pct": null
+    "delivered_pct": null,
+    "promise_list": []
    },
    {
     "id": 2,
@@ -11971,10 +14813,95 @@
     "end": null,
     "current": true,
     "promises": 5,
-    "delivered_pct": 80
+    "delivered_pct": 80,
+    "promise_list": []
    }
   ],
   "VIC": [
+   {
+    "id": 52,
+    "label": "Cain Labor Government",
+    "party": "alp",
+    "leader": "John Cain",
+    "start": "1982-04-08",
+    "end": "1990-08-10",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 53,
+    "label": "Kirner Labor Government",
+    "party": "alp",
+    "leader": "Joan Kirner",
+    "start": "1990-08-10",
+    "end": "1992-10-06",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 54,
+    "label": "Kennett Liberal\u2013National Government",
+    "party": "lib",
+    "leader": "Jeff Kennett",
+    "start": "1992-10-06",
+    "end": "1999-10-20",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 55,
+    "label": "Bracks Labor Government",
+    "party": "alp",
+    "leader": "Steve Bracks",
+    "start": "1999-10-20",
+    "end": "2007-07-30",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 56,
+    "label": "Brumby Labor Government",
+    "party": "alp",
+    "leader": "John Brumby",
+    "start": "2007-07-30",
+    "end": "2010-12-02",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 57,
+    "label": "Baillieu Liberal\u2013National Government",
+    "party": "lib",
+    "leader": "Ted Baillieu",
+    "start": "2010-12-02",
+    "end": "2013-03-06",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 58,
+    "label": "Napthine Liberal\u2013National Government",
+    "party": "lib",
+    "leader": "Denis Napthine",
+    "start": "2013-03-06",
+    "end": "2014-12-04",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
    {
     "id": 23,
     "label": "Andrews Labor Government",
@@ -11984,7 +14911,8 @@
     "end": "2022-11-26",
     "current": false,
     "promises": 0,
-    "delivered_pct": null
+    "delivered_pct": null,
+    "promise_list": []
    },
    {
     "id": 12,
@@ -11995,7 +14923,8 @@
     "end": "2026-11-28",
     "current": false,
     "promises": 0,
-    "delivered_pct": null
+    "delivered_pct": null,
+    "promise_list": []
    },
    {
     "id": 3,
@@ -12006,10 +14935,107 @@
     "end": null,
     "current": true,
     "promises": 5,
-    "delivered_pct": 0
+    "delivered_pct": 0,
+    "promise_list": []
    }
   ],
   "QLD": [
+   {
+    "id": 59,
+    "label": "Bjelke-Petersen National Government",
+    "party": "nat",
+    "leader": "Joh Bjelke-Petersen",
+    "start": "1968-08-08",
+    "end": "1987-12-01",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 60,
+    "label": "Ahern National Government",
+    "party": "nat",
+    "leader": "Mike Ahern",
+    "start": "1987-12-01",
+    "end": "1989-09-25",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 61,
+    "label": "Cooper National Government",
+    "party": "nat",
+    "leader": "Russell Cooper",
+    "start": "1989-09-25",
+    "end": "1989-12-07",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 62,
+    "label": "Goss Labor Government",
+    "party": "alp",
+    "leader": "Wayne Goss",
+    "start": "1989-12-07",
+    "end": "1996-02-19",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 63,
+    "label": "Borbidge National\u2013Liberal Government",
+    "party": "nat",
+    "leader": "Rob Borbidge",
+    "start": "1996-02-19",
+    "end": "1998-06-26",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 64,
+    "label": "Beattie Labor Government",
+    "party": "alp",
+    "leader": "Peter Beattie",
+    "start": "1998-06-26",
+    "end": "2007-09-13",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 65,
+    "label": "Bligh Labor Government",
+    "party": "alp",
+    "leader": "Anna Bligh",
+    "start": "2007-09-13",
+    "end": "2012-03-26",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 66,
+    "label": "Newman LNP Government",
+    "party": "lnp",
+    "leader": "Campbell Newman",
+    "start": "2012-03-26",
+    "end": "2015-02-14",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
    {
     "id": 24,
     "label": "Palaszczuk Labor Government",
@@ -12019,7 +15045,8 @@
     "end": "2023-12-15",
     "current": false,
     "promises": 0,
-    "delivered_pct": null
+    "delivered_pct": null,
+    "promise_list": []
    },
    {
     "id": 25,
@@ -12030,7 +15057,8 @@
     "end": "2024-10-28",
     "current": false,
     "promises": 0,
-    "delivered_pct": null
+    "delivered_pct": null,
+    "promise_list": []
    },
    {
     "id": 4,
@@ -12041,10 +15069,83 @@
     "end": null,
     "current": true,
     "promises": 5,
-    "delivered_pct": 100
+    "delivered_pct": 100,
+    "promise_list": []
    }
   ],
   "WA": [
+   {
+    "id": 67,
+    "label": "Burke Labor Government",
+    "party": "alp",
+    "leader": "Brian Burke",
+    "start": "1983-02-25",
+    "end": "1988-02-25",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 68,
+    "label": "Dowding Labor Government",
+    "party": "alp",
+    "leader": "Peter Dowding",
+    "start": "1988-02-25",
+    "end": "1990-02-12",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 69,
+    "label": "Lawrence Labor Government",
+    "party": "alp",
+    "leader": "Carmen Lawrence",
+    "start": "1990-02-12",
+    "end": "1993-02-16",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 70,
+    "label": "Court Liberal\u2013National Government",
+    "party": "lib",
+    "leader": "Richard Court",
+    "start": "1993-02-16",
+    "end": "2001-02-16",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 71,
+    "label": "Gallop Labor Government",
+    "party": "alp",
+    "leader": "Geoff Gallop",
+    "start": "2001-02-16",
+    "end": "2006-01-25",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 72,
+    "label": "Carpenter Labor Government",
+    "party": "alp",
+    "leader": "Alan Carpenter",
+    "start": "2006-01-25",
+    "end": "2008-09-23",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
    {
     "id": 26,
     "label": "Barnett Liberal Government",
@@ -12054,7 +15155,8 @@
     "end": "2017-03-17",
     "current": false,
     "promises": 0,
-    "delivered_pct": null
+    "delivered_pct": null,
+    "promise_list": []
    },
    {
     "id": 27,
@@ -12065,7 +15167,8 @@
     "end": "2023-06-08",
     "current": false,
     "promises": 0,
-    "delivered_pct": null
+    "delivered_pct": null,
+    "promise_list": []
    },
    {
     "id": 28,
@@ -12076,7 +15179,8 @@
     "end": "2025-03-08",
     "current": false,
     "promises": 0,
-    "delivered_pct": null
+    "delivered_pct": null,
+    "promise_list": []
    },
    {
     "id": 5,
@@ -12087,10 +15191,83 @@
     "end": null,
     "current": true,
     "promises": 4,
-    "delivered_pct": 25
+    "delivered_pct": 25,
+    "promise_list": []
    }
   ],
   "SA": [
+   {
+    "id": 73,
+    "label": "Bannon Labor Government",
+    "party": "alp",
+    "leader": "John Bannon",
+    "start": "1982-11-10",
+    "end": "1992-09-04",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 74,
+    "label": "Arnold Labor Government",
+    "party": "alp",
+    "leader": "Lynn Arnold",
+    "start": "1992-09-04",
+    "end": "1993-12-14",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 75,
+    "label": "Brown Liberal Government",
+    "party": "lib",
+    "leader": "Dean Brown",
+    "start": "1993-12-14",
+    "end": "1996-11-28",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 76,
+    "label": "Olsen Liberal Government",
+    "party": "lib",
+    "leader": "John Olsen",
+    "start": "1996-11-28",
+    "end": "2001-10-22",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 77,
+    "label": "Kerin Liberal Government",
+    "party": "lib",
+    "leader": "Rob Kerin",
+    "start": "2001-10-22",
+    "end": "2002-03-06",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 78,
+    "label": "Rann Labor Government",
+    "party": "alp",
+    "leader": "Mike Rann",
+    "start": "2002-03-06",
+    "end": "2011-10-21",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
    {
     "id": 29,
     "label": "Weatherill Labor Government",
@@ -12100,7 +15277,8 @@
     "end": "2018-03-19",
     "current": false,
     "promises": 0,
-    "delivered_pct": null
+    "delivered_pct": null,
+    "promise_list": []
    },
    {
     "id": 30,
@@ -12111,7 +15289,8 @@
     "end": "2022-03-21",
     "current": false,
     "promises": 0,
-    "delivered_pct": null
+    "delivered_pct": null,
+    "promise_list": []
    },
    {
     "id": 31,
@@ -12122,7 +15301,8 @@
     "end": "2026-03-21",
     "current": false,
     "promises": 0,
-    "delivered_pct": null
+    "delivered_pct": null,
+    "promise_list": []
    },
    {
     "id": 6,
@@ -12133,10 +15313,107 @@
     "end": null,
     "current": true,
     "promises": 2,
-    "delivered_pct": 0
+    "delivered_pct": 0,
+    "promise_list": []
    }
   ],
   "TAS": [
+   {
+    "id": 79,
+    "label": "Gray Liberal Government",
+    "party": "lib",
+    "leader": "Robin Gray",
+    "start": "1982-05-26",
+    "end": "1989-06-29",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 80,
+    "label": "Field Labor Government",
+    "party": "alp",
+    "leader": "Michael Field",
+    "start": "1989-06-29",
+    "end": "1992-02-17",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 81,
+    "label": "Groom Liberal Government",
+    "party": "lib",
+    "leader": "Ray Groom",
+    "start": "1992-02-17",
+    "end": "1996-03-18",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 82,
+    "label": "Rundle Liberal Government",
+    "party": "lib",
+    "leader": "Tony Rundle",
+    "start": "1996-03-18",
+    "end": "1998-09-14",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 83,
+    "label": "Bacon Labor Government",
+    "party": "alp",
+    "leader": "Jim Bacon",
+    "start": "1998-09-14",
+    "end": "2004-03-21",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 84,
+    "label": "Lennon Labor Government",
+    "party": "alp",
+    "leader": "Paul Lennon",
+    "start": "2004-03-21",
+    "end": "2008-05-26",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 85,
+    "label": "Bartlett Labor Government",
+    "party": "alp",
+    "leader": "David Bartlett",
+    "start": "2008-05-26",
+    "end": "2011-01-24",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 86,
+    "label": "Giddings Labor Government",
+    "party": "alp",
+    "leader": "Lara Giddings",
+    "start": "2011-01-24",
+    "end": "2014-03-31",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
    {
     "id": 32,
     "label": "Hodgman Liberal Government",
@@ -12146,7 +15423,8 @@
     "end": "2020-01-20",
     "current": false,
     "promises": 0,
-    "delivered_pct": null
+    "delivered_pct": null,
+    "promise_list": []
    },
    {
     "id": 33,
@@ -12157,7 +15435,8 @@
     "end": "2022-04-08",
     "current": false,
     "promises": 0,
-    "delivered_pct": null
+    "delivered_pct": null,
+    "promise_list": []
    },
    {
     "id": 34,
@@ -12168,7 +15447,8 @@
     "end": "2025-07-19",
     "current": false,
     "promises": 0,
-    "delivered_pct": null
+    "delivered_pct": null,
+    "promise_list": []
    },
    {
     "id": 7,
@@ -12179,10 +15459,95 @@
     "end": null,
     "current": true,
     "promises": 3,
-    "delivered_pct": 100
+    "delivered_pct": 100,
+    "promise_list": []
    }
   ],
   "ACT": [
+   {
+    "id": 87,
+    "label": "Follett Labor Government (1989)",
+    "party": "alp",
+    "leader": "Rosemary Follett",
+    "start": "1989-05-11",
+    "end": "1989-12-05",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 88,
+    "label": "Kaine Liberal Alliance Government",
+    "party": "lib",
+    "leader": "Trevor Kaine",
+    "start": "1989-12-05",
+    "end": "1991-06-06",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 89,
+    "label": "Follett Labor Government (1991\u201395)",
+    "party": "alp",
+    "leader": "Rosemary Follett",
+    "start": "1991-06-06",
+    "end": "1995-03-02",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 90,
+    "label": "Carnell Liberal Government",
+    "party": "lib",
+    "leader": "Kate Carnell",
+    "start": "1995-03-02",
+    "end": "2000-10-18",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 91,
+    "label": "Humphries Liberal Government",
+    "party": "lib",
+    "leader": "Gary Humphries",
+    "start": "2000-10-18",
+    "end": "2001-11-12",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 92,
+    "label": "Stanhope Labor Government",
+    "party": "alp",
+    "leader": "Jon Stanhope",
+    "start": "2001-11-12",
+    "end": "2011-05-12",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 93,
+    "label": "Gallagher Labor Government",
+    "party": "alp",
+    "leader": "Katy Gallagher",
+    "start": "2011-05-12",
+    "end": "2014-12-11",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
    {
     "id": 35,
     "label": "Barr Labor Government (2014\u201324)",
@@ -12192,7 +15557,8 @@
     "end": "2024-10-19",
     "current": false,
     "promises": 0,
-    "delivered_pct": null
+    "delivered_pct": null,
+    "promise_list": []
    },
    {
     "id": 8,
@@ -12203,10 +15569,119 @@
     "end": null,
     "current": true,
     "promises": 7,
-    "delivered_pct": 29
+    "delivered_pct": 29,
+    "promise_list": []
    }
   ],
   "NT": [
+   {
+    "id": 94,
+    "label": "Everingham CLP Government",
+    "party": "clp",
+    "leader": "Paul Everingham",
+    "start": "1978-07-01",
+    "end": "1984-10-17",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 95,
+    "label": "Tuxworth CLP Government",
+    "party": "clp",
+    "leader": "Ian Tuxworth",
+    "start": "1984-10-17",
+    "end": "1986-05-15",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 96,
+    "label": "Hatton CLP Government",
+    "party": "clp",
+    "leader": "Stephen Hatton",
+    "start": "1986-05-15",
+    "end": "1988-07-14",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 97,
+    "label": "Perron CLP Government",
+    "party": "clp",
+    "leader": "Marshall Perron",
+    "start": "1988-07-14",
+    "end": "1995-05-26",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 98,
+    "label": "Stone CLP Government",
+    "party": "clp",
+    "leader": "Shane Stone",
+    "start": "1995-05-26",
+    "end": "1999-02-09",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 99,
+    "label": "Burke CLP Government",
+    "party": "clp",
+    "leader": "Denis Burke",
+    "start": "1999-02-09",
+    "end": "2001-08-27",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 100,
+    "label": "Martin Labor Government",
+    "party": "alp",
+    "leader": "Clare Martin",
+    "start": "2001-08-27",
+    "end": "2007-11-26",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 101,
+    "label": "Henderson Labor Government",
+    "party": "alp",
+    "leader": "Paul Henderson",
+    "start": "2007-11-26",
+    "end": "2012-08-29",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
+   {
+    "id": 102,
+    "label": "Mills CLP Government",
+    "party": "clp",
+    "leader": "Terry Mills",
+    "start": "2012-08-29",
+    "end": "2013-03-14",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null,
+    "promise_list": []
+   },
    {
     "id": 36,
     "label": "Giles CLP Government",
@@ -12216,7 +15691,8 @@
     "end": "2016-08-31",
     "current": false,
     "promises": 0,
-    "delivered_pct": null
+    "delivered_pct": null,
+    "promise_list": []
    },
    {
     "id": 37,
@@ -12227,7 +15703,8 @@
     "end": "2022-05-13",
     "current": false,
     "promises": 0,
-    "delivered_pct": null
+    "delivered_pct": null,
+    "promise_list": []
    },
    {
     "id": 38,
@@ -12238,7 +15715,8 @@
     "end": "2023-12-21",
     "current": false,
     "promises": 0,
-    "delivered_pct": null
+    "delivered_pct": null,
+    "promise_list": []
    },
    {
     "id": 39,
@@ -12249,7 +15727,8 @@
     "end": "2024-08-24",
     "current": false,
     "promises": 0,
-    "delivered_pct": null
+    "delivered_pct": null,
+    "promise_list": []
    },
    {
     "id": 9,
@@ -12260,7 +15739,8 @@
     "end": null,
     "current": true,
     "promises": 3,
-    "delivered_pct": 100
+    "delivered_pct": 100,
+    "promise_list": []
    }
   ]
  }

@@ -223,6 +223,21 @@ def _slug(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")[:60]
 
 
+def term_for_promise(session: Session, code: str, party_id: str, made_on: dt.date) -> m.GovernmentTerm | None:
+    """The government a promise belongs to: the party's term that began within five months after it was made
+    (an election promise), else the party's term running when it was made. None: not in government then."""
+    terms = [t for t in session.scalars(select(m.GovernmentTerm).where(m.GovernmentTerm.jurisdiction_code == code,
+                                                                      m.GovernmentTerm.party_id == party_id))]
+    # a term starting soon after the promise wins (a re-elected government's campaign promise is for its new term)
+    after = [t for t in terms if made_on < t.sworn_in <= made_on + dt.timedelta(days=150)]
+    if after:
+        return min(after, key=lambda t: t.sworn_in)
+    for t in terms:
+        if t.sworn_in <= made_on and (t.ended is None or made_on < t.ended):
+            return t
+    return None
+
+
 def import_promises(session: Session, records) -> int:
     """Create promises from official commitment lists. Existing ones (same source_ref) are left alone."""
     from .queries import current_term
@@ -233,8 +248,8 @@ def import_promises(session: Session, records) -> int:
         party_id = party_for(session, r.party_name)
         if party_id is None:
             continue
-        term = current_term(session, r.jurisdiction)
-        governing = term is not None and term.party_id == party_id
+        term = term_for_promise(session, r.jurisdiction, party_id, r.made_on)
+        governing = term is not None
         pid = f"{r.jurisdiction.lower()}-{party_id}-{_slug(r.title)}"
         if session.get(m.Promise, pid):
             pid = f"{pid}-{_slug(r.external_id)[-12:]}"
@@ -242,7 +257,8 @@ def import_promises(session: Session, records) -> int:
                       made_on=r.made_on, made_at_url=r.source_url, portfolio=r.portfolio, cost_aud=r.cost_aud,
                       term_id=term.id if governing else None, made_in_government=False,
                       keywords=[r.title] if len(r.title) < 80 else [], source_ref=r.external_id,
-                      topics=[r.portfolio.lower()] if r.portfolio else [], origin="official list")
+                      topics=[r.portfolio.lower()] if r.portfolio else [], origin="official list",
+                      issues=list(r.issues or []))
         p.statuses.append(m.StatusChange(status=m.Status.NOT_STARTED, effective_from=r.made_on,
                                          reason="Imported from a list of election commitments.",
                                          approved_by="automatic import"))
@@ -260,6 +276,8 @@ def _source_kind_for(url: str) -> tuple[m.SourceKind, m.Independence]:
         return m.SourceKind.LEGISLATION if "legislation" in host else m.SourceKind.MINISTERIAL_RELEASE, m.Independence.MINISTER
     if host.endswith("gov.au") or host in ("arr.news", "www.miragenews.com", "miragenews.com"):   # incl. republished releases
         return m.SourceKind.MINISTERIAL_RELEASE, m.Independence.MINISTER
+    if host.endswith("wikipedia.org"):   # encyclopedia summary of the public record: a pointer, not a primary source
+        return m.SourceKind.ANALYSIS, m.Independence.INDEPENDENT
     if any(p in host for p in ("alp.org.au", "liberal.org.au", "clp.org.au", "lnp.org.au", "actlabor")):
         return m.SourceKind.PARTY, m.Independence.PARTY
     return m.SourceKind.NEWS, m.Independence.INDEPENDENT

@@ -52,6 +52,12 @@ enabled = true
   made_on = "2024-08-24"
   id_prefix = "nt-2024"
   columns = { title = "Promise" }
+  [[commitments.tables]]
+  path = "config/promises/fed-history.csv"   # headline promises of past federal governments (MadeOn per row)
+  jurisdiction = "FED"
+  made_on = "1983-03-05"
+  id_prefix = "fed-history"
+  columns = { title = "Promise" }
   # Federal: PBO Election Commitments Report (published after each election, e.g. 20 June 2025).
   # VERIFY: find the downloadable table (CSV/XLSX) on https://www.pbo.gov.au/elections, then add:
   # [[commitments.tables]]

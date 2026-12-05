@@ -129,8 +129,9 @@ def _next_period(d: dt.date, zoom: str) -> dt.date:
 def ticks(start: dt.date, end: dt.date, zoom: str, terms: list[Term] | None = None) -> list[dict]:
     """Ticks at real period boundaries (1 Jan, 1 Jul for financial years, decade starts, term starts)."""
     if zoom == "term":
-        out = [{"key": t.start.isoformat(), "label": t.label, "x": to_year_fraction(t.start)}
-               for t in sorted(terms or [], key=lambda t: t.start) if (t.end or end) >= start and t.start <= end]
+        # only terms that overlap the range (a term that ended the day this range starts is left out)
+        out = [{"key": t.start.isoformat(), "label": t.label, "x": to_year_fraction(max(t.start, start))}
+               for t in sorted(terms or [], key=lambda t: t.start) if (t.end or end) > start and t.start <= end]
         return out
     out, d = [], _period_start(start, zoom)
     while d <= end:

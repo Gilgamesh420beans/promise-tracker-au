@@ -1,4 +1,6 @@
+import Link from "next/link";
 import type { Government } from "@/lib/types";
+import { StatusPill } from "./ui";
 import { date, party } from "@/lib/format";
 
 const year = (iso: string) => {
@@ -42,6 +44,30 @@ export default function GovernmentHistory({ governments, generated }: { governme
         })}
         {ticks.map((t) => <span key={t} className="mono subtle" style={{ position: "absolute", left: pct(t), top: 54, fontSize: 11, transform: "translateX(-50%)" }}>{t}</span>)}
       </div>
+      {governments.some((g) => g.promise_list?.length) && (
+        <div className="stack" style={{ ["--gap" as string]: "12px" }}>
+          <h3 style={{ fontSize: 16 }}>Past governments&apos; headline promises</h3>
+          {[...governments].reverse().filter((g) => g.promise_list?.length).map((g) => (
+            <div key={g.id} className="stack" style={{ ["--gap" as string]: "6px" }}>
+              <span className="row" style={{ ["--gap" as string]: "8px" }}>
+                <span className="pill" style={{ background: party(g.party).colour, color: party(g.party).ink }}>{party(g.party).short}</span>
+                <b>{g.label}</b> <span className="subtle mono">{g.start.slice(0, 4)}–{g.end ? g.end.slice(0, 4) : "now"}</span>
+              </span>
+              <ul style={{ margin: 0, paddingLeft: 20 }} className="stack">
+                {g.promise_list.map((p) => (
+                  <li key={p.id} style={{ fontSize: 14 }}>
+                    <span className="row" style={{ ["--gap" as string]: "8px" }}>
+                      <Link href={`/promises/${p.id}/`} style={{ color: "var(--ink)", fontWeight: 700 }}>{p.title}</Link>
+                      <StatusPill status={p.status} />
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+          <p className="subtle" style={{ margin: 0 }}>A first selection of well-documented promises, each with its source. More are being added.</p>
+        </div>
+      )}
       <details>
         <summary style={{ cursor: "pointer", fontWeight: 700 }}>All {governments.length} governments</summary>
         <table className="list" style={{ marginTop: 10 }}>
