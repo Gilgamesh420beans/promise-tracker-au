@@ -1,0 +1,10 @@
+// Cloudflare deployment: a static-assets-only Worker (Cloudflare's replacement for Pages).
+// Static asset requests are served free. The name is overridden in the workflow by the CF_WORKER_NAME variable.
+{
+  "name": "promise-tracker-au",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page"
+  }
+}

@@ -21,16 +21,17 @@ Partial failures still publish what worked. Raw fetched pages are kept 90 days a
 ## One-time setup (about 30 minutes)
 
 1. Create a **public** GitHub repo and push this folder (public = free Actions minutes and transparency).
-2. Cloudflare: create a Pages project (direct upload) and an API token with *Cloudflare Pages: Edit*.
+2. Cloudflare: create an API token from the *Edit Cloudflare Workers* template. The first run creates the Worker
+   (a static-assets Worker, which is what Cloudflare now offers in place of Pages; config in `web/wrangler.jsonc`).
 3. In GitHub repo Settings: secrets `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`;
-   variables `CF_PAGES_PROJECT`, `KOFI_USERNAME`, `PT_USER_AGENT` (e.g. `PromiseTrackerAU/1.0 (+https://yoursite; you@email)`).
+   variables `CF_WORKER_NAME`, `KOFI_USERNAME`, `PT_USER_AGENT` (e.g. `PromiseTrackerAU/1.0 (+https://yoursite; you@email)`).
 4. Ko-fi: create a page and connect PayPal or Stripe; put the page name in `KOFI_USERNAME`.
 5. Run the workflow once by hand (Actions -> Scheduled data update -> Run workflow), check the site.
 6. Verify each data source marked VERIFY in `config/sources.toml` (`python -m ptracker.cli probe <name>`),
    then set `enabled = true`. Start with `commitments` (PBO Election Commitments Report) so promises load automatically.
-7. Point your domain at the Cloudflare Pages project.
+7. Point your domain at the Worker (Worker -> Settings -> Domains & Routes -> Add custom domain).
 
-Change the schedule in `.github/workflows/update.yml` (`0 19 1,15 * *` fortnightly, `0 19 1 * *` monthly).
+Update days are set by `REGULAR_DAYS` in `.github/workflows/update.yml` (`"1,15"` fortnightly, `"1"` monthly); campaigns add daily runs.
 
 ## Run locally
 
