@@ -58,6 +58,12 @@ enabled = true
   made_on = "1983-03-05"
   id_prefix = "fed-history"
   columns = { title = "Promise" }
+  [[commitments.tables]]
+  path = "config/promises/states-history.csv"   # past state governments (Jurisdiction and MadeOn per row)
+  jurisdiction = "NSW"
+  made_on = "1983-01-01"
+  id_prefix = "states-history"
+  columns = { title = "Promise" }
   # Federal: PBO Election Commitments Report (published after each election, e.g. 20 June 2025).
   # VERIFY: find the downloadable table (CSV/XLSX) on https://www.pbo.gov.au/elections, then add:
   # [[commitments.tables]]

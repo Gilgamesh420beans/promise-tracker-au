@@ -19,6 +19,7 @@ export interface Milestone { type: string; date: string; label: string | null }
 
 export interface PromiseSummary {
   in_government: boolean;
+  past_government?: string | null;   // label of the ended term the promise belongs to
   last_activity: string;
   inactive_days: number;
   id: string;

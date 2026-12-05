@@ -48,7 +48,8 @@ def promise_dict(p: m.Promise, today: dt.date, full: bool = False) -> dict:
         "needs_primary_source": p.status in (m.Status.DELIVERED, m.Status.BROKEN)
                                 and not any((s or 0) >= STRONG_EVIDENCE for s in status_scores),
         "tried_elsewhere": sorted({c.country for c in p.comparisons}),
-        "in_government": p.term_id is not None,
+        "in_government": p.term_id is not None and p.term is not None and p.term.ended is None,
+        "past_government": p.term.label if p.term is not None and p.term.ended is not None else None,
         "last_activity": last_activity,
         "inactive_days": (today - last_activity).days if p.status in (m.Status.NOT_STARTED, m.Status.IN_PROGRESS) else 0,
         "milestones": [{"type": x.type, "date": x.date, "label": x.label} for x in p.milestones],
