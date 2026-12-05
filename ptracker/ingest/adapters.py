@@ -154,6 +154,39 @@ class StateBillsHtml(Adapter):
         return b
 
 
+@register
+class UpcomingChanges(Adapter):
+    """Hand-checked list of bills before parliament and laws or changes that start soon.
+
+    One CSV (config path), columns: Jurisdiction, Kind (bill | change), Title, Stage, Introduced,
+    Passed, Starts, Summary, Source, Checked, Promise (optional promise ID it would deliver).
+    The automatic bill sources (aph_bills, state_bills) add to the same list as they are switched on.
+    """
+    name = "upcoming"
+
+    def run(self) -> Batch:
+        b = Batch(self.name)
+        path = ROOT / self.cfg["path"]
+        for row in csv.DictReader(io.StringIO(path.read_text(encoding="utf-8-sig"))):
+            title = (row.get("Title") or "").strip()
+            if not title:
+                continue
+            jur, kind = row["Jurisdiction"].strip().upper(), (row.get("Kind") or "bill").strip().lower()
+            url = (row.get("Source") or "").strip() or None
+            ext = re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")[:80]
+            g = lambda k: parse_date(row[k]) if (row.get(k) or "").strip() else None  # noqa: E731
+            b.instruments.append(InstrumentRecord(jur, kind, ext, title, url, stage=(row.get("Stage") or "").strip() or None,
+                                                  introduced_on=g("Introduced"), passed_on=g("Passed"),
+                                                  starts_on=g("Starts"), summary=(row.get("Summary") or "").strip() or None,
+                                                  checked_on=g("Checked"),
+                                                  promise_ref=(row.get("Promise") or "").strip() or None))
+            if url:
+                b.sources.append(SourceRecord(url=url, title=title, kind=SourceKind.LEGISLATION if kind == "bill" else SourceKind.NEWS,
+                                              independence=Independence.INDEPENDENT, jurisdiction=jur,
+                                              published_at=g("Introduced") or g("Passed"), text_for_matching=title))
+        return b
+
+
 # ------------------------------------------------------------- official data
 @register
 class AbsSdmx(Adapter):

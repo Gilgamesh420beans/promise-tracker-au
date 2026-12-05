@@ -54,6 +54,10 @@ class InstrumentRecord:
     introduced_on: dt.date | None = None
     passed_on: dt.date | None = None
     commenced_on: dt.date | None = None
+    starts_on: dt.date | None = None
+    summary: str | None = None
+    checked_on: dt.date | None = None
+    promise_ref: str | None = None
 
 
 @dataclass

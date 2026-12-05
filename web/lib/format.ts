@@ -27,6 +27,13 @@ export function date(iso: string | null | undefined): string {
   return `${d} ${MONTHS[m - 1]} ${y}`;
 }
 
+/** "Oct 2024": short enough for table columns on a phone. */
+export function monthYear(iso: string | null | undefined): string {
+  if (!iso) return "—";
+  const [y, m] = iso.slice(0, 7).split("-").map(Number);
+  return `${MONTHS[m - 1]} ${y}`;
+}
+
 export function band(score: number | null | undefined): string {
   if (score == null) return "Not scored";
   if (score >= 85) return "Very high";

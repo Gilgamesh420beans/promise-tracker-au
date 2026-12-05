@@ -39,7 +39,7 @@ a:hover { color: var(--accent-ink); }
 .stack { display: flex; flex-direction: column; gap: var(--gap, 16px); }
 .row { display: flex; flex-wrap: wrap; gap: var(--gap, 12px); align-items: center; }
 .between { justify-content: space-between; }
-.grid { display: grid; gap: var(--gap, 16px); grid-template-columns: repeat(auto-fit, minmax(var(--min, 300px), 1fr)); }
+.grid { display: grid; gap: var(--gap, 16px); grid-template-columns: repeat(auto-fit, minmax(min(var(--min, 300px), 100%), 1fr)); }
 .mono { font-family: var(--mono); }
 .muted { color: var(--muted); }
 .subtle { color: var(--subtle); font-size: 13px; }
@@ -63,6 +63,13 @@ main { padding: 32px 0 64px; }
 .search input { height: 44px; width: 220px; padding: 0 14px; font: inherit; border: 1.5px solid #C4CCD6; border-radius: 10px; }
 .site-footer { border-top: 1px solid var(--line); background: var(--surface); font-size: 13px; color: var(--muted); }
 .site-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-top: 20px; padding-bottom: 20px; }
+
+/* Nothing may push the page wider than the screen (iOS shows that as cards spilling off the edge) */
+.card, .stack > *, .grid > *, .row > * { min-width: 0; }
+.card { overflow-wrap: break-word; }
+.card a, .card code { overflow-wrap: anywhere; }   /* long links may break anywhere; ordinary words never do */
+table.list td, table.list th { overflow-wrap: normal; }
+.nowrap { white-space: nowrap; }
 
 /* surfaces */
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
@@ -104,7 +111,7 @@ button.chip { font-family: inherit; cursor: pointer; }
 .kofi:hover { color: #0F1B2D; filter: brightness(0.95); }
 
 /* home */
-.hero-buttons { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+.hero-buttons { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); }
 .big-btn { display: flex; flex-direction: column; justify-content: space-between; gap: 28px; min-height: 280px; padding: 34px; border-radius: 20px; text-decoration: none; border: 1px solid var(--line); background: var(--surface); color: var(--ink); box-shadow: 0 12px 32px -16px rgba(15, 27, 45, .18); }
 .big-btn.dark { background: var(--ink); color: #fff; border-color: var(--ink); }
 .big-btn b { font-size: clamp(34px, 4.5vw, 46px); font-weight: 900; line-height: .95; letter-spacing: -.03em; }
@@ -150,6 +157,8 @@ button.chip { font-family: inherit; cursor: pointer; }
 
 /* tables */
 table.list { width: 100%; border-collapse: collapse; font-size: 14px; }
+/* Wide tables scroll sideways inside their card instead of pushing the page wider */
+.table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
 table.list th { text-align: left; font-size: 12px; color: var(--subtle); letter-spacing: .04em; padding: 12px 14px; }
 table.list td { border-top: 1px solid var(--line-2); padding: 12px 14px; vertical-align: top; }
 
@@ -158,7 +167,7 @@ details.ev { border-top: 1px solid var(--line-2); }
 details.ev > summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 1fr auto; gap: 16px; align-items: center; padding: 16px 22px; }
 details.ev > summary::-webkit-details-marker { display: none; }
 details.ev[open] > summary { background: #FAFBFC; }
-.ev-body { padding: 4px 22px 22px; display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.ev-body { padding: 4px 22px 22px; display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); }
 .panel { background: #F6F7F9; border-radius: 12px; padding: 14px; font-size: 13px; display: flex; flex-direction: column; gap: 6px; }
 .factor { display: grid; grid-template-columns: 1fr 70px 32px; gap: 8px; align-items: center; }
 
@@ -172,6 +181,10 @@ details.ev[open] > summary { background: #FAFBFC; }
 
 
 @media (max-width: 640px) {
+  .wrap { padding: 0 14px; }
+  .card { padding: 16px; }
+  table.list { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  table.list th, table.list td { padding: 10px 8px; }
   .tilemap { gap: 6px; grid-template-rows: repeat(5, 64px); }
   .tile { border-width: 4px; padding: 4px 6px; border-radius: 10px; }
   .tile b { font-size: 15px; }

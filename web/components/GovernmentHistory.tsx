@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Government } from "@/lib/types";
 import { StatusPill } from "./ui";
-import { date, party } from "@/lib/format";
+import { date, monthYear, party } from "@/lib/format";
 
 const year = (iso: string) => {
   const d = new Date(iso);
@@ -15,7 +15,9 @@ export default function GovernmentHistory({ governments, generated }: { governme
   const to = year(generated) + 0.3;
   const pct = (y: number) => `${(100 * (y - from)) / (to - from)}%`;
   const ticks: number[] = [];
-  for (let y = from; y <= to; y += (to - from) > 14 ? 2 : 1) ticks.push(y);
+  const span = to - from;   // aim for about 6–8 labels so they never overlap, even on a phone
+  const step = span > 40 ? 10 : span > 20 ? 5 : span > 10 ? 2 : 1;
+  for (let y = Math.ceil(from / step) * step; y <= to; y += step) ticks.push(y);
   const parties = [...new Set(governments.map((g) => g.party))];
 
   return (
@@ -71,14 +73,14 @@ export default function GovernmentHistory({ governments, generated }: { governme
       <details>
         <summary style={{ cursor: "pointer", fontWeight: 700 }}>All {governments.length} governments</summary>
         <table className="list" style={{ marginTop: 10 }}>
-          <thead><tr><th>Government</th><th>Party</th><th>From</th><th>To</th><th>Promises tracked</th></tr></thead>
+          <thead><tr><th>Government</th><th>Party</th><th>From</th><th>To</th><th>Promises</th></tr></thead>
           <tbody>
             {[...governments].reverse().map((g) => (
               <tr key={g.id}>
                 <td style={{ fontWeight: 700 }}>{g.label}</td>
                 <td><span className="pill" style={{ background: party(g.party).colour, color: party(g.party).ink }}>{party(g.party).short}</span></td>
-                <td className="mono">{date(g.start)}</td><td className="mono">{g.end ? date(g.end) : "now"}</td>
-                <td className="mono">{g.promises ? `${g.promises}${g.delivered_pct != null ? ` · ${g.delivered_pct}% delivered` : ""}` : "—"}</td>
+                <td className="mono nowrap" title={date(g.start)}>{monthYear(g.start)}</td><td className="mono nowrap" title={g.end ? date(g.end) : ""}>{g.end ? monthYear(g.end) : "now"}</td>
+                <td className="mono">{g.promises ? <>{g.promises}{g.delivered_pct != null && <><br /><span className="subtle">{g.delivered_pct}% delivered</span></>}</> : "—"}</td>
               </tr>
             ))}
           </tbody>

@@ -190,3 +190,9 @@ export interface Government {
   current: boolean; promises: number; delivered_pct: number | null;
   promise_list: { id: string; title: string; status: string }[];
 }
+
+export interface Upcoming {
+  title: string; kind: "bill" | "change"; stage: string | null; summary: string | null; url: string | null;
+  introduced_on: string | null; passed_on: string | null; starts_on: string | null; checked_on: string | null;
+  promise: { id: string; title: string } | null; passed: boolean;
+}

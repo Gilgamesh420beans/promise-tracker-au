@@ -104,7 +104,8 @@ def apply_batch(session: Session, batch: Batch, today: dt.date | None = None) ->
             inst = m.Instrument(jurisdiction_code=ir.jurisdiction, type=ir.type, external_id=ir.external_id,
                                 title=ir.title)
             session.add(inst)
-        for k in ("title", "url", "stage", "introduced_on", "passed_on", "commenced_on"):
+        for k in ("title", "url", "stage", "introduced_on", "passed_on", "commenced_on", "starts_on", "summary",
+                  "checked_on", "promise_ref"):
             v = getattr(ir, k)
             if v is not None:
                 setattr(inst, k, v)

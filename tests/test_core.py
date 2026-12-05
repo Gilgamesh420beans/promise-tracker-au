@@ -395,3 +395,28 @@ def test_past_state_promises_land_on_the_right_ended_term(tmp_path):
         ended = [p for p in ps if p.term.ended is not None]
         assert ended and all(promise_dict(p, dt.date(2026, 12, 6))["past_government"] for p in ended)
         assert not any(promise_dict(p, dt.date(2026, 12, 6))["in_government"] for p in ended)
+
+
+def test_upcoming_lists_open_bills_and_future_changes_only(tmp_path):
+    from sqlalchemy.orm import Session
+    from ptracker.db import make_engine
+    from ptracker.queries import upcoming
+    eng = make_engine(f"sqlite:///{tmp_path}/up.db")
+    init_db(eng)
+    with Session(eng) as sess:
+        seed(sess)
+        sess.flush()
+        rep = run_adapter(sess, "upcoming", load_config()["upcoming"], offline=False, today=dt.date(2026, 12, 6))
+        assert rep.instruments >= 6 and not rep.errors
+        today = dt.date(2026, 12, 6)
+        qld = upcoming(sess, "QLD", today)
+        assert any(i["kind"] == "bill" and not i["passed"] for i in qld)
+        assert all(i["starts_on"] is None or i["starts_on"] > today for i in qld)
+        sess.add(m.Instrument(jurisdiction_code="FED", type="bill", external_id="x", title="Old bill", stage="Act"))
+        sess.add(m.Instrument(jurisdiction_code="FED", type="change", external_id="y", title="Started",
+                              starts_on=dt.date(2026, 1, 1)))
+        sess.flush()
+        titles = [i["title"] for i in upcoming(sess, "FED", today)]
+        assert "Old bill" not in titles and "Started" not in titles and titles
+        # once a listed change's start date passes it drops off by itself
+        assert len(upcoming(sess, "QLD", dt.date(2027, 2, 2))) < len(qld)

@@ -110,14 +110,14 @@
    "scorecard": {
     "Not started": 0,
     "In progress": 0,
-    "Partly delivered": 0,
-    "Delivered": 5,
+    "Partly delivered": 1,
+    "Delivered": 11,
     "Stalled": 0,
-    "Off track": 0
+    "Off track": 1
    },
-   "total": 5,
+   "total": 13,
    "pace": {
-    "delivered_pct": 100,
+    "delivered_pct": 92,
     "term_elapsed_pct": 53
    }
   },
@@ -2897,6 +2897,14 @@
    },
    "similar_elsewhere": [
     {
+     "id": "qld-lnp-abolish-stamp-duty-for-first-home-buyers-buying-or-building-",
+     "title": "Abolish stamp duty for first home buyers buying or building a new home",
+     "jurisdiction": "QLD",
+     "party": "lnp",
+     "status": "Delivered",
+     "made_on": "2024-10-26"
+    },
+    {
      "id": "tas-lib-help-400-more-tasmanians-buy-a-first-home-through-stamp-duty",
      "title": "Help 400 more Tasmanians buy a first home through stamp duty relief",
      "jurisdiction": "TAS",
@@ -3136,6 +3144,14 @@
      "party": "alp",
      "status": "In progress",
      "made_on": "2026-03-21"
+    },
+    {
+     "id": "qld-lnp-abolish-stamp-duty-for-first-home-buyers-buying-or-building-",
+     "title": "Abolish stamp duty for first home buyers buying or building a new home",
+     "jurisdiction": "QLD",
+     "party": "lnp",
+     "status": "Delivered",
+     "made_on": "2024-10-26"
     }
    ]
   },
@@ -4050,7 +4066,16 @@
     "did_not_work": 0,
     "unsupported": 0
    },
-   "similar_elsewhere": []
+   "similar_elsewhere": [
+    {
+     "id": "qld-lnp-stop-the-payroll-tax-on-gp-clinics-patients-tax",
+     "title": "Stop the payroll tax on GP clinics ('patients' tax')",
+     "jurisdiction": "QLD",
+     "party": "lnp",
+     "status": "Delivered",
+     "made_on": "2024-10-26"
+    }
+   ]
   },
   "act-alp-hire-800-more-healthcare-workers": {
    "id": "act-alp-hire-800-more-healthcare-workers",
@@ -4508,6 +4533,14 @@
     "unsupported": 0
    },
    "similar_elsewhere": [
+    {
+     "id": "qld-lnp-abolish-stamp-duty-for-first-home-buyers-buying-or-building-",
+     "title": "Abolish stamp duty for first home buyers buying or building a new home",
+     "jurisdiction": "QLD",
+     "party": "lnp",
+     "status": "Delivered",
+     "made_on": "2024-10-26"
+    },
     {
      "id": "tas-lib-triple-the-first-home-owner-grant",
      "title": "Triple the First Home Owner Grant",
@@ -7664,6 +7697,14 @@
      "party": "lib",
      "status": "Partly delivered",
      "made_on": "2016-07-02"
+    },
+    {
+     "id": "qld-lnp-stop-the-payroll-tax-on-gp-clinics-patients-tax",
+     "title": "Stop the payroll tax on GP clinics ('patients' tax')",
+     "jurisdiction": "QLD",
+     "party": "lnp",
+     "status": "Delivered",
+     "made_on": "2024-10-26"
     }
    ]
   },
@@ -8008,6 +8049,941 @@
      "government_claim": true,
      "relation": null,
      "ai_summary": "The moratorium and inquiry went ahead; the government accepted all 135 recommendations and lifted the moratorium in April 2018.",
+     "ai_quote": null,
+     "figures": []
+    }
+   ],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
+  },
+  "qld-lnp-abolish-stamp-duty-for-first-home-buyers-buying-or-building-": {
+   "id": "qld-lnp-abolish-stamp-duty-for-first-home-buyers-buying-or-building-",
+   "title": "Abolish stamp duty for first home buyers buying or building a new home",
+   "jurisdiction": "QLD",
+   "party": "lnp",
+   "portfolio": "Housing",
+   "topics": [
+    "housing"
+   ],
+   "issues": [
+    "housing",
+    "cost-of-living",
+    "budget-tax"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "2024-10-26",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Delivered",
+   "board_column": "Delivered",
+   "outcome": null,
+   "delivered_on": "2025-05-01",
+   "last_change": "2025-05-01",
+   "days_overdue": 0,
+   "confidence": 61.2,
+   "confidence_band": "Moderate",
+   "needs_primary_source": true,
+   "tried_elsewhere": [],
+   "in_government": true,
+   "past_government": null,
+   "last_activity": "2025-05-01",
+   "inactive_days": 0,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://statements.qld.gov.au/statements/101720",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2024-10-26",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "Delivered",
+     "outcome": null,
+     "date": "2025-05-01",
+     "reason": "Initial research: Legislated in February 2025 and in effect from 1 May 2025 for new homes and vacant land, at any price. Source is the government's own statement.",
+     "approved_by": "initial research (sourced)",
+     "automatic": false,
+     "evidence_source_ids": [
+      332
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 332,
+     "title": "Legislated in February 2025 and in effect from 1 May 2025 for new homes and vacant land, at any price.",
+     "url": "https://statements.qld.gov.au/statements/102479",
+     "publisher": "statements.qld.gov.au",
+     "kind": "ministerial_release",
+     "published_at": "2025-05-01",
+     "reliability": 61.2,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 70.0,
+       "I": 40.0,
+       "H": 95.0,
+       "C": 20.0,
+       "X": 50.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 61.2,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": null,
+     "label": null,
+     "government_claim": true,
+     "relation": null,
+     "ai_summary": "Legislated in February 2025 and in effect from 1 May 2025 for new homes and vacant land, at any price.",
+     "ai_quote": null,
+     "figures": []
+    }
+   ],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": [
+    {
+     "id": "sa-alp-abolish-stamp-duty-for-downsizers",
+     "title": "Abolish stamp duty for downsizers",
+     "jurisdiction": "SA",
+     "party": "alp",
+     "status": "In progress",
+     "made_on": "2026-03-21"
+    },
+    {
+     "id": "nt-clp-homegrown-territory-50-000-grant-for-first-home-buyers-build",
+     "title": "HomeGrown Territory: $50,000 grant for first home buyers building or buying new",
+     "jurisdiction": "NT",
+     "party": "clp",
+     "status": "Delivered",
+     "made_on": "2024-08-24"
+    },
+    {
+     "id": "tas-lib-help-400-more-tasmanians-buy-a-first-home-through-stamp-duty",
+     "title": "Help 400 more Tasmanians buy a first home through stamp duty relief",
+     "jurisdiction": "TAS",
+     "party": "lib",
+     "status": "Delivered",
+     "made_on": "2025-07-19"
+    },
+    {
+     "id": "tas-lib-triple-the-first-home-owner-grant",
+     "title": "Triple the First Home Owner Grant",
+     "jurisdiction": "TAS",
+     "party": "lib",
+     "status": "Delivered",
+     "made_on": "2025-07-19"
+    }
+   ]
+  },
+  "qld-lnp-stop-the-payroll-tax-on-gp-clinics-patients-tax": {
+   "id": "qld-lnp-stop-the-payroll-tax-on-gp-clinics-patients-tax",
+   "title": "Stop the payroll tax on GP clinics ('patients' tax')",
+   "jurisdiction": "QLD",
+   "party": "lnp",
+   "portfolio": "Health",
+   "topics": [
+    "health"
+   ],
+   "issues": [
+    "health",
+    "cost-of-living",
+    "budget-tax"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "2024-10-26",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Delivered",
+   "board_column": "Delivered",
+   "outcome": null,
+   "delivered_on": "2025-02-20",
+   "last_change": "2025-02-20",
+   "days_overdue": 0,
+   "confidence": 61.2,
+   "confidence_band": "Moderate",
+   "needs_primary_source": true,
+   "tried_elsewhere": [],
+   "in_government": true,
+   "past_government": null,
+   "last_activity": "2025-02-20",
+   "inactive_days": 0,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://lnp.org.au/news/lnp-will-stop-labors-patients-tax",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2024-10-26",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "Delivered",
+     "outcome": null,
+     "date": "2025-02-20",
+     "reason": "Initial research: GPs exempted from payroll tax and the mental health levy; legislated February 2025. Labor had made the same promise. Source is the government's own statement.",
+     "approved_by": "initial research (sourced)",
+     "automatic": false,
+     "evidence_source_ids": [
+      333
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 333,
+     "title": "GPs exempted from payroll tax and the mental health levy; legislated February 2025. Labor had made the same promise.",
+     "url": "https://statements.qld.gov.au/statements/102061",
+     "publisher": "statements.qld.gov.au",
+     "kind": "ministerial_release",
+     "published_at": "2025-02-20",
+     "reliability": 61.2,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 70.0,
+       "I": 40.0,
+       "H": 95.0,
+       "C": 20.0,
+       "X": 50.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 61.2,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": null,
+     "label": null,
+     "government_claim": true,
+     "relation": null,
+     "ai_summary": "GPs exempted from payroll tax and the mental health levy; legislated February 2025. Labor had made the same promise.",
+     "ai_quote": null,
+     "figures": []
+    }
+   ],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
+  },
+  "qld-lnp-no-new-stadium-for-the-2032-olympics": {
+   "id": "qld-lnp-no-new-stadium-for-the-2032-olympics",
+   "title": "No new stadium for the 2032 Olympics",
+   "jurisdiction": "QLD",
+   "party": "lnp",
+   "portfolio": "2032 Games",
+   "topics": [
+    "2032 games"
+   ],
+   "issues": [
+    "transport",
+    "budget-tax"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "2024-10-26",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Broken",
+   "board_column": "Off track",
+   "outcome": null,
+   "delivered_on": null,
+   "last_change": "2025-03-25",
+   "days_overdue": 0,
+   "confidence": 64.0,
+   "confidence_band": "Moderate",
+   "needs_primary_source": true,
+   "tried_elsewhere": [],
+   "in_government": true,
+   "past_government": null,
+   "last_activity": "2025-03-25",
+   "inactive_days": 0,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://www.parliament.qld.gov.au/Work-of-the-Assembly/Tabled-Papers/docs/5824t0271/5824t271.pdf",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2024-10-26",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "Broken",
+     "outcome": null,
+     "date": "2025-03-25",
+     "reason": "Initial research: In March 2025 the government announced a new 63,000-seat stadium at Victoria Park after its 100-day review. The Premier acknowledged the change.",
+     "approved_by": "initial research (sourced)",
+     "automatic": false,
+     "evidence_source_ids": [
+      334
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 334,
+     "title": "In March 2025 the government announced a new 63,000-seat stadium at Victoria Park after its 100-day review. The Premier acknowledged the change.",
+     "url": "https://www.rnz.co.nz/news/top/547487/new-brisbane-stadium-to-be-built-at-victoria-park-for-2032-olympic-and-paralympic-games",
+     "publisher": "rnz.co.nz",
+     "kind": "news",
+     "published_at": "2025-03-25",
+     "reliability": 64.0,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 70.0,
+       "I": 100.0,
+       "H": 50.0,
+       "C": 20.0,
+       "X": 25.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 64.0,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": null,
+     "label": null,
+     "government_claim": false,
+     "relation": null,
+     "ai_summary": "In March 2025 the government announced a new 63,000-seat stadium at Victoria Park after its 100-day review. The Premier acknowledged the change.",
+     "ai_quote": null,
+     "figures": []
+    }
+   ],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
+  },
+  "qld-lnp-repeal-the-path-to-treaty-act-and-end-the-truth-telling-inqu": {
+   "id": "qld-lnp-repeal-the-path-to-treaty-act-and-end-the-truth-telling-inqu",
+   "title": "Repeal the Path to Treaty Act and end the Truth-telling Inquiry",
+   "jurisdiction": "QLD",
+   "party": "lnp",
+   "portfolio": "First Nations",
+   "topics": [
+    "first nations"
+   ],
+   "issues": [
+    "first-nations"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "2024-10-26",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Delivered",
+   "board_column": "Delivered",
+   "outcome": null,
+   "delivered_on": "2024-11-28",
+   "last_change": "2024-11-28",
+   "days_overdue": 0,
+   "confidence": 61.2,
+   "confidence_band": "Moderate",
+   "needs_primary_source": true,
+   "tried_elsewhere": [],
+   "in_government": true,
+   "past_government": null,
+   "last_activity": "2024-11-28",
+   "inactive_days": 0,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://humanrights.gov.au/about-us/news/ending-qld-truth-telling-and-healing-inquiry-harmful-and-divisive",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2024-10-26",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "Delivered",
+     "outcome": null,
+     "date": "2024-11-28",
+     "reason": "Initial research: Repealed through the Olympic Games arrangements bill passed in November 2024. Source is the government's own statement.",
+     "approved_by": "initial research (sourced)",
+     "automatic": false,
+     "evidence_source_ids": [
+      335
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 335,
+     "title": "Repealed through the Olympic Games arrangements bill passed in November 2024.",
+     "url": "https://statements.qld.gov.au/statements/101654",
+     "publisher": "statements.qld.gov.au",
+     "kind": "ministerial_release",
+     "published_at": "2024-11-28",
+     "reliability": 61.2,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 70.0,
+       "I": 40.0,
+       "H": 95.0,
+       "C": 20.0,
+       "X": 50.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 61.2,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": null,
+     "label": null,
+     "government_claim": true,
+     "relation": null,
+     "ai_summary": "Repealed through the Olympic Games arrangements bill passed in November 2024.",
+     "ai_quote": null,
+     "figures": []
+    }
+   ],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
+  },
+  "qld-lnp-scrap-the-pioneer-burdekin-pumped-hydro-project-and-build-sm": {
+   "id": "qld-lnp-scrap-the-pioneer-burdekin-pumped-hydro-project-and-build-sm",
+   "title": "Scrap the Pioneer-Burdekin pumped hydro project and build smaller ones",
+   "jurisdiction": "QLD",
+   "party": "lnp",
+   "portfolio": "Energy",
+   "topics": [
+    "energy"
+   ],
+   "issues": [
+    "energy-climate"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "2024-10-26",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Partly delivered",
+   "board_column": "Partly delivered",
+   "outcome": null,
+   "delivered_on": "2024-11-04",
+   "last_change": "2024-11-04",
+   "days_overdue": 0,
+   "confidence": 64.0,
+   "confidence_band": "Moderate",
+   "needs_primary_source": false,
+   "tried_elsewhere": [],
+   "in_government": true,
+   "past_government": null,
+   "last_activity": "2024-11-04",
+   "inactive_days": 0,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://au.news.yahoo.com/labor-sprays-pledge-pull-plug-054919568.html",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2024-10-26",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "Partly delivered",
+     "outcome": null,
+     "date": "2024-11-04",
+     "reason": "Initial research: The project was scrapped within days of taking office. The promised smaller pumped hydro projects had not been chosen at last check.",
+     "approved_by": "initial research (sourced)",
+     "automatic": false,
+     "evidence_source_ids": [
+      336
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 336,
+     "title": "The project was scrapped within days of taking office. The promised smaller pumped hydro projects had not been chosen at last check.",
+     "url": "https://esdnews.com.au/crisafulli-scraps-pioneer-burdekin-pumped-hydro-project/",
+     "publisher": "esdnews.com.au",
+     "kind": "news",
+     "published_at": "2024-11-04",
+     "reliability": 64.0,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 70.0,
+       "I": 100.0,
+       "H": 50.0,
+       "C": 20.0,
+       "X": 25.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 64.0,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": null,
+     "label": null,
+     "government_claim": false,
+     "relation": null,
+     "ai_summary": "The project was scrapped within days of taking office. The promised smaller pumped hydro projects had not been chosen at last check.",
+     "ai_quote": null,
+     "figures": []
+    }
+   ],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
+  },
+  "qld-lnp-daniel-s-law-a-public-child-sex-offender-register": {
+   "id": "qld-lnp-daniel-s-law-a-public-child-sex-offender-register",
+   "title": "Daniel's Law: a public child sex offender register",
+   "jurisdiction": "QLD",
+   "party": "lnp",
+   "portfolio": "Community safety",
+   "topics": [
+    "community safety"
+   ],
+   "issues": [
+    "crime-justice"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "2024-10-26",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Delivered",
+   "board_column": "Delivered",
+   "outcome": null,
+   "delivered_on": "2025-12-31",
+   "last_change": "2025-12-31",
+   "days_overdue": 0,
+   "confidence": 61.2,
+   "confidence_band": "Moderate",
+   "needs_primary_source": true,
+   "tried_elsewhere": [],
+   "in_government": true,
+   "past_government": null,
+   "last_activity": "2025-12-31",
+   "inactive_days": 0,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://statements.qld.gov.au/statements/103379",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2024-10-26",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "Delivered",
+     "outcome": null,
+     "date": "2025-12-31",
+     "reason": "Initial research: Passed on 30 October 2025; the register opened on 31 December 2025. Source is the government's own statement.",
+     "approved_by": "initial research (sourced)",
+     "automatic": false,
+     "evidence_source_ids": [
+      337
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 337,
+     "title": "Passed on 30 October 2025; the register opened on 31 December 2025.",
+     "url": "https://statements.qld.gov.au/statements/103812",
+     "publisher": "statements.qld.gov.au",
+     "kind": "ministerial_release",
+     "published_at": "2025-12-31",
+     "reliability": 61.2,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 70.0,
+       "I": 40.0,
+       "H": 95.0,
+       "C": 20.0,
+       "X": 50.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 61.2,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": null,
+     "label": null,
+     "government_claim": true,
+     "relation": null,
+     "ai_summary": "Passed on 30 October 2025; the register opened on 31 December 2025.",
+     "ai_quote": null,
+     "figures": []
+    }
+   ],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
+  },
+  "qld-lnp-re-establish-the-bruce-highway-advisory-council": {
+   "id": "qld-lnp-re-establish-the-bruce-highway-advisory-council",
+   "title": "Re-establish the Bruce Highway Advisory Council",
+   "jurisdiction": "QLD",
+   "party": "lnp",
+   "portfolio": "Roads",
+   "topics": [
+    "roads"
+   ],
+   "issues": [
+    "transport"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "2024-10-26",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Delivered",
+   "board_column": "Delivered",
+   "outcome": null,
+   "delivered_on": "2024-12-18",
+   "last_change": "2024-12-18",
+   "days_overdue": 0,
+   "confidence": 61.2,
+   "confidence_band": "Moderate",
+   "needs_primary_source": true,
+   "tried_elsewhere": [],
+   "in_government": true,
+   "past_government": null,
+   "last_activity": "2024-12-18",
+   "inactive_days": 0,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://statements.qld.gov.au/statements/101758",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2024-10-26",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "Delivered",
+     "outcome": null,
+     "date": "2024-12-18",
+     "reason": "Initial research: The council was re-established and met in December 2024 (government statement). Source is the government's own statement.",
+     "approved_by": "initial research (sourced)",
+     "automatic": false,
+     "evidence_source_ids": [
+      338
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 338,
+     "title": "The council was re-established and met in December 2024 (government statement).",
+     "url": "https://statements.qld.gov.au/statements/101758",
+     "publisher": "statements.qld.gov.au",
+     "kind": "ministerial_release",
+     "published_at": "2024-12-18",
+     "reliability": 61.2,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 70.0,
+       "I": 40.0,
+       "H": 95.0,
+       "C": 20.0,
+       "X": 50.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 61.2,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": null,
+     "label": null,
+     "government_claim": true,
+     "relation": null,
+     "ai_summary": "The council was re-established and met in December 2024 (government statement).",
+     "ai_quote": null,
+     "figures": []
+    }
+   ],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
+  },
+  "qld-lnp-publish-real-time-hospital-data": {
+   "id": "qld-lnp-publish-real-time-hospital-data",
+   "title": "Publish real-time hospital data",
+   "jurisdiction": "QLD",
+   "party": "lnp",
+   "portfolio": "Health",
+   "topics": [
+    "health"
+   ],
+   "issues": [
+    "health",
+    "integrity"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "2024-10-26",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Delivered",
+   "board_column": "Delivered",
+   "outcome": null,
+   "delivered_on": "2025-02-19",
+   "last_change": "2025-02-19",
+   "days_overdue": 0,
+   "confidence": 61.2,
+   "confidence_band": "Moderate",
+   "needs_primary_source": true,
+   "tried_elsewhere": [],
+   "in_government": true,
+   "past_government": null,
+   "last_activity": "2024-12-12",
+   "inactive_days": 0,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://documents.parliament.qld.gov.au/speeches/spk2025/David_Crisafulli-Broadwater-20250219-465293720539.pdf",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2024-10-26",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "Delivered",
+     "outcome": null,
+     "date": "2025-02-19",
+     "reason": "Initial research: Premier told Parliament the data was live as part of the 100-day plan; independent confirmation still needed. Source is the government's own statement.",
+     "approved_by": "initial research (sourced)",
+     "automatic": false,
+     "evidence_source_ids": [
+      261
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 261,
+     "title": "Legislated by the end of 2024 as part of the Making Queensland Safer Laws (Premier's statement to Parliament).",
+     "url": "https://documents.parliament.qld.gov.au/speeches/spk2025/David_Crisafulli-Broadwater-20250219-465293720539.pdf",
+     "publisher": "documents.parliament.qld.gov.au",
+     "kind": "ministerial_release",
+     "published_at": "2024-12-12",
+     "reliability": 61.2,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 70.0,
+       "I": 40.0,
+       "H": 95.0,
+       "C": 20.0,
+       "X": 50.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 61.2,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": null,
+     "label": null,
+     "government_claim": true,
+     "relation": null,
+     "ai_summary": "Premier told Parliament the data was live as part of the 100-day plan; independent confirmation still needed.",
      "ai_quote": null,
      "figures": []
     }
@@ -8732,7 +9708,41 @@
     },
     {
      "name": "Partly delivered",
-     "items": []
+     "items": [
+      {
+       "id": "qld-lnp-scrap-the-pioneer-burdekin-pumped-hydro-project-and-build-sm",
+       "title": "Scrap the Pioneer-Burdekin pumped hydro project and build smaller ones",
+       "jurisdiction": "QLD",
+       "party": "lnp",
+       "portfolio": "Energy",
+       "topics": [
+        "energy"
+       ],
+       "issues": [
+        "energy-climate"
+       ],
+       "origin": "official list",
+       "is_aspiration": false,
+       "made_on": "2024-10-26",
+       "deadline": null,
+       "cost_aud": null,
+       "status": "Partly delivered",
+       "board_column": "Partly delivered",
+       "outcome": null,
+       "delivered_on": "2024-11-04",
+       "last_change": "2024-11-04",
+       "days_overdue": 0,
+       "confidence": 64.0,
+       "confidence_band": "Moderate",
+       "needs_primary_source": false,
+       "tried_elsewhere": [],
+       "in_government": true,
+       "past_government": null,
+       "last_activity": "2024-11-04",
+       "inactive_days": 0,
+       "milestones": []
+      }
+     ]
     },
     {
      "name": "Delivered",
@@ -8901,6 +9911,209 @@
        "last_activity": "2024-12-10",
        "inactive_days": 0,
        "milestones": []
+      },
+      {
+       "id": "qld-lnp-abolish-stamp-duty-for-first-home-buyers-buying-or-building-",
+       "title": "Abolish stamp duty for first home buyers buying or building a new home",
+       "jurisdiction": "QLD",
+       "party": "lnp",
+       "portfolio": "Housing",
+       "topics": [
+        "housing"
+       ],
+       "issues": [
+        "housing",
+        "cost-of-living",
+        "budget-tax"
+       ],
+       "origin": "official list",
+       "is_aspiration": false,
+       "made_on": "2024-10-26",
+       "deadline": null,
+       "cost_aud": null,
+       "status": "Delivered",
+       "board_column": "Delivered",
+       "outcome": null,
+       "delivered_on": "2025-05-01",
+       "last_change": "2025-05-01",
+       "days_overdue": 0,
+       "confidence": 61.2,
+       "confidence_band": "Moderate",
+       "needs_primary_source": true,
+       "tried_elsewhere": [],
+       "in_government": true,
+       "past_government": null,
+       "last_activity": "2025-05-01",
+       "inactive_days": 0,
+       "milestones": []
+      },
+      {
+       "id": "qld-lnp-stop-the-payroll-tax-on-gp-clinics-patients-tax",
+       "title": "Stop the payroll tax on GP clinics ('patients' tax')",
+       "jurisdiction": "QLD",
+       "party": "lnp",
+       "portfolio": "Health",
+       "topics": [
+        "health"
+       ],
+       "issues": [
+        "health",
+        "cost-of-living",
+        "budget-tax"
+       ],
+       "origin": "official list",
+       "is_aspiration": false,
+       "made_on": "2024-10-26",
+       "deadline": null,
+       "cost_aud": null,
+       "status": "Delivered",
+       "board_column": "Delivered",
+       "outcome": null,
+       "delivered_on": "2025-02-20",
+       "last_change": "2025-02-20",
+       "days_overdue": 0,
+       "confidence": 61.2,
+       "confidence_band": "Moderate",
+       "needs_primary_source": true,
+       "tried_elsewhere": [],
+       "in_government": true,
+       "past_government": null,
+       "last_activity": "2025-02-20",
+       "inactive_days": 0,
+       "milestones": []
+      },
+      {
+       "id": "qld-lnp-repeal-the-path-to-treaty-act-and-end-the-truth-telling-inqu",
+       "title": "Repeal the Path to Treaty Act and end the Truth-telling Inquiry",
+       "jurisdiction": "QLD",
+       "party": "lnp",
+       "portfolio": "First Nations",
+       "topics": [
+        "first nations"
+       ],
+       "issues": [
+        "first-nations"
+       ],
+       "origin": "official list",
+       "is_aspiration": false,
+       "made_on": "2024-10-26",
+       "deadline": null,
+       "cost_aud": null,
+       "status": "Delivered",
+       "board_column": "Delivered",
+       "outcome": null,
+       "delivered_on": "2024-11-28",
+       "last_change": "2024-11-28",
+       "days_overdue": 0,
+       "confidence": 61.2,
+       "confidence_band": "Moderate",
+       "needs_primary_source": true,
+       "tried_elsewhere": [],
+       "in_government": true,
+       "past_government": null,
+       "last_activity": "2024-11-28",
+       "inactive_days": 0,
+       "milestones": []
+      },
+      {
+       "id": "qld-lnp-daniel-s-law-a-public-child-sex-offender-register",
+       "title": "Daniel's Law: a public child sex offender register",
+       "jurisdiction": "QLD",
+       "party": "lnp",
+       "portfolio": "Community safety",
+       "topics": [
+        "community safety"
+       ],
+       "issues": [
+        "crime-justice"
+       ],
+       "origin": "official list",
+       "is_aspiration": false,
+       "made_on": "2024-10-26",
+       "deadline": null,
+       "cost_aud": null,
+       "status": "Delivered",
+       "board_column": "Delivered",
+       "outcome": null,
+       "delivered_on": "2025-12-31",
+       "last_change": "2025-12-31",
+       "days_overdue": 0,
+       "confidence": 61.2,
+       "confidence_band": "Moderate",
+       "needs_primary_source": true,
+       "tried_elsewhere": [],
+       "in_government": true,
+       "past_government": null,
+       "last_activity": "2025-12-31",
+       "inactive_days": 0,
+       "milestones": []
+      },
+      {
+       "id": "qld-lnp-re-establish-the-bruce-highway-advisory-council",
+       "title": "Re-establish the Bruce Highway Advisory Council",
+       "jurisdiction": "QLD",
+       "party": "lnp",
+       "portfolio": "Roads",
+       "topics": [
+        "roads"
+       ],
+       "issues": [
+        "transport"
+       ],
+       "origin": "official list",
+       "is_aspiration": false,
+       "made_on": "2024-10-26",
+       "deadline": null,
+       "cost_aud": null,
+       "status": "Delivered",
+       "board_column": "Delivered",
+       "outcome": null,
+       "delivered_on": "2024-12-18",
+       "last_change": "2024-12-18",
+       "days_overdue": 0,
+       "confidence": 61.2,
+       "confidence_band": "Moderate",
+       "needs_primary_source": true,
+       "tried_elsewhere": [],
+       "in_government": true,
+       "past_government": null,
+       "last_activity": "2024-12-18",
+       "inactive_days": 0,
+       "milestones": []
+      },
+      {
+       "id": "qld-lnp-publish-real-time-hospital-data",
+       "title": "Publish real-time hospital data",
+       "jurisdiction": "QLD",
+       "party": "lnp",
+       "portfolio": "Health",
+       "topics": [
+        "health"
+       ],
+       "issues": [
+        "health",
+        "integrity"
+       ],
+       "origin": "official list",
+       "is_aspiration": false,
+       "made_on": "2024-10-26",
+       "deadline": null,
+       "cost_aud": null,
+       "status": "Delivered",
+       "board_column": "Delivered",
+       "outcome": null,
+       "delivered_on": "2025-02-19",
+       "last_change": "2025-02-19",
+       "days_overdue": 0,
+       "confidence": 61.2,
+       "confidence_band": "Moderate",
+       "needs_primary_source": true,
+       "tried_elsewhere": [],
+       "in_government": true,
+       "past_government": null,
+       "last_activity": "2024-12-12",
+       "inactive_days": 0,
+       "milestones": []
       }
      ]
     },
@@ -8910,14 +10123,54 @@
     },
     {
      "name": "Off track",
-     "items": []
+     "items": [
+      {
+       "id": "qld-lnp-no-new-stadium-for-the-2032-olympics",
+       "title": "No new stadium for the 2032 Olympics",
+       "jurisdiction": "QLD",
+       "party": "lnp",
+       "portfolio": "2032 Games",
+       "topics": [
+        "2032 games"
+       ],
+       "issues": [
+        "transport",
+        "budget-tax"
+       ],
+       "origin": "official list",
+       "is_aspiration": false,
+       "made_on": "2024-10-26",
+       "deadline": null,
+       "cost_aud": null,
+       "status": "Broken",
+       "board_column": "Off track",
+       "outcome": null,
+       "delivered_on": null,
+       "last_change": "2025-03-25",
+       "days_overdue": 0,
+       "confidence": 64.0,
+       "confidence_band": "Moderate",
+       "needs_primary_source": true,
+       "tried_elsewhere": [],
+       "in_government": true,
+       "past_government": null,
+       "last_activity": "2025-03-25",
+       "inactive_days": 0,
+       "milestones": []
+      }
+     ]
     }
    ],
    "swimlane": "portfolio",
    "lanes": [
     "2032 Games",
+    "Community safety",
+    "Energy",
+    "First Nations",
+    "Health",
     "Housing",
     "Industrial relations",
+    "Roads",
     "Transport",
     "Youth justice"
    ],
@@ -12163,6 +13416,86 @@
       "end": 2024.9398907103825,
       "deadline": null,
       "milestones": []
+     },
+     {
+      "id": "qld-lnp-abolish-stamp-duty-for-first-home-buyers-buying-or-building-",
+      "title": "Abolish stamp duty for first home buyers buying or building a new home",
+      "lane": "Housing",
+      "status": "Delivered",
+      "start": 2024.8169398907103,
+      "end": 2025.3287671232877,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "qld-lnp-stop-the-payroll-tax-on-gp-clinics-patients-tax",
+      "title": "Stop the payroll tax on GP clinics ('patients' tax')",
+      "lane": "Health",
+      "status": "Delivered",
+      "start": 2024.8169398907103,
+      "end": 2025.13698630137,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "qld-lnp-no-new-stadium-for-the-2032-olympics",
+      "title": "No new stadium for the 2032 Olympics",
+      "lane": "2032 Games",
+      "status": "Broken",
+      "start": 2024.8169398907103,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "qld-lnp-repeal-the-path-to-treaty-act-and-end-the-truth-telling-inqu",
+      "title": "Repeal the Path to Treaty Act and end the Truth-telling Inquiry",
+      "lane": "First Nations",
+      "status": "Delivered",
+      "start": 2024.8169398907103,
+      "end": 2024.9071038251366,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "qld-lnp-scrap-the-pioneer-burdekin-pumped-hydro-project-and-build-sm",
+      "title": "Scrap the Pioneer-Burdekin pumped hydro project and build smaller ones",
+      "lane": "Energy",
+      "status": "Partly delivered",
+      "start": 2024.8169398907103,
+      "end": 2024.8415300546449,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "qld-lnp-daniel-s-law-a-public-child-sex-offender-register",
+      "title": "Daniel's Law: a public child sex offender register",
+      "lane": "Community safety",
+      "status": "Delivered",
+      "start": 2024.8169398907103,
+      "end": 2025.9972602739726,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "qld-lnp-re-establish-the-bruce-highway-advisory-council",
+      "title": "Re-establish the Bruce Highway Advisory Council",
+      "lane": "Roads",
+      "status": "Delivered",
+      "start": 2024.8169398907103,
+      "end": 2024.9617486338798,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "qld-lnp-publish-real-time-hospital-data",
+      "title": "Publish real-time hospital data",
+      "lane": "Health",
+      "status": "Delivered",
+      "start": 2024.8169398907103,
+      "end": 2025.1342465753426,
+      "deadline": null,
+      "milestones": []
      }
     ],
     "groups": [
@@ -12170,14 +13503,24 @@
       "key": "2024-10",
       "label": "Oct 2024",
       "counts": {
-       "Delivered": 5
+       "Delivered": 11,
+       "Broken": 1,
+       "Partly delivered": 1
       },
       "promise_ids": [
        "qld-lnp-adult-crime-adult-time-youth-justice-laws",
        "qld-lnp-make-50-cent-public-transport-fares-permanent",
        "qld-lnp-scrap-the-best-practice-industry-conditions-on-government-bu",
        "qld-lnp-boost-the-first-home-owner-grant-to-30-000",
-       "qld-lnp-set-up-an-independent-olympic-and-paralympic-games-infrastru"
+       "qld-lnp-set-up-an-independent-olympic-and-paralympic-games-infrastru",
+       "qld-lnp-abolish-stamp-duty-for-first-home-buyers-buying-or-building-",
+       "qld-lnp-stop-the-payroll-tax-on-gp-clinics-patients-tax",
+       "qld-lnp-no-new-stadium-for-the-2032-olympics",
+       "qld-lnp-repeal-the-path-to-treaty-act-and-end-the-truth-telling-inqu",
+       "qld-lnp-scrap-the-pioneer-burdekin-pumped-hydro-project-and-build-sm",
+       "qld-lnp-daniel-s-law-a-public-child-sex-offender-register",
+       "qld-lnp-re-establish-the-bruce-highway-advisory-council",
+       "qld-lnp-publish-real-time-hospital-data"
       ]
      }
     ]
@@ -12283,6 +13626,86 @@
       "end": 2024.9398907103825,
       "deadline": null,
       "milestones": []
+     },
+     {
+      "id": "qld-lnp-abolish-stamp-duty-for-first-home-buyers-buying-or-building-",
+      "title": "Abolish stamp duty for first home buyers buying or building a new home",
+      "lane": "Housing",
+      "status": "Delivered",
+      "start": 2024.8169398907103,
+      "end": 2025.3287671232877,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "qld-lnp-stop-the-payroll-tax-on-gp-clinics-patients-tax",
+      "title": "Stop the payroll tax on GP clinics ('patients' tax')",
+      "lane": "Health",
+      "status": "Delivered",
+      "start": 2024.8169398907103,
+      "end": 2025.13698630137,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "qld-lnp-no-new-stadium-for-the-2032-olympics",
+      "title": "No new stadium for the 2032 Olympics",
+      "lane": "2032 Games",
+      "status": "Broken",
+      "start": 2024.8169398907103,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "qld-lnp-repeal-the-path-to-treaty-act-and-end-the-truth-telling-inqu",
+      "title": "Repeal the Path to Treaty Act and end the Truth-telling Inquiry",
+      "lane": "First Nations",
+      "status": "Delivered",
+      "start": 2024.8169398907103,
+      "end": 2024.9071038251366,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "qld-lnp-scrap-the-pioneer-burdekin-pumped-hydro-project-and-build-sm",
+      "title": "Scrap the Pioneer-Burdekin pumped hydro project and build smaller ones",
+      "lane": "Energy",
+      "status": "Partly delivered",
+      "start": 2024.8169398907103,
+      "end": 2024.8415300546449,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "qld-lnp-daniel-s-law-a-public-child-sex-offender-register",
+      "title": "Daniel's Law: a public child sex offender register",
+      "lane": "Community safety",
+      "status": "Delivered",
+      "start": 2024.8169398907103,
+      "end": 2025.9972602739726,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "qld-lnp-re-establish-the-bruce-highway-advisory-council",
+      "title": "Re-establish the Bruce Highway Advisory Council",
+      "lane": "Roads",
+      "status": "Delivered",
+      "start": 2024.8169398907103,
+      "end": 2024.9617486338798,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "qld-lnp-publish-real-time-hospital-data",
+      "title": "Publish real-time hospital data",
+      "lane": "Health",
+      "status": "Delivered",
+      "start": 2024.8169398907103,
+      "end": 2025.1342465753426,
+      "deadline": null,
+      "milestones": []
      }
     ],
     "groups": [
@@ -12290,14 +13713,24 @@
       "key": "2024-Q4",
       "label": "Q4 2024",
       "counts": {
-       "Delivered": 5
+       "Delivered": 11,
+       "Broken": 1,
+       "Partly delivered": 1
       },
       "promise_ids": [
        "qld-lnp-adult-crime-adult-time-youth-justice-laws",
        "qld-lnp-make-50-cent-public-transport-fares-permanent",
        "qld-lnp-scrap-the-best-practice-industry-conditions-on-government-bu",
        "qld-lnp-boost-the-first-home-owner-grant-to-30-000",
-       "qld-lnp-set-up-an-independent-olympic-and-paralympic-games-infrastru"
+       "qld-lnp-set-up-an-independent-olympic-and-paralympic-games-infrastru",
+       "qld-lnp-abolish-stamp-duty-for-first-home-buyers-buying-or-building-",
+       "qld-lnp-stop-the-payroll-tax-on-gp-clinics-patients-tax",
+       "qld-lnp-no-new-stadium-for-the-2032-olympics",
+       "qld-lnp-repeal-the-path-to-treaty-act-and-end-the-truth-telling-inqu",
+       "qld-lnp-scrap-the-pioneer-burdekin-pumped-hydro-project-and-build-sm",
+       "qld-lnp-daniel-s-law-a-public-child-sex-offender-register",
+       "qld-lnp-re-establish-the-bruce-highway-advisory-council",
+       "qld-lnp-publish-real-time-hospital-data"
       ]
      }
     ]
@@ -12373,6 +13806,86 @@
       "end": 2024.9398907103825,
       "deadline": null,
       "milestones": []
+     },
+     {
+      "id": "qld-lnp-abolish-stamp-duty-for-first-home-buyers-buying-or-building-",
+      "title": "Abolish stamp duty for first home buyers buying or building a new home",
+      "lane": "Housing",
+      "status": "Delivered",
+      "start": 2024.8169398907103,
+      "end": 2025.3287671232877,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "qld-lnp-stop-the-payroll-tax-on-gp-clinics-patients-tax",
+      "title": "Stop the payroll tax on GP clinics ('patients' tax')",
+      "lane": "Health",
+      "status": "Delivered",
+      "start": 2024.8169398907103,
+      "end": 2025.13698630137,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "qld-lnp-no-new-stadium-for-the-2032-olympics",
+      "title": "No new stadium for the 2032 Olympics",
+      "lane": "2032 Games",
+      "status": "Broken",
+      "start": 2024.8169398907103,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "qld-lnp-repeal-the-path-to-treaty-act-and-end-the-truth-telling-inqu",
+      "title": "Repeal the Path to Treaty Act and end the Truth-telling Inquiry",
+      "lane": "First Nations",
+      "status": "Delivered",
+      "start": 2024.8169398907103,
+      "end": 2024.9071038251366,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "qld-lnp-scrap-the-pioneer-burdekin-pumped-hydro-project-and-build-sm",
+      "title": "Scrap the Pioneer-Burdekin pumped hydro project and build smaller ones",
+      "lane": "Energy",
+      "status": "Partly delivered",
+      "start": 2024.8169398907103,
+      "end": 2024.8415300546449,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "qld-lnp-daniel-s-law-a-public-child-sex-offender-register",
+      "title": "Daniel's Law: a public child sex offender register",
+      "lane": "Community safety",
+      "status": "Delivered",
+      "start": 2024.8169398907103,
+      "end": 2025.9972602739726,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "qld-lnp-re-establish-the-bruce-highway-advisory-council",
+      "title": "Re-establish the Bruce Highway Advisory Council",
+      "lane": "Roads",
+      "status": "Delivered",
+      "start": 2024.8169398907103,
+      "end": 2024.9617486338798,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "qld-lnp-publish-real-time-hospital-data",
+      "title": "Publish real-time hospital data",
+      "lane": "Health",
+      "status": "Delivered",
+      "start": 2024.8169398907103,
+      "end": 2025.1342465753426,
+      "deadline": null,
+      "milestones": []
      }
     ],
     "groups": [
@@ -12380,14 +13893,24 @@
       "key": "FY2025",
       "label": "FY25 (2024\u201325)",
       "counts": {
-       "Delivered": 5
+       "Delivered": 11,
+       "Broken": 1,
+       "Partly delivered": 1
       },
       "promise_ids": [
        "qld-lnp-adult-crime-adult-time-youth-justice-laws",
        "qld-lnp-make-50-cent-public-transport-fares-permanent",
        "qld-lnp-scrap-the-best-practice-industry-conditions-on-government-bu",
        "qld-lnp-boost-the-first-home-owner-grant-to-30-000",
-       "qld-lnp-set-up-an-independent-olympic-and-paralympic-games-infrastru"
+       "qld-lnp-set-up-an-independent-olympic-and-paralympic-games-infrastru",
+       "qld-lnp-abolish-stamp-duty-for-first-home-buyers-buying-or-building-",
+       "qld-lnp-stop-the-payroll-tax-on-gp-clinics-patients-tax",
+       "qld-lnp-no-new-stadium-for-the-2032-olympics",
+       "qld-lnp-repeal-the-path-to-treaty-act-and-end-the-truth-telling-inqu",
+       "qld-lnp-scrap-the-pioneer-burdekin-pumped-hydro-project-and-build-sm",
+       "qld-lnp-daniel-s-law-a-public-child-sex-offender-register",
+       "qld-lnp-re-establish-the-bruce-highway-advisory-council",
+       "qld-lnp-publish-real-time-hospital-data"
       ]
      }
     ]
@@ -12463,6 +13986,86 @@
       "end": 2024.9398907103825,
       "deadline": null,
       "milestones": []
+     },
+     {
+      "id": "qld-lnp-abolish-stamp-duty-for-first-home-buyers-buying-or-building-",
+      "title": "Abolish stamp duty for first home buyers buying or building a new home",
+      "lane": "Housing",
+      "status": "Delivered",
+      "start": 2024.8169398907103,
+      "end": 2025.3287671232877,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "qld-lnp-stop-the-payroll-tax-on-gp-clinics-patients-tax",
+      "title": "Stop the payroll tax on GP clinics ('patients' tax')",
+      "lane": "Health",
+      "status": "Delivered",
+      "start": 2024.8169398907103,
+      "end": 2025.13698630137,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "qld-lnp-no-new-stadium-for-the-2032-olympics",
+      "title": "No new stadium for the 2032 Olympics",
+      "lane": "2032 Games",
+      "status": "Broken",
+      "start": 2024.8169398907103,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "qld-lnp-repeal-the-path-to-treaty-act-and-end-the-truth-telling-inqu",
+      "title": "Repeal the Path to Treaty Act and end the Truth-telling Inquiry",
+      "lane": "First Nations",
+      "status": "Delivered",
+      "start": 2024.8169398907103,
+      "end": 2024.9071038251366,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "qld-lnp-scrap-the-pioneer-burdekin-pumped-hydro-project-and-build-sm",
+      "title": "Scrap the Pioneer-Burdekin pumped hydro project and build smaller ones",
+      "lane": "Energy",
+      "status": "Partly delivered",
+      "start": 2024.8169398907103,
+      "end": 2024.8415300546449,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "qld-lnp-daniel-s-law-a-public-child-sex-offender-register",
+      "title": "Daniel's Law: a public child sex offender register",
+      "lane": "Community safety",
+      "status": "Delivered",
+      "start": 2024.8169398907103,
+      "end": 2025.9972602739726,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "qld-lnp-re-establish-the-bruce-highway-advisory-council",
+      "title": "Re-establish the Bruce Highway Advisory Council",
+      "lane": "Roads",
+      "status": "Delivered",
+      "start": 2024.8169398907103,
+      "end": 2024.9617486338798,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "qld-lnp-publish-real-time-hospital-data",
+      "title": "Publish real-time hospital data",
+      "lane": "Health",
+      "status": "Delivered",
+      "start": 2024.8169398907103,
+      "end": 2025.1342465753426,
+      "deadline": null,
+      "milestones": []
      }
     ],
     "groups": [
@@ -12470,14 +14073,24 @@
       "key": "2024",
       "label": "2024",
       "counts": {
-       "Delivered": 5
+       "Delivered": 11,
+       "Broken": 1,
+       "Partly delivered": 1
       },
       "promise_ids": [
        "qld-lnp-adult-crime-adult-time-youth-justice-laws",
        "qld-lnp-make-50-cent-public-transport-fares-permanent",
        "qld-lnp-scrap-the-best-practice-industry-conditions-on-government-bu",
        "qld-lnp-boost-the-first-home-owner-grant-to-30-000",
-       "qld-lnp-set-up-an-independent-olympic-and-paralympic-games-infrastru"
+       "qld-lnp-set-up-an-independent-olympic-and-paralympic-games-infrastru",
+       "qld-lnp-abolish-stamp-duty-for-first-home-buyers-buying-or-building-",
+       "qld-lnp-stop-the-payroll-tax-on-gp-clinics-patients-tax",
+       "qld-lnp-no-new-stadium-for-the-2032-olympics",
+       "qld-lnp-repeal-the-path-to-treaty-act-and-end-the-truth-telling-inqu",
+       "qld-lnp-scrap-the-pioneer-burdekin-pumped-hydro-project-and-build-sm",
+       "qld-lnp-daniel-s-law-a-public-child-sex-offender-register",
+       "qld-lnp-re-establish-the-bruce-highway-advisory-council",
+       "qld-lnp-publish-real-time-hospital-data"
       ]
      }
     ]
@@ -12548,6 +14161,86 @@
       "end": 2024.9398907103825,
       "deadline": null,
       "milestones": []
+     },
+     {
+      "id": "qld-lnp-abolish-stamp-duty-for-first-home-buyers-buying-or-building-",
+      "title": "Abolish stamp duty for first home buyers buying or building a new home",
+      "lane": "Housing",
+      "status": "Delivered",
+      "start": 2024.8169398907103,
+      "end": 2025.3287671232877,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "qld-lnp-stop-the-payroll-tax-on-gp-clinics-patients-tax",
+      "title": "Stop the payroll tax on GP clinics ('patients' tax')",
+      "lane": "Health",
+      "status": "Delivered",
+      "start": 2024.8169398907103,
+      "end": 2025.13698630137,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "qld-lnp-no-new-stadium-for-the-2032-olympics",
+      "title": "No new stadium for the 2032 Olympics",
+      "lane": "2032 Games",
+      "status": "Broken",
+      "start": 2024.8169398907103,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "qld-lnp-repeal-the-path-to-treaty-act-and-end-the-truth-telling-inqu",
+      "title": "Repeal the Path to Treaty Act and end the Truth-telling Inquiry",
+      "lane": "First Nations",
+      "status": "Delivered",
+      "start": 2024.8169398907103,
+      "end": 2024.9071038251366,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "qld-lnp-scrap-the-pioneer-burdekin-pumped-hydro-project-and-build-sm",
+      "title": "Scrap the Pioneer-Burdekin pumped hydro project and build smaller ones",
+      "lane": "Energy",
+      "status": "Partly delivered",
+      "start": 2024.8169398907103,
+      "end": 2024.8415300546449,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "qld-lnp-daniel-s-law-a-public-child-sex-offender-register",
+      "title": "Daniel's Law: a public child sex offender register",
+      "lane": "Community safety",
+      "status": "Delivered",
+      "start": 2024.8169398907103,
+      "end": 2025.9972602739726,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "qld-lnp-re-establish-the-bruce-highway-advisory-council",
+      "title": "Re-establish the Bruce Highway Advisory Council",
+      "lane": "Roads",
+      "status": "Delivered",
+      "start": 2024.8169398907103,
+      "end": 2024.9617486338798,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "qld-lnp-publish-real-time-hospital-data",
+      "title": "Publish real-time hospital data",
+      "lane": "Health",
+      "status": "Delivered",
+      "start": 2024.8169398907103,
+      "end": 2025.1342465753426,
+      "deadline": null,
+      "milestones": []
      }
     ],
     "groups": [
@@ -12555,14 +14248,24 @@
       "key": "2023-12-15",
       "label": "Miles Labor Government",
       "counts": {
-       "Delivered": 5
+       "Delivered": 11,
+       "Broken": 1,
+       "Partly delivered": 1
       },
       "promise_ids": [
        "qld-lnp-adult-crime-adult-time-youth-justice-laws",
        "qld-lnp-make-50-cent-public-transport-fares-permanent",
        "qld-lnp-scrap-the-best-practice-industry-conditions-on-government-bu",
        "qld-lnp-boost-the-first-home-owner-grant-to-30-000",
-       "qld-lnp-set-up-an-independent-olympic-and-paralympic-games-infrastru"
+       "qld-lnp-set-up-an-independent-olympic-and-paralympic-games-infrastru",
+       "qld-lnp-abolish-stamp-duty-for-first-home-buyers-buying-or-building-",
+       "qld-lnp-stop-the-payroll-tax-on-gp-clinics-patients-tax",
+       "qld-lnp-no-new-stadium-for-the-2032-olympics",
+       "qld-lnp-repeal-the-path-to-treaty-act-and-end-the-truth-telling-inqu",
+       "qld-lnp-scrap-the-pioneer-burdekin-pumped-hydro-project-and-build-sm",
+       "qld-lnp-daniel-s-law-a-public-child-sex-offender-register",
+       "qld-lnp-re-establish-the-bruce-highway-advisory-council",
+       "qld-lnp-publish-real-time-hospital-data"
       ]
      }
     ]
@@ -12688,8 +14391,8 @@
       "leader": "David Crisafulli",
       "end": 2026.9287671232876,
       "status": "government",
-      "delivery_rate": 100,
-      "promises": 5
+      "delivery_rate": 92,
+      "promises": 13
      }
     ],
     "ticks": [
@@ -15988,21 +17691,21 @@
    "name": "Housing",
    "description": "Supply, affordability, rent, homelessness, construction workforce",
    "origin": "config",
-   "promises": 12
+   "promises": 13
   },
   {
    "id": "cost-of-living",
    "name": "Cost of living",
    "description": "Prices, bills, household support, inflation relief",
    "origin": "config",
-   "promises": 4
+   "promises": 6
   },
   {
    "id": "health",
    "name": "Health",
    "description": "Hospitals, Medicare, aged care, mental health",
    "origin": "config",
-   "promises": 4
+   "promises": 6
   },
   {
    "id": "skills-education",
@@ -16023,21 +17726,21 @@
    "name": "Energy & climate",
    "description": "Power prices, renewables, emissions, gas",
    "origin": "config",
-   "promises": 7
+   "promises": 8
   },
   {
    "id": "transport",
    "name": "Transport & infrastructure",
    "description": "Roads, rail, public transport, ports, public assets",
    "origin": "config",
-   "promises": 15
+   "promises": 17
   },
   {
    "id": "crime-justice",
    "name": "Crime & justice",
    "description": "Policing, bail, sentencing, courts, prisons",
    "origin": "config",
-   "promises": 7
+   "promises": 8
   },
   {
    "id": "environment",
@@ -16051,14 +17754,14 @@
    "name": "Integrity & democracy",
    "description": "Anti-corruption, elections, donations, transparency",
    "origin": "config",
-   "promises": 5
+   "promises": 6
   },
   {
    "id": "first-nations",
    "name": "First Nations",
    "description": "Closing the Gap, land rights, representation",
    "origin": "config",
-   "promises": 0
+   "promises": 1
   },
   {
    "id": "migration",
@@ -16086,7 +17789,7 @@
    "name": "Budget & tax",
    "description": "Tax, spending, debt, public service size",
    "origin": "config",
-   "promises": 10
+   "promises": 13
   },
   {
    "id": "regions",
@@ -16900,8 +18603,8 @@
     "start": "2024-10-28",
     "end": null,
     "current": true,
-    "promises": 5,
-    "delivered_pct": 100,
+    "promises": 13,
+    "delivered_pct": 92,
     "promise_list": []
    }
   ],
@@ -17616,5 +19319,122 @@
     "promise_list": []
    }
   ]
+ },
+ "upcoming": {
+  "FED": [
+   {
+    "title": "Minimum 30% tax on discretionary trust income",
+    "kind": "change",
+    "stage": "Passed 26 Nov 2026; starts 1 Jul 2028",
+    "summary": "Applies a minimum 30 per cent tax to most discretionary trust income.",
+    "url": "https://www.pwc.com.au/tax/tax-alerts/trust-minimum-tax-and-cgt-changes-pass-parliament-with-more-law-still-to-come.html",
+    "introduced_on": null,
+    "passed_on": "2026-11-26",
+    "starts_on": "2028-07-01",
+    "checked_on": "2026-12-06",
+    "promise": null,
+    "passed": true
+   },
+   {
+    "title": "Treasury Laws Amendment (Tax Reform No. 4) Bill 2026",
+    "kind": "bill",
+    "stage": "Senate inquiry, report due 18 Mar 2027",
+    "summary": "Startup capital gains concession, R&D incentive changes and winding back the electric car fringe benefits tax exemption.",
+    "url": "https://www.accountantsdaily.com.au/tax-compliance/23168-innovative-business-and-r-d-tax-incentives-bill-pushed-back-for-inquiry",
+    "introduced_on": "2026-10-27",
+    "passed_on": null,
+    "starts_on": null,
+    "checked_on": "2026-12-06",
+    "promise": null,
+    "passed": false
+   },
+   {
+    "title": "Digital duty of care for online platforms",
+    "kind": "change",
+    "stage": "Passed both houses 25 Nov 2026; awaiting assent",
+    "summary": "Platforms must reduce the risk of harm, and people gain a right to sue for breaches.",
+    "url": "https://digitalpolicyalert.org/event/46193-parliament-adopted-online-safety-amendment-digital-duty-of-care-bill-2026-including-age-based-access-restrictions",
+    "introduced_on": "2026-10-15",
+    "passed_on": "2026-11-25",
+    "starts_on": null,
+    "checked_on": "2026-12-06",
+    "promise": null,
+    "passed": true
+   }
+  ],
+  "NSW": [],
+  "VIC": [],
+  "QLD": [
+   {
+    "title": "Interconnected photoelectric smoke alarms required in all homes",
+    "kind": "change",
+    "stage": "Law in place; final stage starts 1 Jan 2027",
+    "summary": "The last stage of the smoke alarm rules covers every remaining existing home.",
+    "url": "https://www.frasercoast.qld.gov.au/Planning-and-Building/Building/Smoke-Alarms",
+    "introduced_on": null,
+    "passed_on": null,
+    "starts_on": "2027-01-01",
+    "checked_on": "2026-12-06",
+    "promise": null,
+    "passed": false
+   },
+   {
+    "title": "Queensland Protection Commission starts",
+    "kind": "change",
+    "stage": "Passed; starts 1 Feb 2027",
+    "summary": "A single child and vulnerable-person safeguarding body replaces the Queensland Family and Child Commission.",
+    "url": "https://statements.qld.gov.au/statements/106227",
+    "introduced_on": "2026-08-26",
+    "passed_on": "2026-10-15",
+    "starts_on": "2027-02-01",
+    "checked_on": "2026-12-06",
+    "promise": null,
+    "passed": true
+   },
+   {
+    "title": "Criminal Code and Other Legislation Amendment Bill 2026",
+    "kind": "bill",
+    "stage": "Before committee",
+    "summary": "Government bill referred to the Justice, Integrity and Community Safety Committee.",
+    "url": "https://www.qlsproctor.com.au/2026/11/disciplinary-jurisdiction-transferred-to-supreme-court/",
+    "introduced_on": "2026-11-19",
+    "passed_on": null,
+    "starts_on": null,
+    "checked_on": "2026-12-06",
+    "promise": null,
+    "passed": false
+   },
+   {
+    "title": "Liquor and Other Legislation Amendment Bill 2026",
+    "kind": "bill",
+    "stage": "Before committee",
+    "summary": "Carries out three recommendations of the Night-Life Economy Commissioner's 2026 report.",
+    "url": "https://www.qlsproctor.com.au/2026/11/disciplinary-jurisdiction-transferred-to-supreme-court/",
+    "introduced_on": "2026-11-17",
+    "passed_on": null,
+    "starts_on": null,
+    "checked_on": "2026-12-06",
+    "promise": null,
+    "passed": false
+   },
+   {
+    "title": "Industrial Relations and Other Legislation Amendment Bill 2026",
+    "kind": "bill",
+    "stage": "Before committee",
+    "summary": "Broad changes including the workers' compensation scheme; referred to the State Development, Infrastructure and Works Committee.",
+    "url": "https://knowledge.dlapiper.com/dlapiperknowledge/globalemploymentlatestdevelopments/2026/queensland-australia-government-introduces-bill-to-strengthen-workers-compensation-regime",
+    "introduced_on": "2026-10-14",
+    "passed_on": null,
+    "starts_on": null,
+    "checked_on": "2026-12-06",
+    "promise": null,
+    "passed": false
+   }
+  ],
+  "WA": [],
+  "SA": [],
+  "TAS": [],
+  "ACT": [],
+  "NT": []
  }
 }

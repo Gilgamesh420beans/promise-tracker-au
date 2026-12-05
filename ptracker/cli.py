@@ -80,6 +80,7 @@ def export(path: Path, today: dt.date) -> None:
             snap.setdefault("donations", {})[j["code"]] = q.donations_summary(s, j["code"])
             j.pop("verify_note", None)
             snap.setdefault("governments", {})[j["code"]] = history.governments(s, j["code"], today)
+            snap.setdefault("upcoming", {})[j["code"]] = q.upcoming(s, j["code"], today)
             snap["timelines"][j["code"]] = {z: q.timeline(s, j["code"], today, z)
                                             for z in ("month", "quarter", "fy", "year", "term", "decade")}
     path.parent.mkdir(parents=True, exist_ok=True)

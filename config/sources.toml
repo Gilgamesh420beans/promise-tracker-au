@@ -75,6 +75,10 @@ enabled = true
   # cost_multiplier = 1000000   # if costs are in $m
   # columns = { party = "Party", title = "Commitment", id = "Costing ID", portfolio = "Portfolio", cost = "Total ($m)" }
 
+[upcoming]
+enabled = true
+path = "config/upcoming.csv"    # hand-checked bills and upcoming changes; automatic bill sources add to the same list
+
 [federal_legislation]
 enabled = true
 cron = "15 6 * * *"                                   # daily

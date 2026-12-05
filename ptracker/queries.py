@@ -380,3 +380,30 @@ def recent_claims(s: Session, limit: int = 200) -> list[dict]:
     """Every graded claim in media coverage, newest first, for the 'Claims checked' page."""
     rows = sorted(s.scalars(select(m.Claim)), key=lambda c: (c.source.published_at or dt.date.min), reverse=True)
     return [claim_dict(c) for c in rows[:limit]]
+
+
+_FINISHED = ("act", "assent", "not proceeding", "lapsed", "negatived", "withdrawn", "failed", "removed")
+
+
+def upcoming(s: Session, code: str, today: dt.date) -> list[dict]:
+    """Bills still before parliament, and passed laws or announced changes that haven't started yet."""
+    out = []
+    for i in s.scalars(select(m.Instrument).where(m.Instrument.jurisdiction_code == code,
+                                                  m.Instrument.type.in_(("bill", "change")))):
+        stage = (i.stage or "").lower()
+        started = i.starts_on is not None and i.starts_on <= today
+        finished_bill = i.type == "bill" and any(w in stage for w in _FINISHED)
+        if started or finished_bill or (i.commenced_on and i.commenced_on <= today):
+            continue
+        promise = None
+        if i.promise_ref:
+            p = s.scalar(select(m.Promise).where(m.Promise.source_ref == i.promise_ref))
+            promise = {"id": p.id, "title": p.title} if p else None
+        out.append({"title": i.title, "kind": i.type, "stage": i.stage, "summary": i.summary, "url": i.url,
+                    "introduced_on": i.introduced_on, "passed_on": i.passed_on, "starts_on": i.starts_on,
+                    "checked_on": i.checked_on, "promise": promise,
+                    "passed": i.passed_on is not None})
+    # starting soonest first, then bills newest first
+    out.sort(key=lambda d: (d["starts_on"] is None, d["starts_on"] or dt.date.max,
+                            -(d["introduced_on"] or dt.date.min).toordinal()))
+    return out
