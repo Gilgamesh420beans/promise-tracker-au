@@ -1,0 +1,4 @@
+{"data":{"structures":[{"dimensions":{"observation":[
+ {"id":"MEASURE","values":[{"id":"COUNT"}]},
+ {"id":"TIME_PERIOD","values":[{"id":"2026-09"},{"id":"2026-10"}]}]}}],
+ "dataSets":[{"observations":{"0:0":[36100],"0:1":[38950]}}]}}

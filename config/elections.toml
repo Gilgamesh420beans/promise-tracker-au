@@ -1,0 +1,8 @@
+# Elections the campaign promise finder watches. During [called - 7 days, polling day + 3 days] it reads
+# every news, party and release item for that jurisdiction looking for new promises.
+# Add an entry when an election is called (or earlier for fixed-date elections).
+election = [
+  { id = "qld-2028", jurisdiction = "QLD", called = "2028-09-29", polling_day = "2028-10-28" },  # fixed date; VERIFY when called
+  { id = "nsw-2027", jurisdiction = "NSW", called = "2027-02-27", polling_day = "2027-03-27" },  # fixed date; VERIFY
+  { id = "sa-2030", jurisdiction = "SA", called = "2030-02-16", polling_day = "2030-03-16" },  # VERIFY
+]

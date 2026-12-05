@@ -1,0 +1,4 @@
+# Synthetic campaign window so the offline demo and tests exercise the campaign promise finder.
+election = [
+  { id = "qld-fixture", jurisdiction = "QLD", called = "2026-11-25", polling_day = "2026-12-19" },
+]

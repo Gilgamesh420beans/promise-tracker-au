@@ -1,0 +1,21 @@
+# The headings promises are grouped under. The AI tags each promise with 1-3 of these.
+# New issues can be added automatically (see ai/issues.py) when coverage of something not listed keeps growing.
+issue = [
+  { id = "housing", name = "Housing", description = "Supply, affordability, rent, homelessness, construction workforce" },
+  { id = "cost-of-living", name = "Cost of living", description = "Prices, bills, household support, inflation relief" },
+  { id = "health", name = "Health", description = "Hospitals, Medicare, aged care, mental health" },
+  { id = "skills-education", name = "Skills & education", description = "Schools, TAFE, universities, apprenticeships" },
+  { id = "jobs-economy", name = "Jobs & the economy", description = "Wages, employment, industry, productivity, interest rates" },
+  { id = "energy-climate", name = "Energy & climate", description = "Power prices, renewables, emissions, gas" },
+  { id = "transport", name = "Transport & infrastructure", description = "Roads, rail, public transport, ports, public assets" },
+  { id = "crime-justice", name = "Crime & justice", description = "Policing, bail, sentencing, courts, prisons" },
+  { id = "environment", name = "Environment", description = "Land, water, waste, biodiversity" },
+  { id = "integrity", name = "Integrity & democracy", description = "Anti-corruption, elections, donations, transparency" },
+  { id = "first-nations", name = "First Nations", description = "Closing the Gap, land rights, representation" },
+  { id = "migration", name = "Migration", description = "Visas, population, settlement" },
+  { id = "defence-foreign", name = "Defence & foreign affairs", description = "Defence, trade, aid, foreign relations" },
+  { id = "social-services", name = "Social services", description = "Welfare, NDIS, childcare, families" },
+  { id = "budget-tax", name = "Budget & tax", description = "Tax, spending, debt, public service size" },
+  { id = "regions", name = "Regions & agriculture", description = "Farming, regional services, water for agriculture" },
+  { id = "local-services", name = "Local services", description = "Council services, waste collection, planning" },
+]

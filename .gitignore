@@ -1,0 +1,8 @@
+/data/
+__pycache__/
+*.pyc
+.pytest_cache/
+web/out/
+web/.next/
+web/node_modules/
+web/public/data/

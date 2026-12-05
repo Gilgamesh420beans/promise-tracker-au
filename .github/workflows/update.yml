@@ -1,0 +1,90 @@
+# The unattended update: no staff, no servers.
+# Runs fortnightly (1st and 15th of each month, ~5am AEST), and daily while an election campaign listed in
+# config/elections.toml is under way. For monthly, change REGULAR_DAYS below to "1".
+# One-time setup (repo Settings):
+#   Secrets:   CLOUDFLARE_API_TOKEN (permission: Cloudflare Pages - Edit), CLOUDFLARE_ACCOUNT_ID
+#   Optional:  ANTHROPIC_API_KEY (turns on AI-assisted reading; capped by max_usd_per_run in config/ai.toml)
+#   Variables: CF_PAGES_PROJECT (e.g. promise-tracker-au), KOFI_USERNAME, PT_USER_AGENT (include a contact email)
+# GitHub emails the repo owner if a scheduled run fails - that is the monitoring.
+name: Scheduled data update
+on:
+  schedule:
+    - cron: "0 19 * * *"   # checked daily; the first step decides whether today is an update day
+  workflow_dispatch:
+    inputs:
+      deploy:
+        description: "Deploy the site after updating"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      PT_DATA_DIR: ${{ github.workspace }}/state   # SQLite database lives in the repo: its history is the audit trail
+      PT_RAW_DIR: /tmp/raw                         # raw fetched pages, kept as a run artifact
+      PT_USER_AGENT: ${{ vars.PT_USER_AGENT }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      REGULAR_DAYS: "1,15"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt openpyxl
+
+      - name: Is today an update day?
+        id: due
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo "run=true" >> "$GITHUB_OUTPUT";
+          else echo "run=$(python -m ptracker.cli due "$REGULAR_DAYS")" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Collect, link, score and apply the automatic rules
+        if: steps.due.outputs.run == 'true'
+        run: python -m ptracker.cli update
+
+      - name: Refuse to publish test data
+        if: steps.due.outputs.run == 'true'
+        run: python -m ptracker.cli guard
+
+      - uses: actions/setup-node@v4
+        if: steps.due.outputs.run == 'true'
+        with: { node-version: "22", cache: npm, cache-dependency-path: web/package-lock.json }
+      - name: Build the static site
+        if: steps.due.outputs.run == 'true'
+        working-directory: web
+        env: { NEXT_PUBLIC_KOFI_USERNAME: "${{ vars.KOFI_USERNAME }}", NEXT_TELEMETRY_DISABLED: "1" }
+        run: npm ci && npm run build
+
+      - name: Deploy to Cloudflare Pages
+        if: ${{ steps.due.outputs.run == 'true' && (github.event_name == 'schedule' || inputs.deploy) }}
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy web/out --project-name=${{ vars.CF_PAGES_PROJECT }} --branch=main
+
+      - name: Save the updated data back to the repo
+        if: steps.due.outputs.run == 'true'
+        run: |
+          git config user.name  "promise-tracker-bot"
+          git config user.email "promise-tracker-bot@users.noreply.github.com"
+          git add state/ptracker.db web/data/snapshot.json
+          git diff --cached --quiet || git commit -m "Data update $(date -u +%Y-%m-%d)"
+          git push
+
+      - name: Keep the raw pages for 90 days
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: raw-pages-${{ github.run_id }}
+          path: /tmp/raw
+          retention-days: 90
+          if-no-files-found: ignore

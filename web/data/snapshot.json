@@ -1,0 +1,3874 @@
+{
+ "generated": "2026-12-04",
+ "jurisdictions": [
+  {
+   "code": "FED",
+   "name": "Commonwealth of Australia",
+   "kind": "federal",
+   "government": {
+    "label": "Albanese Labor Government (term 2)",
+    "party": "alp",
+    "colour": "#C62828",
+    "leader": "Anthony Albanese",
+    "since": "2025-05-13"
+   },
+   "opposition": {
+    "party": "lib",
+    "leader": "Angus Taylor"
+   },
+   "crossbench_note": null,
+   "scorecard": {
+    "Not started": 0,
+    "In progress": 0,
+    "Partly delivered": 0,
+    "Delivered": 2,
+    "Stalled": 0,
+    "Off track": 0
+   },
+   "total": 2,
+   "pace": {
+    "delivered_pct": 100,
+    "term_elapsed_pct": 52
+   }
+  },
+  {
+   "code": "NSW",
+   "name": "New South Wales",
+   "kind": "state",
+   "government": {
+    "label": "Minns Labor Government",
+    "party": "alp",
+    "colour": "#C62828",
+    "leader": "Chris Minns",
+    "since": "2023-03-28"
+   },
+   "opposition": {
+    "party": "lib",
+    "leader": "Kellie Sloane"
+   },
+   "crossbench_note": null,
+   "scorecard": {
+    "Not started": 0,
+    "In progress": 0,
+    "Partly delivered": 0,
+    "Delivered": 0,
+    "Stalled": 0,
+    "Off track": 0
+   },
+   "total": 0,
+   "pace": {
+    "delivered_pct": null,
+    "term_elapsed_pct": 92
+   }
+  },
+  {
+   "code": "VIC",
+   "name": "Victoria",
+   "kind": "state",
+   "government": {
+    "label": "Wilson Liberal\u2013National Government",
+    "party": "lib",
+    "colour": "#1C4F9C",
+    "leader": "Jess Wilson",
+    "since": "2026-11-28"
+   },
+   "opposition": {
+    "party": "alp",
+    "leader": null
+   },
+   "crossbench_note": null,
+   "scorecard": {
+    "Not started": 5,
+    "In progress": 0,
+    "Partly delivered": 0,
+    "Delivered": 0,
+    "Stalled": 0,
+    "Off track": 0
+   },
+   "total": 5,
+   "pace": {
+    "delivered_pct": 0,
+    "term_elapsed_pct": 0
+   }
+  },
+  {
+   "code": "QLD",
+   "name": "Queensland",
+   "kind": "state",
+   "government": {
+    "label": "Crisafulli LNP Government",
+    "party": "lnp",
+    "colour": "#1C4F9C",
+    "leader": "David Crisafulli",
+    "since": "2024-10-28"
+   },
+   "opposition": {
+    "party": "alp",
+    "leader": "Steven Miles"
+   },
+   "crossbench_note": null,
+   "scorecard": {
+    "Not started": 0,
+    "In progress": 0,
+    "Partly delivered": 0,
+    "Delivered": 0,
+    "Stalled": 0,
+    "Off track": 0
+   },
+   "total": 0,
+   "pace": {
+    "delivered_pct": null,
+    "term_elapsed_pct": 53
+   }
+  },
+  {
+   "code": "WA",
+   "name": "Western Australia",
+   "kind": "state",
+   "government": {
+    "label": "Cook Labor Government",
+    "party": "alp",
+    "colour": "#C62828",
+    "leader": "Roger Cook",
+    "since": "2025-03-08"
+   },
+   "opposition": {
+    "party": "lib",
+    "leader": "Basil Zempilas"
+   },
+   "crossbench_note": null,
+   "scorecard": {
+    "Not started": 0,
+    "In progress": 0,
+    "Partly delivered": 0,
+    "Delivered": 0,
+    "Stalled": 0,
+    "Off track": 0
+   },
+   "total": 0,
+   "pace": {
+    "delivered_pct": null,
+    "term_elapsed_pct": 44
+   }
+  },
+  {
+   "code": "SA",
+   "name": "South Australia",
+   "kind": "state",
+   "government": {
+    "label": "Malinauskas Labor Government (term 2)",
+    "party": "alp",
+    "colour": "#C62828",
+    "leader": "Peter Malinauskas",
+    "since": "2026-03-21"
+   },
+   "opposition": {
+    "party": "lib",
+    "leader": "Ashton Hurn"
+   },
+   "crossbench_note": "One Nation ~21% primary vote (Mar 2026)",
+   "scorecard": {
+    "Not started": 0,
+    "In progress": 0,
+    "Partly delivered": 0,
+    "Delivered": 0,
+    "Stalled": 0,
+    "Off track": 0
+   },
+   "total": 0,
+   "pace": {
+    "delivered_pct": null,
+    "term_elapsed_pct": 18
+   }
+  },
+  {
+   "code": "TAS",
+   "name": "Tasmania",
+   "kind": "state",
+   "government": {
+    "label": "Rockliff Liberal Government",
+    "party": "lib",
+    "colour": "#1C4F9C",
+    "leader": "Jeremy Rockliff",
+    "since": "2025-07-19"
+   },
+   "opposition": {
+    "party": "alp",
+    "leader": "Josh Willie"
+   },
+   "crossbench_note": null,
+   "scorecard": {
+    "Not started": 0,
+    "In progress": 0,
+    "Partly delivered": 0,
+    "Delivered": 0,
+    "Stalled": 0,
+    "Off track": 0
+   },
+   "total": 0,
+   "pace": {
+    "delivered_pct": null,
+    "term_elapsed_pct": 34
+   }
+  },
+  {
+   "code": "ACT",
+   "name": "Australian Capital Territory",
+   "kind": "territory",
+   "government": {
+    "label": "Barr Labor Government",
+    "party": "alp",
+    "colour": "#C62828",
+    "leader": "Andrew Barr",
+    "since": "2024-10-19"
+   },
+   "opposition": {
+    "party": "lib",
+    "leader": "Mark Parton"
+   },
+   "crossbench_note": null,
+   "scorecard": {
+    "Not started": 0,
+    "In progress": 0,
+    "Partly delivered": 0,
+    "Delivered": 0,
+    "Stalled": 0,
+    "Off track": 0
+   },
+   "total": 0,
+   "pace": {
+    "delivered_pct": null,
+    "term_elapsed_pct": 53
+   }
+  },
+  {
+   "code": "NT",
+   "name": "Northern Territory",
+   "kind": "territory",
+   "government": {
+    "label": "Finocchiaro CLP Government",
+    "party": "clp",
+    "colour": "#E07A1F",
+    "leader": "Lia Finocchiaro",
+    "since": "2024-08-24"
+   },
+   "opposition": {
+    "party": "alp",
+    "leader": "Selena Uibo"
+   },
+   "crossbench_note": null,
+   "scorecard": {
+    "Not started": 0,
+    "In progress": 0,
+    "Partly delivered": 0,
+    "Delivered": 0,
+    "Stalled": 0,
+    "Off track": 0
+   },
+   "total": 0,
+   "pace": {
+    "delivered_pct": null,
+    "term_elapsed_pct": 57
+   }
+  }
+ ],
+ "promises": {
+  "fed-alp-housing-apprentice-10k": {
+   "id": "fed-alp-housing-apprentice-10k",
+   "title": "$10,000 for new housing construction apprentices",
+   "jurisdiction": "FED",
+   "party": "alp",
+   "portfolio": "Skills & housing",
+   "topics": [
+    "skills",
+    "housing"
+   ],
+   "issues": [
+    "skills-education",
+    "housing"
+   ],
+   "origin": null,
+   "is_aspiration": false,
+   "made_on": "2025-05-03",
+   "deadline": "2025-07-01",
+   "cost_aud": null,
+   "status": "Delivered",
+   "board_column": "Delivered",
+   "outcome": "Too early / contested",
+   "delivered_on": "2025-07-01",
+   "last_change": "2025-07-01",
+   "days_overdue": 0,
+   "confidence": 69.8,
+   "confidence_band": "Moderate",
+   "needs_primary_source": true,
+   "tried_elsewhere": [
+    "Canada",
+    "England"
+   ],
+   "in_government": true,
+   "last_activity": "2026-11-13",
+   "inactive_days": 0,
+   "milestones": [
+    {
+     "type": "promised",
+     "date": "2025-05-03",
+     "label": "Election commitment"
+    },
+    {
+     "type": "commenced",
+     "date": "2025-07-01",
+     "label": "Housing stream opens"
+    }
+   ],
+   "quote": "$10,000 incentive payment for Australians in construction apprenticeships",
+   "made_at_url": "https://www.pm.gov.au/media/albanese-labor-government-building-victorias-future-fee-free-tafe",
+   "target_metric": "Housing construction apprentice commencements",
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2025-05-03",
+     "reason": "Promise recorded.",
+     "approved_by": "seed",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "Delivered",
+     "outcome": "Too early / contested",
+     "date": "2025-07-01",
+     "reason": "Program opened 1 July 2025.",
+     "approved_by": "seed (editor to verify)",
+     "automatic": true,
+     "evidence_source_ids": [
+      3,
+      1
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 6,
+     "title": "Free TAFE is filling construction courses, but will it fill worksites?",
+     "url": "https://www.buildaustralia.com.au/trending/free-tafe-is-filling-construction-courses-but-will-it-fill-worksites/",
+     "publisher": "Build Australia",
+     "kind": "news",
+     "published_at": "2026-11-13",
+     "reliability": 72.0,
+     "band": "High",
+     "layer": 3,
+     "stance": "context",
+     "breakdown": {
+      "factors": {
+       "T": 70.0,
+       "I": 100.0,
+       "H": 70.0,
+       "C": 20.0,
+       "X": 75.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 72.0,
+      "band": "High",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": "Enrolments beat target; argues completions are the real test.",
+     "label": "news report",
+     "government_claim": false,
+     "relation": null,
+     "ai_summary": null,
+     "ai_quote": null,
+     "figures": [],
+     "outlet": {
+      "id": "build-australia",
+      "name": "Build Australia (trade press)",
+      "owner_chain": [
+       {
+        "entity": "[owner to verify]",
+        "stake": null
+       }
+      ],
+      "commercial_interests": [],
+      "funding_model": "Commercial (advertising)",
+      "track_record_reviewed": false
+     },
+     "author": {
+      "name": "Peter Chambers",
+      "beat": "construction",
+      "corrections_3y": 0,
+      "findings_upheld_3y": 0,
+      "factcheck_negative_3y": 0,
+      "declared_affiliations": []
+     }
+    },
+    {
+     "id": 1,
+     "title": "32,000 new apprentice tradies get their start building more homes, backed by $10k incentives",
+     "url": "https://ministers.dewr.gov.au/giles/32000-new-apprentice-tradies-get-their-start-building-more-homes-backed-10k-incentives",
+     "publisher": "Minister for Skills and Training",
+     "kind": "ministerial_release",
+     "published_at": "2026-07-01",
+     "reliability": 69.8,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 70.0,
+       "I": 40.0,
+       "H": 95.0,
+       "C": 60.0,
+       "X": 75.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 69.8,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": "32,563 apprentices in training under the housing stream in its first full year. Government's own figures.",
+     "label": null,
+     "government_claim": true,
+     "relation": null,
+     "ai_summary": null,
+     "ai_quote": null,
+     "figures": []
+    },
+    {
+     "id": 2,
+     "title": "Thousands of new apprentices as Government backs a bigger housing workforce",
+     "url": "https://ministers.dewr.gov.au/giles/thousands-new-apprentices-government-backs-bigger-housing-workforce",
+     "publisher": "Minister for Skills and Training",
+     "kind": "ministerial_release",
+     "published_at": "2026-01-15",
+     "reliability": 69.8,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 70.0,
+       "I": 40.0,
+       "H": 95.0,
+       "C": 60.0,
+       "X": 75.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 69.8,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": "11,407 commencements in the first six months (VIC 3,374, NSW 2,773). Government's own figures.",
+     "label": null,
+     "government_claim": true,
+     "relation": null,
+     "ai_summary": null,
+     "ai_quote": null,
+     "figures": []
+    },
+    {
+     "id": 3,
+     "title": "Trade apprentice completions reach highest level in a decade",
+     "url": "https://ministers.dewr.gov.au/rishworth/trade-apprentice-completions-reach-highest-level-decade",
+     "publisher": "Minister for Employment",
+     "kind": "ministerial_release",
+     "published_at": "2026-06-25",
+     "reliability": 69.8,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 70.0,
+       "I": 40.0,
+       "H": 95.0,
+       "C": 60.0,
+       "X": 75.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 69.8,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": "Reports NCVER March-quarter 2026 data: trade completions +10%, commencements +2%; incentives locked in to 30 June 2029.",
+     "label": null,
+     "government_claim": true,
+     "relation": null,
+     "ai_summary": null,
+     "ai_quote": null,
+     "figures": []
+    },
+    {
+     "id": 5,
+     "title": "Latest apprenticeship data reveals more to do on housing workforce gap",
+     "url": "https://masterbuilders.com.au/?p=13745",
+     "publisher": "Master Builders Australia",
+     "kind": "industry",
+     "published_at": "2026-03-30",
+     "reliability": 65.0,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "contradicts",
+     "breakdown": {
+      "factors": {
+       "T": 55.0,
+       "I": 100.0,
+       "H": 70.0,
+       "C": 20.0,
+       "X": 50.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 65.0,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": "Says NCVER data showed the weakest industry result in over four years, driven by fewer new starters.",
+     "label": null,
+     "government_claim": false,
+     "relation": null,
+     "ai_summary": null,
+     "ai_quote": null,
+     "figures": []
+    }
+   ],
+   "comparisons": [
+    {
+     "country": "Canada",
+     "policy": "Apprenticeship Incentive and Completion Grants",
+     "years": "2007/2009 \u2013 Mar 2025",
+     "still_running": false,
+     "similarity": "High",
+     "similarity_notes": "Cash paid to apprentices in stages; similar target group.",
+     "what_happened": "Government evaluation found a limited contribution to attracting people into trades; many saw the grants as a bonus, not an incentive.",
+     "verdict": "Mixed",
+     "key_difference": "Smaller payments (up to C$4,000 combined); all Red Seal trades, not housing only.",
+     "scope": "international",
+     "origin": "hand",
+     "cited_text": null,
+     "checker_note": null,
+     "source": {
+      "id": 7,
+      "title": "Evaluation of the Apprenticeship Grants",
+      "url": "https://www.canada.ca/en/employment-social-development/corporate/reports/evaluations/apprenticeship-grants.html",
+      "publisher": "Employment and Social Development Canada",
+      "kind": "intl_evaluation",
+      "published_at": "2019-06-01",
+      "reliability": 79.2,
+      "band": "High"
+     }
+    },
+    {
+     "country": "England",
+     "policy": "Apprenticeship Levy",
+     "years": "2017 \u2013",
+     "still_running": true,
+     "similarity": "Low",
+     "similarity_notes": "Payroll levy on large employers rather than a payment to apprentices.",
+     "what_happened": "Starts were 25% lower in 2017/18 than 2014/15, mainly at lower levels; one analysis found little evidence the levy caused the fall, while higher-level starts more than doubled.",
+     "verdict": "Mixed",
+     "key_difference": "Funds employers' training, not apprentices directly.",
+     "scope": "international",
+     "origin": "hand",
+     "cited_text": null,
+     "checker_note": null,
+     "source": {
+      "id": 8,
+      "title": "Trading up or trading off?",
+      "url": "https://www.resolutionfoundation.org/publications/trading-up-or-trading-off/",
+      "publisher": "Resolution Foundation",
+      "kind": "analysis",
+      "published_at": "2019-01-01",
+      "reliability": 68.5,
+      "band": "Moderate"
+     }
+    }
+   ],
+   "metrics": [
+    {
+     "id": "kap_housing_apprentices",
+     "name": "Housing construction apprentices under the Key Apprenticeship Program (cumulative)",
+     "unit": "apprentices",
+     "publisher": "DEWR (government-reported)",
+     "government_reported": true,
+     "points": [
+      {
+       "date": "2026-01-01",
+       "value": 11407.0,
+       "label": "first 6 months"
+      },
+      {
+       "date": "2026-04-30",
+       "value": 25000.0,
+       "label": "Jul 2025 \u2013 Apr 2026"
+      },
+      {
+       "date": "2026-07-01",
+       "value": 32563.0,
+       "label": "first full year"
+      }
+     ]
+    }
+   ],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
+  },
+  "fed-alp-free-tafe-construction": {
+   "id": "fed-alp-free-tafe-construction",
+   "title": "Free TAFE Construction: 20,000 enrolments by end-2026",
+   "jurisdiction": "FED",
+   "party": "alp",
+   "portfolio": "Skills & housing",
+   "topics": [
+    "skills",
+    "housing"
+   ],
+   "issues": [
+    "skills-education",
+    "housing"
+   ],
+   "origin": null,
+   "is_aspiration": false,
+   "made_on": "2024-12-01",
+   "deadline": "2026-12-31",
+   "cost_aud": null,
+   "status": "Delivered",
+   "board_column": "Delivered",
+   "outcome": "Too early",
+   "delivered_on": "2026-08-03",
+   "last_change": "2026-08-03",
+   "days_overdue": 0,
+   "confidence": 69.8,
+   "confidence_band": "Moderate",
+   "needs_primary_source": true,
+   "tried_elsewhere": [
+    "New Zealand"
+   ],
+   "in_government": true,
+   "last_activity": "2026-11-13",
+   "inactive_days": 0,
+   "milestones": [
+    {
+     "type": "commenced",
+     "date": "2025-01-01",
+     "label": "Enrolments open"
+    }
+   ],
+   "quote": null,
+   "made_at_url": null,
+   "target_metric": "Free TAFE Construction enrolments",
+   "target_value": 20000.0,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2024-12-01",
+     "reason": "Promise recorded.",
+     "approved_by": "seed",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "Delivered",
+     "outcome": "Too early",
+     "date": "2026-08-03",
+     "reason": "Target met early: 24,616 enrolments by 31 Mar 2026.",
+     "approved_by": "seed (editor to verify)",
+     "automatic": true,
+     "evidence_source_ids": [
+      4
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 6,
+     "title": "Free TAFE is filling construction courses, but will it fill worksites?",
+     "url": "https://www.buildaustralia.com.au/trending/free-tafe-is-filling-construction-courses-but-will-it-fill-worksites/",
+     "publisher": "Build Australia",
+     "kind": "news",
+     "published_at": "2026-11-13",
+     "reliability": 72.0,
+     "band": "High",
+     "layer": 3,
+     "stance": "context",
+     "breakdown": {
+      "factors": {
+       "T": 70.0,
+       "I": 100.0,
+       "H": 70.0,
+       "C": 20.0,
+       "X": 75.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 72.0,
+      "band": "High",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": "Enrolments beat target; argues completions are the real test.",
+     "label": "news report",
+     "government_claim": false,
+     "relation": null,
+     "ai_summary": null,
+     "ai_quote": null,
+     "figures": [],
+     "outlet": {
+      "id": "build-australia",
+      "name": "Build Australia (trade press)",
+      "owner_chain": [
+       {
+        "entity": "[owner to verify]",
+        "stake": null
+       }
+      ],
+      "commercial_interests": [],
+      "funding_model": "Commercial (advertising)",
+      "track_record_reviewed": false
+     },
+     "author": {
+      "name": "Peter Chambers",
+      "beat": "construction",
+      "corrections_3y": 0,
+      "findings_upheld_3y": 0,
+      "factcheck_negative_3y": 0,
+      "declared_affiliations": []
+     }
+    },
+    {
+     "id": 4,
+     "title": "Free TAFE construction course oversubscribed",
+     "url": "https://education.nsw.gov.au/skills-nsw/skills-news/free-tafe-construction-course-oversubscribed.html",
+     "publisher": "NSW Department of Education",
+     "kind": "ministerial_release",
+     "published_at": "2026-08-03",
+     "reliability": 69.8,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 70.0,
+       "I": 40.0,
+       "H": 95.0,
+       "C": 60.0,
+       "X": 75.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 69.8,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": "24,616 Free TAFE Construction enrolments 1 Jan 2025 \u2013 31 Mar 2026 against a 20,000 target for end-2026.",
+     "label": null,
+     "government_claim": true,
+     "relation": null,
+     "ai_summary": null,
+     "ai_quote": null,
+     "figures": []
+    }
+   ],
+   "comparisons": [
+    {
+     "country": "New Zealand",
+     "policy": "Fees-Free first year of tertiary study",
+     "years": "2018 \u2013 2024",
+     "still_running": false,
+     "similarity": "Medium",
+     "similarity_notes": "Removes tuition fees for new students.",
+     "what_happened": "A 2026 study found little evidence it widened access; replaced by a final-year model from 2025.",
+     "verdict": "Didn't work",
+     "key_difference": "NZ students already had interest-free tuition loans, so fees were a smaller barrier.",
+     "scope": "international",
+     "origin": "hand",
+     "cited_text": null,
+     "checker_note": null,
+     "source": {
+      "id": 9,
+      "title": "Did fees-free help widen access to uni?",
+      "url": "https://www.aut.ac.nz/news/stories/did-fees-free-help-widen-access-to-uni",
+      "publisher": "Auckland University of Technology (NZPRI)",
+      "kind": "analysis",
+      "published_at": "2026-05-01",
+      "reliability": 68.5,
+      "band": "Moderate"
+     }
+    }
+   ],
+   "metrics": [
+    {
+     "id": "free_tafe_construction",
+     "name": "Free TAFE Construction enrolments (cumulative)",
+     "unit": "enrolments",
+     "publisher": "DEWR / NSW Education (government-reported)",
+     "government_reported": true,
+     "points": [
+      {
+       "date": "2026-03-31",
+       "value": 24616.0,
+       "label": "1 Jan 2025 \u2013 31 Mar 2026"
+      }
+     ]
+    }
+   ],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
+  },
+  "vic-lib-2026-1": {
+   "id": "vic-lib-2026-1",
+   "title": "Tougher penalties for serious offences",
+   "jurisdiction": "VIC",
+   "party": "lib",
+   "portfolio": "Justice",
+   "topics": [
+    "crime"
+   ],
+   "issues": [
+    "crime-justice"
+   ],
+   "origin": null,
+   "is_aspiration": false,
+   "made_on": "2026-06-01",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Not started",
+   "board_column": "Not started",
+   "outcome": null,
+   "delivered_on": null,
+   "last_change": "2026-11-28",
+   "days_overdue": 0,
+   "confidence": null,
+   "confidence_band": null,
+   "needs_primary_source": false,
+   "tried_elsewhere": [],
+   "in_government": true,
+   "last_activity": "2026-11-28",
+   "inactive_days": 6,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": null,
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2026-11-28",
+     "reason": "New government; no bill or funding yet.",
+     "approved_by": "seed",
+     "automatic": true,
+     "evidence_source_ids": []
+    }
+   ],
+   "evidence": [],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
+  },
+  "vic-lib-2026-2": {
+   "id": "vic-lib-2026-2",
+   "title": "Bail law reforms",
+   "jurisdiction": "VIC",
+   "party": "lib",
+   "portfolio": "Justice",
+   "topics": [
+    "crime"
+   ],
+   "issues": [
+    "crime-justice"
+   ],
+   "origin": null,
+   "is_aspiration": false,
+   "made_on": "2026-06-01",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Not started",
+   "board_column": "Not started",
+   "outcome": null,
+   "delivered_on": null,
+   "last_change": "2026-11-28",
+   "days_overdue": 0,
+   "confidence": null,
+   "confidence_band": null,
+   "needs_primary_source": false,
+   "tried_elsewhere": [],
+   "in_government": true,
+   "last_activity": "2026-11-28",
+   "inactive_days": 6,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": null,
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2026-11-28",
+     "reason": "New government; no bill or funding yet.",
+     "approved_by": "seed",
+     "automatic": true,
+     "evidence_source_ids": []
+    }
+   ],
+   "evidence": [],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
+  },
+  "vic-lib-2026-3": {
+   "id": "vic-lib-2026-3",
+   "title": "More housing development",
+   "jurisdiction": "VIC",
+   "party": "lib",
+   "portfolio": "Planning",
+   "topics": [
+    "housing"
+   ],
+   "issues": [
+    "housing"
+   ],
+   "origin": null,
+   "is_aspiration": false,
+   "made_on": "2026-06-01",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Not started",
+   "board_column": "Not started",
+   "outcome": null,
+   "delivered_on": null,
+   "last_change": "2026-11-28",
+   "days_overdue": 0,
+   "confidence": null,
+   "confidence_band": null,
+   "needs_primary_source": false,
+   "tried_elsewhere": [],
+   "in_government": true,
+   "last_activity": "2026-11-28",
+   "inactive_days": 6,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": null,
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2026-11-28",
+     "reason": "New government; no bill or funding yet.",
+     "approved_by": "seed",
+     "automatic": true,
+     "evidence_source_ids": []
+    }
+   ],
+   "evidence": [],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
+  },
+  "vic-lib-2026-4": {
+   "id": "vic-lib-2026-4",
+   "title": "Restore weekly rubbish collection",
+   "jurisdiction": "VIC",
+   "party": "lib",
+   "portfolio": "Local government",
+   "topics": [
+    "local services"
+   ],
+   "issues": [
+    "local-services"
+   ],
+   "origin": null,
+   "is_aspiration": false,
+   "made_on": "2026-06-01",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Not started",
+   "board_column": "Not started",
+   "outcome": null,
+   "delivered_on": null,
+   "last_change": "2026-11-28",
+   "days_overdue": 0,
+   "confidence": null,
+   "confidence_band": null,
+   "needs_primary_source": false,
+   "tried_elsewhere": [],
+   "in_government": true,
+   "last_activity": "2026-11-28",
+   "inactive_days": 6,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": null,
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2026-11-28",
+     "reason": "New government; no bill or funding yet.",
+     "approved_by": "seed",
+     "automatic": true,
+     "evidence_source_ids": []
+    }
+   ],
+   "evidence": [],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
+  },
+  "vic-lib-2026-5": {
+   "id": "vic-lib-2026-5",
+   "title": "Freeze non-frontline public sector positions",
+   "jurisdiction": "VIC",
+   "party": "lib",
+   "portfolio": "Treasury",
+   "topics": [
+    "public sector"
+   ],
+   "issues": [],
+   "origin": null,
+   "is_aspiration": false,
+   "made_on": "2026-06-01",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Not started",
+   "board_column": "Not started",
+   "outcome": null,
+   "delivered_on": null,
+   "last_change": "2026-11-28",
+   "days_overdue": 0,
+   "confidence": null,
+   "confidence_band": null,
+   "needs_primary_source": false,
+   "tried_elsewhere": [],
+   "in_government": true,
+   "last_activity": "2026-11-28",
+   "inactive_days": 6,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": null,
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2026-11-28",
+     "reason": "New government; no bill or funding yet.",
+     "approved_by": "seed",
+     "automatic": true,
+     "evidence_source_ids": []
+    }
+   ],
+   "evidence": [],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
+  }
+ },
+ "boards": {
+  "FED": {
+   "jurisdiction": "FED",
+   "columns": [
+    {
+     "name": "Not started",
+     "items": []
+    },
+    {
+     "name": "In progress",
+     "items": []
+    },
+    {
+     "name": "Partly delivered",
+     "items": []
+    },
+    {
+     "name": "Delivered",
+     "items": [
+      {
+       "id": "fed-alp-housing-apprentice-10k",
+       "title": "$10,000 for new housing construction apprentices",
+       "jurisdiction": "FED",
+       "party": "alp",
+       "portfolio": "Skills & housing",
+       "topics": [
+        "skills",
+        "housing"
+       ],
+       "issues": [
+        "skills-education",
+        "housing"
+       ],
+       "origin": null,
+       "is_aspiration": false,
+       "made_on": "2025-05-03",
+       "deadline": "2025-07-01",
+       "cost_aud": null,
+       "status": "Delivered",
+       "board_column": "Delivered",
+       "outcome": "Too early / contested",
+       "delivered_on": "2025-07-01",
+       "last_change": "2025-07-01",
+       "days_overdue": 0,
+       "confidence": 69.8,
+       "confidence_band": "Moderate",
+       "needs_primary_source": true,
+       "tried_elsewhere": [
+        "Canada",
+        "England"
+       ],
+       "in_government": true,
+       "last_activity": "2026-11-13",
+       "inactive_days": 0,
+       "milestones": [
+        {
+         "type": "promised",
+         "date": "2025-05-03",
+         "label": "Election commitment"
+        },
+        {
+         "type": "commenced",
+         "date": "2025-07-01",
+         "label": "Housing stream opens"
+        }
+       ]
+      },
+      {
+       "id": "fed-alp-free-tafe-construction",
+       "title": "Free TAFE Construction: 20,000 enrolments by end-2026",
+       "jurisdiction": "FED",
+       "party": "alp",
+       "portfolio": "Skills & housing",
+       "topics": [
+        "skills",
+        "housing"
+       ],
+       "issues": [
+        "skills-education",
+        "housing"
+       ],
+       "origin": null,
+       "is_aspiration": false,
+       "made_on": "2024-12-01",
+       "deadline": "2026-12-31",
+       "cost_aud": null,
+       "status": "Delivered",
+       "board_column": "Delivered",
+       "outcome": "Too early",
+       "delivered_on": "2026-08-03",
+       "last_change": "2026-08-03",
+       "days_overdue": 0,
+       "confidence": 69.8,
+       "confidence_band": "Moderate",
+       "needs_primary_source": true,
+       "tried_elsewhere": [
+        "New Zealand"
+       ],
+       "in_government": true,
+       "last_activity": "2026-11-13",
+       "inactive_days": 0,
+       "milestones": [
+        {
+         "type": "commenced",
+         "date": "2025-01-01",
+         "label": "Enrolments open"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Stalled",
+     "items": []
+    },
+    {
+     "name": "Off track",
+     "items": []
+    }
+   ],
+   "swimlane": "portfolio",
+   "lanes": [
+    "Skills & housing"
+   ],
+   "what_moved": []
+  },
+  "NSW": {
+   "jurisdiction": "NSW",
+   "columns": [
+    {
+     "name": "Not started",
+     "items": []
+    },
+    {
+     "name": "In progress",
+     "items": []
+    },
+    {
+     "name": "Partly delivered",
+     "items": []
+    },
+    {
+     "name": "Delivered",
+     "items": []
+    },
+    {
+     "name": "Stalled",
+     "items": []
+    },
+    {
+     "name": "Off track",
+     "items": []
+    }
+   ],
+   "swimlane": "portfolio",
+   "lanes": [],
+   "what_moved": []
+  },
+  "VIC": {
+   "jurisdiction": "VIC",
+   "columns": [
+    {
+     "name": "Not started",
+     "items": [
+      {
+       "id": "vic-lib-2026-1",
+       "title": "Tougher penalties for serious offences",
+       "jurisdiction": "VIC",
+       "party": "lib",
+       "portfolio": "Justice",
+       "topics": [
+        "crime"
+       ],
+       "issues": [
+        "crime-justice"
+       ],
+       "origin": null,
+       "is_aspiration": false,
+       "made_on": "2026-06-01",
+       "deadline": null,
+       "cost_aud": null,
+       "status": "Not started",
+       "board_column": "Not started",
+       "outcome": null,
+       "delivered_on": null,
+       "last_change": "2026-11-28",
+       "days_overdue": 0,
+       "confidence": null,
+       "confidence_band": null,
+       "needs_primary_source": false,
+       "tried_elsewhere": [],
+       "in_government": true,
+       "last_activity": "2026-11-28",
+       "inactive_days": 6,
+       "milestones": []
+      },
+      {
+       "id": "vic-lib-2026-2",
+       "title": "Bail law reforms",
+       "jurisdiction": "VIC",
+       "party": "lib",
+       "portfolio": "Justice",
+       "topics": [
+        "crime"
+       ],
+       "issues": [
+        "crime-justice"
+       ],
+       "origin": null,
+       "is_aspiration": false,
+       "made_on": "2026-06-01",
+       "deadline": null,
+       "cost_aud": null,
+       "status": "Not started",
+       "board_column": "Not started",
+       "outcome": null,
+       "delivered_on": null,
+       "last_change": "2026-11-28",
+       "days_overdue": 0,
+       "confidence": null,
+       "confidence_band": null,
+       "needs_primary_source": false,
+       "tried_elsewhere": [],
+       "in_government": true,
+       "last_activity": "2026-11-28",
+       "inactive_days": 6,
+       "milestones": []
+      },
+      {
+       "id": "vic-lib-2026-3",
+       "title": "More housing development",
+       "jurisdiction": "VIC",
+       "party": "lib",
+       "portfolio": "Planning",
+       "topics": [
+        "housing"
+       ],
+       "issues": [
+        "housing"
+       ],
+       "origin": null,
+       "is_aspiration": false,
+       "made_on": "2026-06-01",
+       "deadline": null,
+       "cost_aud": null,
+       "status": "Not started",
+       "board_column": "Not started",
+       "outcome": null,
+       "delivered_on": null,
+       "last_change": "2026-11-28",
+       "days_overdue": 0,
+       "confidence": null,
+       "confidence_band": null,
+       "needs_primary_source": false,
+       "tried_elsewhere": [],
+       "in_government": true,
+       "last_activity": "2026-11-28",
+       "inactive_days": 6,
+       "milestones": []
+      },
+      {
+       "id": "vic-lib-2026-4",
+       "title": "Restore weekly rubbish collection",
+       "jurisdiction": "VIC",
+       "party": "lib",
+       "portfolio": "Local government",
+       "topics": [
+        "local services"
+       ],
+       "issues": [
+        "local-services"
+       ],
+       "origin": null,
+       "is_aspiration": false,
+       "made_on": "2026-06-01",
+       "deadline": null,
+       "cost_aud": null,
+       "status": "Not started",
+       "board_column": "Not started",
+       "outcome": null,
+       "delivered_on": null,
+       "last_change": "2026-11-28",
+       "days_overdue": 0,
+       "confidence": null,
+       "confidence_band": null,
+       "needs_primary_source": false,
+       "tried_elsewhere": [],
+       "in_government": true,
+       "last_activity": "2026-11-28",
+       "inactive_days": 6,
+       "milestones": []
+      },
+      {
+       "id": "vic-lib-2026-5",
+       "title": "Freeze non-frontline public sector positions",
+       "jurisdiction": "VIC",
+       "party": "lib",
+       "portfolio": "Treasury",
+       "topics": [
+        "public sector"
+       ],
+       "issues": [],
+       "origin": null,
+       "is_aspiration": false,
+       "made_on": "2026-06-01",
+       "deadline": null,
+       "cost_aud": null,
+       "status": "Not started",
+       "board_column": "Not started",
+       "outcome": null,
+       "delivered_on": null,
+       "last_change": "2026-11-28",
+       "days_overdue": 0,
+       "confidence": null,
+       "confidence_band": null,
+       "needs_primary_source": false,
+       "tried_elsewhere": [],
+       "in_government": true,
+       "last_activity": "2026-11-28",
+       "inactive_days": 6,
+       "milestones": []
+      }
+     ]
+    },
+    {
+     "name": "In progress",
+     "items": []
+    },
+    {
+     "name": "Partly delivered",
+     "items": []
+    },
+    {
+     "name": "Delivered",
+     "items": []
+    },
+    {
+     "name": "Stalled",
+     "items": []
+    },
+    {
+     "name": "Off track",
+     "items": []
+    }
+   ],
+   "swimlane": "portfolio",
+   "lanes": [
+    "Justice",
+    "Local government",
+    "Planning",
+    "Treasury"
+   ],
+   "what_moved": [
+    {
+     "id": "vic-lib-2026-1",
+     "title": "Tougher penalties for serious offences",
+     "jurisdiction": "VIC",
+     "party": "lib",
+     "portfolio": "Justice",
+     "topics": [
+      "crime"
+     ],
+     "issues": [
+      "crime-justice"
+     ],
+     "origin": null,
+     "is_aspiration": false,
+     "made_on": "2026-06-01",
+     "deadline": null,
+     "cost_aud": null,
+     "status": "Not started",
+     "board_column": "Not started",
+     "outcome": null,
+     "delivered_on": null,
+     "last_change": "2026-11-28",
+     "days_overdue": 0,
+     "confidence": null,
+     "confidence_band": null,
+     "needs_primary_source": false,
+     "tried_elsewhere": [],
+     "in_government": true,
+     "last_activity": "2026-11-28",
+     "inactive_days": 6,
+     "milestones": []
+    },
+    {
+     "id": "vic-lib-2026-2",
+     "title": "Bail law reforms",
+     "jurisdiction": "VIC",
+     "party": "lib",
+     "portfolio": "Justice",
+     "topics": [
+      "crime"
+     ],
+     "issues": [
+      "crime-justice"
+     ],
+     "origin": null,
+     "is_aspiration": false,
+     "made_on": "2026-06-01",
+     "deadline": null,
+     "cost_aud": null,
+     "status": "Not started",
+     "board_column": "Not started",
+     "outcome": null,
+     "delivered_on": null,
+     "last_change": "2026-11-28",
+     "days_overdue": 0,
+     "confidence": null,
+     "confidence_band": null,
+     "needs_primary_source": false,
+     "tried_elsewhere": [],
+     "in_government": true,
+     "last_activity": "2026-11-28",
+     "inactive_days": 6,
+     "milestones": []
+    },
+    {
+     "id": "vic-lib-2026-3",
+     "title": "More housing development",
+     "jurisdiction": "VIC",
+     "party": "lib",
+     "portfolio": "Planning",
+     "topics": [
+      "housing"
+     ],
+     "issues": [
+      "housing"
+     ],
+     "origin": null,
+     "is_aspiration": false,
+     "made_on": "2026-06-01",
+     "deadline": null,
+     "cost_aud": null,
+     "status": "Not started",
+     "board_column": "Not started",
+     "outcome": null,
+     "delivered_on": null,
+     "last_change": "2026-11-28",
+     "days_overdue": 0,
+     "confidence": null,
+     "confidence_band": null,
+     "needs_primary_source": false,
+     "tried_elsewhere": [],
+     "in_government": true,
+     "last_activity": "2026-11-28",
+     "inactive_days": 6,
+     "milestones": []
+    },
+    {
+     "id": "vic-lib-2026-4",
+     "title": "Restore weekly rubbish collection",
+     "jurisdiction": "VIC",
+     "party": "lib",
+     "portfolio": "Local government",
+     "topics": [
+      "local services"
+     ],
+     "issues": [
+      "local-services"
+     ],
+     "origin": null,
+     "is_aspiration": false,
+     "made_on": "2026-06-01",
+     "deadline": null,
+     "cost_aud": null,
+     "status": "Not started",
+     "board_column": "Not started",
+     "outcome": null,
+     "delivered_on": null,
+     "last_change": "2026-11-28",
+     "days_overdue": 0,
+     "confidence": null,
+     "confidence_band": null,
+     "needs_primary_source": false,
+     "tried_elsewhere": [],
+     "in_government": true,
+     "last_activity": "2026-11-28",
+     "inactive_days": 6,
+     "milestones": []
+    },
+    {
+     "id": "vic-lib-2026-5",
+     "title": "Freeze non-frontline public sector positions",
+     "jurisdiction": "VIC",
+     "party": "lib",
+     "portfolio": "Treasury",
+     "topics": [
+      "public sector"
+     ],
+     "issues": [],
+     "origin": null,
+     "is_aspiration": false,
+     "made_on": "2026-06-01",
+     "deadline": null,
+     "cost_aud": null,
+     "status": "Not started",
+     "board_column": "Not started",
+     "outcome": null,
+     "delivered_on": null,
+     "last_change": "2026-11-28",
+     "days_overdue": 0,
+     "confidence": null,
+     "confidence_band": null,
+     "needs_primary_source": false,
+     "tried_elsewhere": [],
+     "in_government": true,
+     "last_activity": "2026-11-28",
+     "inactive_days": 6,
+     "milestones": []
+    }
+   ]
+  },
+  "QLD": {
+   "jurisdiction": "QLD",
+   "columns": [
+    {
+     "name": "Not started",
+     "items": []
+    },
+    {
+     "name": "In progress",
+     "items": []
+    },
+    {
+     "name": "Partly delivered",
+     "items": []
+    },
+    {
+     "name": "Delivered",
+     "items": []
+    },
+    {
+     "name": "Stalled",
+     "items": []
+    },
+    {
+     "name": "Off track",
+     "items": []
+    }
+   ],
+   "swimlane": "portfolio",
+   "lanes": [],
+   "what_moved": []
+  },
+  "WA": {
+   "jurisdiction": "WA",
+   "columns": [
+    {
+     "name": "Not started",
+     "items": []
+    },
+    {
+     "name": "In progress",
+     "items": []
+    },
+    {
+     "name": "Partly delivered",
+     "items": []
+    },
+    {
+     "name": "Delivered",
+     "items": []
+    },
+    {
+     "name": "Stalled",
+     "items": []
+    },
+    {
+     "name": "Off track",
+     "items": []
+    }
+   ],
+   "swimlane": "portfolio",
+   "lanes": [],
+   "what_moved": []
+  },
+  "SA": {
+   "jurisdiction": "SA",
+   "columns": [
+    {
+     "name": "Not started",
+     "items": []
+    },
+    {
+     "name": "In progress",
+     "items": []
+    },
+    {
+     "name": "Partly delivered",
+     "items": []
+    },
+    {
+     "name": "Delivered",
+     "items": []
+    },
+    {
+     "name": "Stalled",
+     "items": []
+    },
+    {
+     "name": "Off track",
+     "items": []
+    }
+   ],
+   "swimlane": "portfolio",
+   "lanes": [],
+   "what_moved": []
+  },
+  "TAS": {
+   "jurisdiction": "TAS",
+   "columns": [
+    {
+     "name": "Not started",
+     "items": []
+    },
+    {
+     "name": "In progress",
+     "items": []
+    },
+    {
+     "name": "Partly delivered",
+     "items": []
+    },
+    {
+     "name": "Delivered",
+     "items": []
+    },
+    {
+     "name": "Stalled",
+     "items": []
+    },
+    {
+     "name": "Off track",
+     "items": []
+    }
+   ],
+   "swimlane": "portfolio",
+   "lanes": [],
+   "what_moved": []
+  },
+  "ACT": {
+   "jurisdiction": "ACT",
+   "columns": [
+    {
+     "name": "Not started",
+     "items": []
+    },
+    {
+     "name": "In progress",
+     "items": []
+    },
+    {
+     "name": "Partly delivered",
+     "items": []
+    },
+    {
+     "name": "Delivered",
+     "items": []
+    },
+    {
+     "name": "Stalled",
+     "items": []
+    },
+    {
+     "name": "Off track",
+     "items": []
+    }
+   ],
+   "swimlane": "portfolio",
+   "lanes": [],
+   "what_moved": []
+  },
+  "NT": {
+   "jurisdiction": "NT",
+   "columns": [
+    {
+     "name": "Not started",
+     "items": []
+    },
+    {
+     "name": "In progress",
+     "items": []
+    },
+    {
+     "name": "Partly delivered",
+     "items": []
+    },
+    {
+     "name": "Delivered",
+     "items": []
+    },
+    {
+     "name": "Stalled",
+     "items": []
+    },
+    {
+     "name": "Off track",
+     "items": []
+    }
+   ],
+   "swimlane": "portfolio",
+   "lanes": [],
+   "what_moved": []
+  }
+ },
+ "timelines": {
+  "FED": {
+   "month": {
+    "zoom": "month",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "2024-12",
+      "label": "Dec 2024",
+      "x": 2024.9153005464482
+     },
+     {
+      "key": "2025-01",
+      "label": "Jan 2025",
+      "x": 2025.0
+     },
+     {
+      "key": "2025-02",
+      "label": "Feb 2025",
+      "x": 2025.0849315068492
+     },
+     {
+      "key": "2025-03",
+      "label": "Mar 2025",
+      "x": 2025.1616438356164
+     },
+     {
+      "key": "2025-04",
+      "label": "Apr 2025",
+      "x": 2025.2465753424658
+     },
+     {
+      "key": "2025-05",
+      "label": "May 2025",
+      "x": 2025.3287671232877
+     },
+     {
+      "key": "2025-06",
+      "label": "Jun 2025",
+      "x": 2025.4136986301369
+     },
+     {
+      "key": "2025-07",
+      "label": "Jul 2025",
+      "x": 2025.495890410959
+     },
+     {
+      "key": "2025-08",
+      "label": "Aug 2025",
+      "x": 2025.5808219178082
+     },
+     {
+      "key": "2025-09",
+      "label": "Sep 2025",
+      "x": 2025.6657534246576
+     },
+     {
+      "key": "2025-10",
+      "label": "Oct 2025",
+      "x": 2025.7479452054795
+     },
+     {
+      "key": "2025-11",
+      "label": "Nov 2025",
+      "x": 2025.8328767123287
+     },
+     {
+      "key": "2025-12",
+      "label": "Dec 2025",
+      "x": 2025.9150684931508
+     },
+     {
+      "key": "2026-01",
+      "label": "Jan 2026",
+      "x": 2026.0
+     },
+     {
+      "key": "2026-02",
+      "label": "Feb 2026",
+      "x": 2026.0849315068492
+     },
+     {
+      "key": "2026-03",
+      "label": "Mar 2026",
+      "x": 2026.1616438356164
+     },
+     {
+      "key": "2026-04",
+      "label": "Apr 2026",
+      "x": 2026.2465753424658
+     },
+     {
+      "key": "2026-05",
+      "label": "May 2026",
+      "x": 2026.3287671232877
+     },
+     {
+      "key": "2026-06",
+      "label": "Jun 2026",
+      "x": 2026.4136986301369
+     },
+     {
+      "key": "2026-07",
+      "label": "Jul 2026",
+      "x": 2026.495890410959
+     },
+     {
+      "key": "2026-08",
+      "label": "Aug 2026",
+      "x": 2026.5808219178082
+     },
+     {
+      "key": "2026-09",
+      "label": "Sep 2026",
+      "x": 2026.6657534246576
+     },
+     {
+      "key": "2026-10",
+      "label": "Oct 2026",
+      "x": 2026.7479452054795
+     },
+     {
+      "key": "2026-11",
+      "label": "Nov 2026",
+      "x": 2026.8328767123287
+     },
+     {
+      "key": "2026-12",
+      "label": "Dec 2026",
+      "x": 2026.9150684931508
+     }
+    ],
+    "rows": [
+     {
+      "id": "fed-alp-housing-apprentice-10k",
+      "title": "$10,000 for new housing construction apprentices",
+      "lane": "Skills & housing",
+      "status": "Delivered",
+      "start": 2025.3342465753424,
+      "end": 2025.495890410959,
+      "deadline": 2025.495890410959,
+      "milestones": [
+       {
+        "type": "promised",
+        "x": 2025.3342465753424,
+        "label": "Election commitment"
+       },
+       {
+        "type": "commenced",
+        "x": 2025.495890410959,
+        "label": "Housing stream opens"
+       }
+      ]
+     },
+     {
+      "id": "fed-alp-free-tafe-construction",
+      "title": "Free TAFE Construction: 20,000 enrolments by end-2026",
+      "lane": "Skills & housing",
+      "status": "Delivered",
+      "start": 2024.9153005464482,
+      "end": 2026.5863013698631,
+      "deadline": 2026.9972602739726,
+      "milestones": [
+       {
+        "type": "commenced",
+        "x": 2025.0,
+        "label": "Enrolments open"
+       }
+      ]
+     }
+    ],
+    "groups": [
+     {
+      "key": "2025-05",
+      "label": "May 2025",
+      "counts": {
+       "Delivered": 1
+      },
+      "promise_ids": [
+       "fed-alp-housing-apprentice-10k"
+      ]
+     },
+     {
+      "key": "2024-12",
+      "label": "Dec 2024",
+      "counts": {
+       "Delivered": 1
+      },
+      "promise_ids": [
+       "fed-alp-free-tafe-construction"
+      ]
+     }
+    ]
+   },
+   "quarter": {
+    "zoom": "quarter",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "2024-Q4",
+      "label": "Q4 2024",
+      "x": 2024.7486338797814
+     },
+     {
+      "key": "2025-Q1",
+      "label": "Q1 2025",
+      "x": 2025.0
+     },
+     {
+      "key": "2025-Q2",
+      "label": "Q2 2025",
+      "x": 2025.2465753424658
+     },
+     {
+      "key": "2025-Q3",
+      "label": "Q3 2025",
+      "x": 2025.495890410959
+     },
+     {
+      "key": "2025-Q4",
+      "label": "Q4 2025",
+      "x": 2025.7479452054795
+     },
+     {
+      "key": "2026-Q1",
+      "label": "Q1 2026",
+      "x": 2026.0
+     },
+     {
+      "key": "2026-Q2",
+      "label": "Q2 2026",
+      "x": 2026.2465753424658
+     },
+     {
+      "key": "2026-Q3",
+      "label": "Q3 2026",
+      "x": 2026.495890410959
+     },
+     {
+      "key": "2026-Q4",
+      "label": "Q4 2026",
+      "x": 2026.7479452054795
+     }
+    ],
+    "rows": [
+     {
+      "id": "fed-alp-housing-apprentice-10k",
+      "title": "$10,000 for new housing construction apprentices",
+      "lane": "Skills & housing",
+      "status": "Delivered",
+      "start": 2025.3342465753424,
+      "end": 2025.495890410959,
+      "deadline": 2025.495890410959,
+      "milestones": [
+       {
+        "type": "promised",
+        "x": 2025.3342465753424,
+        "label": "Election commitment"
+       },
+       {
+        "type": "commenced",
+        "x": 2025.495890410959,
+        "label": "Housing stream opens"
+       }
+      ]
+     },
+     {
+      "id": "fed-alp-free-tafe-construction",
+      "title": "Free TAFE Construction: 20,000 enrolments by end-2026",
+      "lane": "Skills & housing",
+      "status": "Delivered",
+      "start": 2024.9153005464482,
+      "end": 2026.5863013698631,
+      "deadline": 2026.9972602739726,
+      "milestones": [
+       {
+        "type": "commenced",
+        "x": 2025.0,
+        "label": "Enrolments open"
+       }
+      ]
+     }
+    ],
+    "groups": [
+     {
+      "key": "2025-Q2",
+      "label": "Q2 2025",
+      "counts": {
+       "Delivered": 1
+      },
+      "promise_ids": [
+       "fed-alp-housing-apprentice-10k"
+      ]
+     },
+     {
+      "key": "2024-Q4",
+      "label": "Q4 2024",
+      "counts": {
+       "Delivered": 1
+      },
+      "promise_ids": [
+       "fed-alp-free-tafe-construction"
+      ]
+     }
+    ]
+   },
+   "fy": {
+    "zoom": "fy",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "FY2025",
+      "label": "FY25 (2024\u201325)",
+      "x": 2024.4972677595629
+     },
+     {
+      "key": "FY2026",
+      "label": "FY26 (2025\u201326)",
+      "x": 2025.495890410959
+     },
+     {
+      "key": "FY2027",
+      "label": "FY27 (2026\u201327)",
+      "x": 2026.495890410959
+     }
+    ],
+    "rows": [
+     {
+      "id": "fed-alp-housing-apprentice-10k",
+      "title": "$10,000 for new housing construction apprentices",
+      "lane": "Skills & housing",
+      "status": "Delivered",
+      "start": 2025.3342465753424,
+      "end": 2025.495890410959,
+      "deadline": 2025.495890410959,
+      "milestones": [
+       {
+        "type": "promised",
+        "x": 2025.3342465753424,
+        "label": "Election commitment"
+       },
+       {
+        "type": "commenced",
+        "x": 2025.495890410959,
+        "label": "Housing stream opens"
+       }
+      ]
+     },
+     {
+      "id": "fed-alp-free-tafe-construction",
+      "title": "Free TAFE Construction: 20,000 enrolments by end-2026",
+      "lane": "Skills & housing",
+      "status": "Delivered",
+      "start": 2024.9153005464482,
+      "end": 2026.5863013698631,
+      "deadline": 2026.9972602739726,
+      "milestones": [
+       {
+        "type": "commenced",
+        "x": 2025.0,
+        "label": "Enrolments open"
+       }
+      ]
+     }
+    ],
+    "groups": [
+     {
+      "key": "FY2025",
+      "label": "FY25 (2024\u201325)",
+      "counts": {
+       "Delivered": 2
+      },
+      "promise_ids": [
+       "fed-alp-housing-apprentice-10k",
+       "fed-alp-free-tafe-construction"
+      ]
+     }
+    ]
+   },
+   "year": {
+    "zoom": "year",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "2024",
+      "label": "2024",
+      "x": 2024.0
+     },
+     {
+      "key": "2025",
+      "label": "2025",
+      "x": 2025.0
+     },
+     {
+      "key": "2026",
+      "label": "2026",
+      "x": 2026.0
+     }
+    ],
+    "rows": [
+     {
+      "id": "fed-alp-housing-apprentice-10k",
+      "title": "$10,000 for new housing construction apprentices",
+      "lane": "Skills & housing",
+      "status": "Delivered",
+      "start": 2025.3342465753424,
+      "end": 2025.495890410959,
+      "deadline": 2025.495890410959,
+      "milestones": [
+       {
+        "type": "promised",
+        "x": 2025.3342465753424,
+        "label": "Election commitment"
+       },
+       {
+        "type": "commenced",
+        "x": 2025.495890410959,
+        "label": "Housing stream opens"
+       }
+      ]
+     },
+     {
+      "id": "fed-alp-free-tafe-construction",
+      "title": "Free TAFE Construction: 20,000 enrolments by end-2026",
+      "lane": "Skills & housing",
+      "status": "Delivered",
+      "start": 2024.9153005464482,
+      "end": 2026.5863013698631,
+      "deadline": 2026.9972602739726,
+      "milestones": [
+       {
+        "type": "commenced",
+        "x": 2025.0,
+        "label": "Enrolments open"
+       }
+      ]
+     }
+    ],
+    "groups": [
+     {
+      "key": "2025",
+      "label": "2025",
+      "counts": {
+       "Delivered": 1
+      },
+      "promise_ids": [
+       "fed-alp-housing-apprentice-10k"
+      ]
+     },
+     {
+      "key": "2024",
+      "label": "2024",
+      "counts": {
+       "Delivered": 1
+      },
+      "promise_ids": [
+       "fed-alp-free-tafe-construction"
+      ]
+     }
+    ]
+   },
+   "term": {
+    "zoom": "term",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "2022-05-23",
+      "label": "Albanese Labor Government (term 1)",
+      "x": 2022.3890410958904
+     },
+     {
+      "key": "2025-05-13",
+      "label": "Albanese Labor Government (term 2)",
+      "x": 2025.3616438356164
+     }
+    ],
+    "rows": [
+     {
+      "id": "fed-alp-housing-apprentice-10k",
+      "title": "$10,000 for new housing construction apprentices",
+      "lane": "Skills & housing",
+      "status": "Delivered",
+      "start": 2025.3342465753424,
+      "end": 2025.495890410959,
+      "deadline": 2025.495890410959,
+      "milestones": [
+       {
+        "type": "promised",
+        "x": 2025.3342465753424,
+        "label": "Election commitment"
+       },
+       {
+        "type": "commenced",
+        "x": 2025.495890410959,
+        "label": "Housing stream opens"
+       }
+      ]
+     },
+     {
+      "id": "fed-alp-free-tafe-construction",
+      "title": "Free TAFE Construction: 20,000 enrolments by end-2026",
+      "lane": "Skills & housing",
+      "status": "Delivered",
+      "start": 2024.9153005464482,
+      "end": 2026.5863013698631,
+      "deadline": 2026.9972602739726,
+      "milestones": [
+       {
+        "type": "commenced",
+        "x": 2025.0,
+        "label": "Enrolments open"
+       }
+      ]
+     }
+    ],
+    "groups": [
+     {
+      "key": "2022-05-23",
+      "label": "Albanese Labor Government (term 1)",
+      "counts": {
+       "Delivered": 2
+      },
+      "promise_ids": [
+       "fed-alp-housing-apprentice-10k",
+       "fed-alp-free-tafe-construction"
+      ]
+     }
+    ]
+   },
+   "decade": {
+    "zoom": "decade",
+    "rows": [
+     {
+      "id": "term-11",
+      "title": "Morrison Coalition Government",
+      "start": 2019.4054794520548,
+      "end": 2022.3890410958904,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-10",
+      "title": "Albanese Labor Government (term 1)",
+      "start": 2022.3890410958904,
+      "end": 2025.3616438356164,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-1",
+      "title": "Albanese Labor Government (term 2)",
+      "start": 2025.3616438356164,
+      "end": 2026.9232876712329,
+      "status": "government",
+      "delivery_rate": 100,
+      "promises": 2
+     }
+    ],
+    "ticks": [
+     {
+      "key": "2010s",
+      "label": "2010s",
+      "x": 2010.0
+     },
+     {
+      "key": "2020s",
+      "label": "2020s",
+      "x": 2020.0
+     }
+    ],
+    "today": 2026.9232876712329
+   }
+  },
+  "NSW": {
+   "month": {
+    "zoom": "month",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "2026-12",
+      "label": "Dec 2026",
+      "x": 2026.9150684931508
+     }
+    ],
+    "rows": [],
+    "groups": []
+   },
+   "quarter": {
+    "zoom": "quarter",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "2026-Q4",
+      "label": "Q4 2026",
+      "x": 2026.7479452054795
+     }
+    ],
+    "rows": [],
+    "groups": []
+   },
+   "fy": {
+    "zoom": "fy",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "FY2027",
+      "label": "FY27 (2026\u201327)",
+      "x": 2026.495890410959
+     }
+    ],
+    "rows": [],
+    "groups": []
+   },
+   "year": {
+    "zoom": "year",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "2026",
+      "label": "2026",
+      "x": 2026.0
+     }
+    ],
+    "rows": [],
+    "groups": []
+   },
+   "term": {
+    "zoom": "term",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "2023-03-28",
+      "label": "Minns Labor Government",
+      "x": 2023.2356164383561
+     }
+    ],
+    "rows": [],
+    "groups": []
+   },
+   "decade": {
+    "zoom": "decade",
+    "rows": [
+     {
+      "id": "term-2",
+      "title": "Minns Labor Government",
+      "start": 2023.2356164383561,
+      "end": 2026.9232876712329,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     }
+    ],
+    "ticks": [
+     {
+      "key": "2020s",
+      "label": "2020s",
+      "x": 2020.0
+     }
+    ],
+    "today": 2026.9232876712329
+   }
+  },
+  "VIC": {
+   "month": {
+    "zoom": "month",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "2026-06",
+      "label": "Jun 2026",
+      "x": 2026.4136986301369
+     },
+     {
+      "key": "2026-07",
+      "label": "Jul 2026",
+      "x": 2026.495890410959
+     },
+     {
+      "key": "2026-08",
+      "label": "Aug 2026",
+      "x": 2026.5808219178082
+     },
+     {
+      "key": "2026-09",
+      "label": "Sep 2026",
+      "x": 2026.6657534246576
+     },
+     {
+      "key": "2026-10",
+      "label": "Oct 2026",
+      "x": 2026.7479452054795
+     },
+     {
+      "key": "2026-11",
+      "label": "Nov 2026",
+      "x": 2026.8328767123287
+     },
+     {
+      "key": "2026-12",
+      "label": "Dec 2026",
+      "x": 2026.9150684931508
+     }
+    ],
+    "rows": [
+     {
+      "id": "vic-lib-2026-1",
+      "title": "Tougher penalties for serious offences",
+      "lane": "Justice",
+      "status": "Not started",
+      "start": 2026.4136986301369,
+      "end": 2026.9232876712329,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-2026-2",
+      "title": "Bail law reforms",
+      "lane": "Justice",
+      "status": "Not started",
+      "start": 2026.4136986301369,
+      "end": 2026.9232876712329,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-2026-3",
+      "title": "More housing development",
+      "lane": "Planning",
+      "status": "Not started",
+      "start": 2026.4136986301369,
+      "end": 2026.9232876712329,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-2026-4",
+      "title": "Restore weekly rubbish collection",
+      "lane": "Local government",
+      "status": "Not started",
+      "start": 2026.4136986301369,
+      "end": 2026.9232876712329,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-2026-5",
+      "title": "Freeze non-frontline public sector positions",
+      "lane": "Treasury",
+      "status": "Not started",
+      "start": 2026.4136986301369,
+      "end": 2026.9232876712329,
+      "deadline": null,
+      "milestones": []
+     }
+    ],
+    "groups": [
+     {
+      "key": "2026-06",
+      "label": "Jun 2026",
+      "counts": {
+       "Not started": 5
+      },
+      "promise_ids": [
+       "vic-lib-2026-1",
+       "vic-lib-2026-2",
+       "vic-lib-2026-3",
+       "vic-lib-2026-4",
+       "vic-lib-2026-5"
+      ]
+     }
+    ]
+   },
+   "quarter": {
+    "zoom": "quarter",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "2026-Q2",
+      "label": "Q2 2026",
+      "x": 2026.2465753424658
+     },
+     {
+      "key": "2026-Q3",
+      "label": "Q3 2026",
+      "x": 2026.495890410959
+     },
+     {
+      "key": "2026-Q4",
+      "label": "Q4 2026",
+      "x": 2026.7479452054795
+     }
+    ],
+    "rows": [
+     {
+      "id": "vic-lib-2026-1",
+      "title": "Tougher penalties for serious offences",
+      "lane": "Justice",
+      "status": "Not started",
+      "start": 2026.4136986301369,
+      "end": 2026.9232876712329,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-2026-2",
+      "title": "Bail law reforms",
+      "lane": "Justice",
+      "status": "Not started",
+      "start": 2026.4136986301369,
+      "end": 2026.9232876712329,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-2026-3",
+      "title": "More housing development",
+      "lane": "Planning",
+      "status": "Not started",
+      "start": 2026.4136986301369,
+      "end": 2026.9232876712329,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-2026-4",
+      "title": "Restore weekly rubbish collection",
+      "lane": "Local government",
+      "status": "Not started",
+      "start": 2026.4136986301369,
+      "end": 2026.9232876712329,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-2026-5",
+      "title": "Freeze non-frontline public sector positions",
+      "lane": "Treasury",
+      "status": "Not started",
+      "start": 2026.4136986301369,
+      "end": 2026.9232876712329,
+      "deadline": null,
+      "milestones": []
+     }
+    ],
+    "groups": [
+     {
+      "key": "2026-Q2",
+      "label": "Q2 2026",
+      "counts": {
+       "Not started": 5
+      },
+      "promise_ids": [
+       "vic-lib-2026-1",
+       "vic-lib-2026-2",
+       "vic-lib-2026-3",
+       "vic-lib-2026-4",
+       "vic-lib-2026-5"
+      ]
+     }
+    ]
+   },
+   "fy": {
+    "zoom": "fy",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "FY2026",
+      "label": "FY26 (2025\u201326)",
+      "x": 2025.495890410959
+     },
+     {
+      "key": "FY2027",
+      "label": "FY27 (2026\u201327)",
+      "x": 2026.495890410959
+     }
+    ],
+    "rows": [
+     {
+      "id": "vic-lib-2026-1",
+      "title": "Tougher penalties for serious offences",
+      "lane": "Justice",
+      "status": "Not started",
+      "start": 2026.4136986301369,
+      "end": 2026.9232876712329,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-2026-2",
+      "title": "Bail law reforms",
+      "lane": "Justice",
+      "status": "Not started",
+      "start": 2026.4136986301369,
+      "end": 2026.9232876712329,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-2026-3",
+      "title": "More housing development",
+      "lane": "Planning",
+      "status": "Not started",
+      "start": 2026.4136986301369,
+      "end": 2026.9232876712329,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-2026-4",
+      "title": "Restore weekly rubbish collection",
+      "lane": "Local government",
+      "status": "Not started",
+      "start": 2026.4136986301369,
+      "end": 2026.9232876712329,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-2026-5",
+      "title": "Freeze non-frontline public sector positions",
+      "lane": "Treasury",
+      "status": "Not started",
+      "start": 2026.4136986301369,
+      "end": 2026.9232876712329,
+      "deadline": null,
+      "milestones": []
+     }
+    ],
+    "groups": [
+     {
+      "key": "FY2026",
+      "label": "FY26 (2025\u201326)",
+      "counts": {
+       "Not started": 5
+      },
+      "promise_ids": [
+       "vic-lib-2026-1",
+       "vic-lib-2026-2",
+       "vic-lib-2026-3",
+       "vic-lib-2026-4",
+       "vic-lib-2026-5"
+      ]
+     }
+    ]
+   },
+   "year": {
+    "zoom": "year",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "2026",
+      "label": "2026",
+      "x": 2026.0
+     }
+    ],
+    "rows": [
+     {
+      "id": "vic-lib-2026-1",
+      "title": "Tougher penalties for serious offences",
+      "lane": "Justice",
+      "status": "Not started",
+      "start": 2026.4136986301369,
+      "end": 2026.9232876712329,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-2026-2",
+      "title": "Bail law reforms",
+      "lane": "Justice",
+      "status": "Not started",
+      "start": 2026.4136986301369,
+      "end": 2026.9232876712329,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-2026-3",
+      "title": "More housing development",
+      "lane": "Planning",
+      "status": "Not started",
+      "start": 2026.4136986301369,
+      "end": 2026.9232876712329,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-2026-4",
+      "title": "Restore weekly rubbish collection",
+      "lane": "Local government",
+      "status": "Not started",
+      "start": 2026.4136986301369,
+      "end": 2026.9232876712329,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-2026-5",
+      "title": "Freeze non-frontline public sector positions",
+      "lane": "Treasury",
+      "status": "Not started",
+      "start": 2026.4136986301369,
+      "end": 2026.9232876712329,
+      "deadline": null,
+      "milestones": []
+     }
+    ],
+    "groups": [
+     {
+      "key": "2026",
+      "label": "2026",
+      "counts": {
+       "Not started": 5
+      },
+      "promise_ids": [
+       "vic-lib-2026-1",
+       "vic-lib-2026-2",
+       "vic-lib-2026-3",
+       "vic-lib-2026-4",
+       "vic-lib-2026-5"
+      ]
+     }
+    ]
+   },
+   "term": {
+    "zoom": "term",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "2022-11-26",
+      "label": "Andrews\u2013Allan\u2013Carroll Labor Government (2022\u201326 term)",
+      "x": 2022.9013698630138
+     },
+     {
+      "key": "2026-11-28",
+      "label": "Wilson Liberal\u2013National Government",
+      "x": 2026.9068493150685
+     }
+    ],
+    "rows": [
+     {
+      "id": "vic-lib-2026-1",
+      "title": "Tougher penalties for serious offences",
+      "lane": "Justice",
+      "status": "Not started",
+      "start": 2026.4136986301369,
+      "end": 2026.9232876712329,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-2026-2",
+      "title": "Bail law reforms",
+      "lane": "Justice",
+      "status": "Not started",
+      "start": 2026.4136986301369,
+      "end": 2026.9232876712329,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-2026-3",
+      "title": "More housing development",
+      "lane": "Planning",
+      "status": "Not started",
+      "start": 2026.4136986301369,
+      "end": 2026.9232876712329,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-2026-4",
+      "title": "Restore weekly rubbish collection",
+      "lane": "Local government",
+      "status": "Not started",
+      "start": 2026.4136986301369,
+      "end": 2026.9232876712329,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-2026-5",
+      "title": "Freeze non-frontline public sector positions",
+      "lane": "Treasury",
+      "status": "Not started",
+      "start": 2026.4136986301369,
+      "end": 2026.9232876712329,
+      "deadline": null,
+      "milestones": []
+     }
+    ],
+    "groups": [
+     {
+      "key": "2022-11-26",
+      "label": "Andrews\u2013Allan\u2013Carroll Labor Government (2022\u201326 term)",
+      "counts": {
+       "Not started": 5
+      },
+      "promise_ids": [
+       "vic-lib-2026-1",
+       "vic-lib-2026-2",
+       "vic-lib-2026-3",
+       "vic-lib-2026-4",
+       "vic-lib-2026-5"
+      ]
+     }
+    ]
+   },
+   "decade": {
+    "zoom": "decade",
+    "rows": [
+     {
+      "id": "term-12",
+      "title": "Andrews\u2013Allan\u2013Carroll Labor Government (2022\u201326 term)",
+      "start": 2022.9013698630138,
+      "end": 2026.9068493150685,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-3",
+      "title": "Wilson Liberal\u2013National Government",
+      "start": 2026.9068493150685,
+      "end": 2026.9232876712329,
+      "status": "government",
+      "delivery_rate": 0,
+      "promises": 5
+     }
+    ],
+    "ticks": [
+     {
+      "key": "2020s",
+      "label": "2020s",
+      "x": 2020.0
+     }
+    ],
+    "today": 2026.9232876712329
+   }
+  },
+  "QLD": {
+   "month": {
+    "zoom": "month",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "2026-12",
+      "label": "Dec 2026",
+      "x": 2026.9150684931508
+     }
+    ],
+    "rows": [],
+    "groups": []
+   },
+   "quarter": {
+    "zoom": "quarter",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "2026-Q4",
+      "label": "Q4 2026",
+      "x": 2026.7479452054795
+     }
+    ],
+    "rows": [],
+    "groups": []
+   },
+   "fy": {
+    "zoom": "fy",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "FY2027",
+      "label": "FY27 (2026\u201327)",
+      "x": 2026.495890410959
+     }
+    ],
+    "rows": [],
+    "groups": []
+   },
+   "year": {
+    "zoom": "year",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "2026",
+      "label": "2026",
+      "x": 2026.0
+     }
+    ],
+    "rows": [],
+    "groups": []
+   },
+   "term": {
+    "zoom": "term",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "2024-10-28",
+      "label": "Crisafulli LNP Government",
+      "x": 2024.8224043715848
+     }
+    ],
+    "rows": [],
+    "groups": []
+   },
+   "decade": {
+    "zoom": "decade",
+    "rows": [
+     {
+      "id": "term-4",
+      "title": "Crisafulli LNP Government",
+      "start": 2024.8224043715848,
+      "end": 2026.9232876712329,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     }
+    ],
+    "ticks": [
+     {
+      "key": "2020s",
+      "label": "2020s",
+      "x": 2020.0
+     }
+    ],
+    "today": 2026.9232876712329
+   }
+  },
+  "WA": {
+   "month": {
+    "zoom": "month",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "2026-12",
+      "label": "Dec 2026",
+      "x": 2026.9150684931508
+     }
+    ],
+    "rows": [],
+    "groups": []
+   },
+   "quarter": {
+    "zoom": "quarter",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "2026-Q4",
+      "label": "Q4 2026",
+      "x": 2026.7479452054795
+     }
+    ],
+    "rows": [],
+    "groups": []
+   },
+   "fy": {
+    "zoom": "fy",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "FY2027",
+      "label": "FY27 (2026\u201327)",
+      "x": 2026.495890410959
+     }
+    ],
+    "rows": [],
+    "groups": []
+   },
+   "year": {
+    "zoom": "year",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "2026",
+      "label": "2026",
+      "x": 2026.0
+     }
+    ],
+    "rows": [],
+    "groups": []
+   },
+   "term": {
+    "zoom": "term",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "2025-03-08",
+      "label": "Cook Labor Government",
+      "x": 2025.1808219178083
+     }
+    ],
+    "rows": [],
+    "groups": []
+   },
+   "decade": {
+    "zoom": "decade",
+    "rows": [
+     {
+      "id": "term-5",
+      "title": "Cook Labor Government",
+      "start": 2025.1808219178083,
+      "end": 2026.9232876712329,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     }
+    ],
+    "ticks": [
+     {
+      "key": "2020s",
+      "label": "2020s",
+      "x": 2020.0
+     }
+    ],
+    "today": 2026.9232876712329
+   }
+  },
+  "SA": {
+   "month": {
+    "zoom": "month",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "2026-12",
+      "label": "Dec 2026",
+      "x": 2026.9150684931508
+     }
+    ],
+    "rows": [],
+    "groups": []
+   },
+   "quarter": {
+    "zoom": "quarter",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "2026-Q4",
+      "label": "Q4 2026",
+      "x": 2026.7479452054795
+     }
+    ],
+    "rows": [],
+    "groups": []
+   },
+   "fy": {
+    "zoom": "fy",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "FY2027",
+      "label": "FY27 (2026\u201327)",
+      "x": 2026.495890410959
+     }
+    ],
+    "rows": [],
+    "groups": []
+   },
+   "year": {
+    "zoom": "year",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "2026",
+      "label": "2026",
+      "x": 2026.0
+     }
+    ],
+    "rows": [],
+    "groups": []
+   },
+   "term": {
+    "zoom": "term",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "2026-03-21",
+      "label": "Malinauskas Labor Government (term 2)",
+      "x": 2026.2164383561644
+     }
+    ],
+    "rows": [],
+    "groups": []
+   },
+   "decade": {
+    "zoom": "decade",
+    "rows": [
+     {
+      "id": "term-6",
+      "title": "Malinauskas Labor Government (term 2)",
+      "start": 2026.2164383561644,
+      "end": 2026.9232876712329,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     }
+    ],
+    "ticks": [
+     {
+      "key": "2020s",
+      "label": "2020s",
+      "x": 2020.0
+     }
+    ],
+    "today": 2026.9232876712329
+   }
+  },
+  "TAS": {
+   "month": {
+    "zoom": "month",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "2026-12",
+      "label": "Dec 2026",
+      "x": 2026.9150684931508
+     }
+    ],
+    "rows": [],
+    "groups": []
+   },
+   "quarter": {
+    "zoom": "quarter",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "2026-Q4",
+      "label": "Q4 2026",
+      "x": 2026.7479452054795
+     }
+    ],
+    "rows": [],
+    "groups": []
+   },
+   "fy": {
+    "zoom": "fy",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "FY2027",
+      "label": "FY27 (2026\u201327)",
+      "x": 2026.495890410959
+     }
+    ],
+    "rows": [],
+    "groups": []
+   },
+   "year": {
+    "zoom": "year",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "2026",
+      "label": "2026",
+      "x": 2026.0
+     }
+    ],
+    "rows": [],
+    "groups": []
+   },
+   "term": {
+    "zoom": "term",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "2025-07-19",
+      "label": "Rockliff Liberal Government",
+      "x": 2025.545205479452
+     }
+    ],
+    "rows": [],
+    "groups": []
+   },
+   "decade": {
+    "zoom": "decade",
+    "rows": [
+     {
+      "id": "term-7",
+      "title": "Rockliff Liberal Government",
+      "start": 2025.545205479452,
+      "end": 2026.9232876712329,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     }
+    ],
+    "ticks": [
+     {
+      "key": "2020s",
+      "label": "2020s",
+      "x": 2020.0
+     }
+    ],
+    "today": 2026.9232876712329
+   }
+  },
+  "ACT": {
+   "month": {
+    "zoom": "month",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "2026-12",
+      "label": "Dec 2026",
+      "x": 2026.9150684931508
+     }
+    ],
+    "rows": [],
+    "groups": []
+   },
+   "quarter": {
+    "zoom": "quarter",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "2026-Q4",
+      "label": "Q4 2026",
+      "x": 2026.7479452054795
+     }
+    ],
+    "rows": [],
+    "groups": []
+   },
+   "fy": {
+    "zoom": "fy",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "FY2027",
+      "label": "FY27 (2026\u201327)",
+      "x": 2026.495890410959
+     }
+    ],
+    "rows": [],
+    "groups": []
+   },
+   "year": {
+    "zoom": "year",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "2026",
+      "label": "2026",
+      "x": 2026.0
+     }
+    ],
+    "rows": [],
+    "groups": []
+   },
+   "term": {
+    "zoom": "term",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "2024-10-19",
+      "label": "Barr Labor Government",
+      "x": 2024.7978142076502
+     }
+    ],
+    "rows": [],
+    "groups": []
+   },
+   "decade": {
+    "zoom": "decade",
+    "rows": [
+     {
+      "id": "term-8",
+      "title": "Barr Labor Government",
+      "start": 2024.7978142076502,
+      "end": 2026.9232876712329,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     }
+    ],
+    "ticks": [
+     {
+      "key": "2020s",
+      "label": "2020s",
+      "x": 2020.0
+     }
+    ],
+    "today": 2026.9232876712329
+   }
+  },
+  "NT": {
+   "month": {
+    "zoom": "month",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "2026-12",
+      "label": "Dec 2026",
+      "x": 2026.9150684931508
+     }
+    ],
+    "rows": [],
+    "groups": []
+   },
+   "quarter": {
+    "zoom": "quarter",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "2026-Q4",
+      "label": "Q4 2026",
+      "x": 2026.7479452054795
+     }
+    ],
+    "rows": [],
+    "groups": []
+   },
+   "fy": {
+    "zoom": "fy",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "FY2027",
+      "label": "FY27 (2026\u201327)",
+      "x": 2026.495890410959
+     }
+    ],
+    "rows": [],
+    "groups": []
+   },
+   "year": {
+    "zoom": "year",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "2026",
+      "label": "2026",
+      "x": 2026.0
+     }
+    ],
+    "rows": [],
+    "groups": []
+   },
+   "term": {
+    "zoom": "term",
+    "date_field": "made_on",
+    "today": 2026.9232876712329,
+    "ticks": [
+     {
+      "key": "2024-08-24",
+      "label": "Finocchiaro CLP Government",
+      "x": 2024.6448087431695
+     }
+    ],
+    "rows": [],
+    "groups": []
+   },
+   "decade": {
+    "zoom": "decade",
+    "rows": [
+     {
+      "id": "term-9",
+      "title": "Finocchiaro CLP Government",
+      "start": 2024.6448087431695,
+      "end": 2026.9232876712329,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     }
+    ],
+    "ticks": [
+     {
+      "key": "2020s",
+      "label": "2020s",
+      "x": 2020.0
+     }
+    ],
+    "today": 2026.9232876712329
+   }
+  }
+ },
+ "methodology": {
+  "version": "1.0.0",
+  "rules_version": "1.0",
+  "formula": "R = 0.30T + 0.20I + 0.15H + 0.15C + 0.10X + 0.10F",
+  "weights": {
+   "T": 0.3,
+   "I": 0.2,
+   "H": 0.15,
+   "C": 0.15,
+   "X": 0.1,
+   "F": 0.1
+  },
+  "type_scores": {
+   "legislation": 100,
+   "official_data": 100,
+   "audit": 95,
+   "peer_reviewed": 90,
+   "intl_evaluation": 90,
+   "analysis": 75,
+   "news": 70,
+   "ministerial_release": 70,
+   "industry": 55,
+   "opinion": 35,
+   "party": 30,
+   "social": 10
+  },
+  "bands": [
+   {
+    "min": 85,
+    "label": "Very high"
+   },
+   {
+    "min": 70,
+    "label": "High"
+   },
+   {
+    "min": 50,
+    "label": "Moderate"
+   },
+   {
+    "min": 30,
+    "label": "Low"
+   },
+   {
+    "min": 0,
+    "label": "Very low"
+   }
+  ]
+ },
+ "issues": [
+  {
+   "id": "housing",
+   "name": "Housing",
+   "description": "Supply, affordability, rent, homelessness, construction workforce",
+   "origin": "config",
+   "promises": 3
+  },
+  {
+   "id": "cost-of-living",
+   "name": "Cost of living",
+   "description": "Prices, bills, household support, inflation relief",
+   "origin": "config",
+   "promises": 0
+  },
+  {
+   "id": "health",
+   "name": "Health",
+   "description": "Hospitals, Medicare, aged care, mental health",
+   "origin": "config",
+   "promises": 0
+  },
+  {
+   "id": "skills-education",
+   "name": "Skills & education",
+   "description": "Schools, TAFE, universities, apprenticeships",
+   "origin": "config",
+   "promises": 2
+  },
+  {
+   "id": "jobs-economy",
+   "name": "Jobs & the economy",
+   "description": "Wages, employment, industry, productivity, interest rates",
+   "origin": "config",
+   "promises": 0
+  },
+  {
+   "id": "energy-climate",
+   "name": "Energy & climate",
+   "description": "Power prices, renewables, emissions, gas",
+   "origin": "config",
+   "promises": 0
+  },
+  {
+   "id": "transport",
+   "name": "Transport & infrastructure",
+   "description": "Roads, rail, public transport, ports, public assets",
+   "origin": "config",
+   "promises": 0
+  },
+  {
+   "id": "crime-justice",
+   "name": "Crime & justice",
+   "description": "Policing, bail, sentencing, courts, prisons",
+   "origin": "config",
+   "promises": 2
+  },
+  {
+   "id": "environment",
+   "name": "Environment",
+   "description": "Land, water, waste, biodiversity",
+   "origin": "config",
+   "promises": 0
+  },
+  {
+   "id": "integrity",
+   "name": "Integrity & democracy",
+   "description": "Anti-corruption, elections, donations, transparency",
+   "origin": "config",
+   "promises": 0
+  },
+  {
+   "id": "first-nations",
+   "name": "First Nations",
+   "description": "Closing the Gap, land rights, representation",
+   "origin": "config",
+   "promises": 0
+  },
+  {
+   "id": "migration",
+   "name": "Migration",
+   "description": "Visas, population, settlement",
+   "origin": "config",
+   "promises": 0
+  },
+  {
+   "id": "defence-foreign",
+   "name": "Defence & foreign affairs",
+   "description": "Defence, trade, aid, foreign relations",
+   "origin": "config",
+   "promises": 0
+  },
+  {
+   "id": "social-services",
+   "name": "Social services",
+   "description": "Welfare, NDIS, childcare, families",
+   "origin": "config",
+   "promises": 0
+  },
+  {
+   "id": "budget-tax",
+   "name": "Budget & tax",
+   "description": "Tax, spending, debt, public service size",
+   "origin": "config",
+   "promises": 0
+  },
+  {
+   "id": "regions",
+   "name": "Regions & agriculture",
+   "description": "Farming, regional services, water for agriculture",
+   "origin": "config",
+   "promises": 0
+  },
+  {
+   "id": "local-services",
+   "name": "Local services",
+   "description": "Council services, waste collection, planning",
+   "origin": "config",
+   "promises": 1
+  }
+ ],
+ "coverage": {
+  "by": "outlet",
+  "min_articles": 20,
+  "average_net": {},
+  "groups": []
+ },
+ "claims": [],
+ "ai": {
+  "enabled": false,
+  "model": "claude-haiku-5-5",
+  "prompt_version": "1.0",
+  "sources_read": 0,
+  "claims": 0,
+  "spent_usd_total": 0
+ },
+ "donations": {
+  "FED": {
+   "jurisdiction": "FED",
+   "source": "Australian Electoral Commission",
+   "fallback": false,
+   "years": [],
+   "parties": [],
+   "register_url": null,
+   "threshold_note": null
+  },
+  "NSW": {
+   "jurisdiction": "NSW",
+   "source": "Australian Electoral Commission (this state's party branches)",
+   "fallback": true,
+   "years": [],
+   "parties": [],
+   "register_url": null,
+   "threshold_note": null
+  },
+  "VIC": {
+   "jurisdiction": "VIC",
+   "source": "Australian Electoral Commission (this state's party branches)",
+   "fallback": true,
+   "years": [],
+   "parties": [],
+   "register_url": null,
+   "threshold_note": null
+  },
+  "QLD": {
+   "jurisdiction": "QLD",
+   "source": "Australian Electoral Commission (this state's party branches)",
+   "fallback": true,
+   "years": [],
+   "parties": [],
+   "register_url": null,
+   "threshold_note": null
+  },
+  "WA": {
+   "jurisdiction": "WA",
+   "source": "Australian Electoral Commission (this state's party branches)",
+   "fallback": true,
+   "years": [],
+   "parties": [],
+   "register_url": null,
+   "threshold_note": null
+  },
+  "SA": {
+   "jurisdiction": "SA",
+   "source": "Australian Electoral Commission (this state's party branches)",
+   "fallback": true,
+   "years": [],
+   "parties": [],
+   "register_url": null,
+   "threshold_note": null
+  },
+  "TAS": {
+   "jurisdiction": "TAS",
+   "source": "Australian Electoral Commission (this state's party branches)",
+   "fallback": true,
+   "years": [],
+   "parties": [],
+   "register_url": null,
+   "threshold_note": null
+  },
+  "ACT": {
+   "jurisdiction": "ACT",
+   "source": "Australian Electoral Commission (this state's party branches)",
+   "fallback": true,
+   "years": [],
+   "parties": [],
+   "register_url": null,
+   "threshold_note": null
+  },
+  "NT": {
+   "jurisdiction": "NT",
+   "source": "Australian Electoral Commission (this state's party branches)",
+   "fallback": true,
+   "years": [],
+   "parties": [],
+   "register_url": null,
+   "threshold_note": null
+  }
+ }
+}

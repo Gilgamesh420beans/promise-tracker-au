@@ -1,0 +1,131 @@
+# Live ingestion config. `cron` uses crontab syntax in Australia/Sydney time.
+# Lines marked VERIFY: check against the live site with `python -m ptracker.cli probe <name>`
+# before enabling. Respect each site's terms; prefer RSS/APIs over page scraping.
+
+# Schedule: the whole pipeline runs from GitHub Actions (.github/workflows/update.yml),
+# fortnightly by default. `cron` lines below are only used by the optional always-on scheduler.
+
+[commitments]
+enabled = false   # enable once the table URL and columns are verified
+  # Federal: PBO Election Commitments Report (published after each election, e.g. 20 June 2025).
+  # VERIFY: find the downloadable table (CSV/XLSX) on https://www.pbo.gov.au/elections and set columns.
+  # [[commitments.tables]]
+  # url = "https://www.pbo.gov.au/....xlsx"
+  # source_page = "https://www.pbo.gov.au/elections/2025-general-election/2025-election-commitments-report"
+  # jurisdiction = "FED"
+  # made_on = "2025-05-03"
+  # id_prefix = "pbo-ecr-2025"
+  # cost_multiplier = 1000000   # if costs are in $m
+  # [commitments.tables.columns]
+  # party = "Party"; title = "Commitment"; id = "Costing ID"; portfolio = "Portfolio"; cost = "Total ($m)"
+  # Add NSW / VIC parliamentary budget office election costings the same way.
+  # State promises (no state publishes a machine-readable list): keep one CSV per election in this
+  # repository, one row per promise with a link to the party's own policy document in the Source column.
+  # [[commitments.tables]]
+  # path = "config/state_promises.csv"
+  # jurisdiction = "VIC"
+  # made_on = "2026-11-28"
+  # id_prefix = "vic-2026"
+  # [commitments.tables.columns]
+  # party = "Party"; title = "Promise"; id = "ID"; portfolio = "Portfolio"; cost = "Cost"; source = "Source"
+
+[federal_legislation]
+enabled = true
+cron = "15 6 * * *"                                   # daily
+base_url = "https://api.prod.legislation.gov.au/v1/titles"   # VERIFY path against the API's OpenAPI doc
+top = 200
+since = "2025-05-13"                                  # start of current federal term
+
+[aph_bills]
+enabled = true
+cron = "30 6,18 * * 1-5"                              # twice daily on weekdays (sitting weeks)
+# VERIFY: copy a Bills Search Results URL for the current Parliament from aph.gov.au
+url = "https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results?page=1&drt=2&drv=7&drvH=7&pnu=48&pnuH=48&ito=1&st=1&sr=1&q="
+
+[state_bills]
+enabled = false                                       # set selectors per parliament, then enable
+cron = "0 7 * * 1-5"
+  [[state_bills.parliaments]]
+  jurisdiction = "VIC"
+  publisher = "Parliament of Victoria"
+  url = "https://www.parliament.vic.gov.au/bills"     # VERIFY url and selectors below
+  item = ".bill-listing-item"
+  title = ".bill-title"
+  link = "a"
+  date = ".introduced-date"
+  status = ".bill-status"
+  # add NSW, QLD, WA, SA, TAS, ACT, NT blocks the same way
+
+[abs_sdmx]
+enabled = false                                       # add series you need, e.g. building approvals
+cron = "0 12 * * *"
+  # [[abs_sdmx.series]]
+  # series_id = "abs_building_approvals"             # must exist in metric_series (create in editor)
+  # dataflow = "ABS,BA_SA2,1.0.0"                     # VERIFY dataflow id/version
+  # key = "..."                                        # VERIFY key from the ABS Data Explorer
+  # start = "2019"
+
+[ckan_csv]
+enabled = false
+cron = "0 13 * * 1"
+api = "https://data.gov.au/data/api/3/action"
+  # [[ckan_csv.datasets]]
+  # series_id = "..."; package = "..."; resource_match = "csv"; date_col = "Date"; value_col = "Value"
+
+[manual_csv]
+enabled = false                                       # NCVER VOCSTATS exports, department dashboards
+  # [[manual_csv.files]]
+  # series_id = "ncver_trade_commencements"; path = "data/imports/ncver_trade.csv"; date_col = "Quarter end"; value_col = "Commencements"
+
+[donations]
+enabled = false   # enable after checking file and column names with `probe donations`
+cron = "0 9 3 2 *"
+  # Federal: AEC Transparency Register, annual returns (published first working day of February).
+  # "Download All Disclosure Data" is a zip with one CSV per list. VERIFY the zip link and file/column names.
+  [[donations.registers]]
+  jurisdiction = "FED"
+  register_url = "https://transparency.aec.gov.au/"
+  zip_url = "https://transparency.aec.gov.au/Download/AllAnnualData"      # VERIFY
+  receipts_file = "Detailed Receipts.csv"                                   # VERIFY
+  returns_file = "Party Returns.csv"                                        # VERIFY
+  [donations.registers.receipt_columns]     # VERIFY headers
+  recipient = "Recipient Name"
+  donor = "Received From"
+  type = "Receipt Type"
+  amount = "Value"
+  year = "Financial Year"
+  [donations.registers.return_columns]      # VERIFY headers
+  recipient = "Name"
+  total = "Total Receipts"
+  year = "Financial Year"
+  # States: add a block per commission that offers CSV export, e.g. Queensland's Electronic Disclosure
+  # System (real-time, CSV). Until a state register is added, each state page shows that state's
+  # party branches as reported to the AEC.
+  # [[donations.registers]]
+  # jurisdiction = "QLD"
+  # register_url = "https://disclosures.ecq.qld.gov.au/"
+  # receipts_url = "<CSV export URL>"   # VERIFY
+  # [donations.registers.receipt_columns]
+  # recipient = "..."; donor = "..."; type = "..."; amount = "..."; year = "..."
+
+[rss]
+enabled = true
+cron = "5 * * * *"                                    # hourly
+  [[rss.feeds]]
+  url = "https://www.theguardian.com/australia-news/australian-politics/rss"
+  kind = "news"
+  independence = "independent"
+  publisher = "Guardian Australia"
+  jurisdiction = "FED"
+  [[rss.feeds]]
+  url = "https://www.abc.net.au/news/feed/51120/rss.xml"   # ABC 'Just In'; VERIFY / swap for a politics feed
+  kind = "news"
+  independence = "independent"
+  publisher = "ABC News"
+  # Ministerial media releases: add each minister's/department's RSS feed (VERIFY availability)
+  # [[rss.feeds]]
+  # url = "https://ministers.dewr.gov.au/rss.xml"
+  # kind = "ministerial_release"
+  # independence = "minister"
+  # jurisdiction = "FED"
+  # publisher = "DEWR ministers"

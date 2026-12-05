@@ -1,0 +1,4 @@
+{"@odata.context":"FIXTURE","value":[
+ {"id":"C2026AFIX01","name":"Housing Construction Apprentices (Key Apprenticeship Program) Act 2026 [FIXTURE]","collection":"Act","makingDate":"2026-09-10T00:00:00","isInForce":true,"isPrincipal":true},
+ {"id":"F2026LFIX02","name":"Unrelated Customs Instrument 2026 [FIXTURE]","collection":"LegislativeInstrument","makingDate":"2026-09-01T00:00:00","isInForce":true,"isPrincipal":true}
+]}

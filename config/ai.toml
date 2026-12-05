@@ -1,0 +1,30 @@
+# AI-assisted reading. Runs only when the ANTHROPIC_API_KEY secret is set; without it the site
+# works exactly as before (keyword matching only) and says so on the methodology page.
+enabled = true
+model = "claude-haiku-5-5"            # reads articles, tags promises
+checker_model = "claude-haiku-5-5"    # second, independent check of claims and comparisons
+research_model = "claude-haiku-5-5"   # searches for evaluated policies elsewhere
+prompt_version = "1.0"
+
+# Hard limits so a busy news week can't run up a bill. The run stops calling the AI when either is hit
+# and carries on next run.
+max_usd_per_run = 3.00
+max_articles_per_run = 600
+max_comparison_searches_per_run = 20   # each promise uses up to 3 web searches
+
+fetch_full_text = true      # read the article page itself (robots.txt respected); else feed summary only
+max_chars = 9000            # of article text sent to the AI
+min_articles_for_coverage = 20   # an outlet needs this many read articles before its coverage profile shows
+
+[prices]                    # USD per million tokens; check https://platform.claude.com/docs/en/about-claude/pricing
+"claude-haiku-5-5" = { input = 0.10, output = 0.50 }
+web_search_per_1000 = 10.0
+
+[comparisons]
+# Only evaluations from these kinds of sites can support a "tried elsewhere" comparison
+allowed_domains = ["oecd.org", "imf.org", "worldbank.org", "bis.org", "adb.org", "europa.eu", "nber.org",
+                   "ssrn.com", "doi.org", "sciencedirect.com", "brookings.edu", "urban.org", "ifs.org.uk",
+                   "jrf.org.uk", "nao.org.uk", "gov.uk", "canada.ca", "gc.ca", "govt.nz", "gov.au",
+                   "pc.gov.au", "anao.gov.au", "rba.gov.au", "aihw.gov.au", "ncver.edu.au",
+                   "audit.vic.gov.au", "audit.nsw.gov.au", "grattan.edu.au", "ndc.gov.tw", "kdi.re.kr",
+                   "go.jp"]

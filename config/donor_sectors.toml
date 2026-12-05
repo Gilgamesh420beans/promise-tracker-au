@@ -1,0 +1,24 @@
+# Sector rules for donors, matched against the donor's name (case-insensitive, word starts).
+# Order matters: the first sector whose word matches wins. Improve these over time.
+# Individuals are detected separately and are never named on the site.
+
+[overrides]
+# exact name fragments -> sector (checked first). Associated entities that fund parties:
+"Labor Holdings" = "Party-linked entities"
+"Cormack Foundation" = "Party-linked entities"
+"Vapold" = "Party-linked entities"
+"Parakeelia" = "Party-linked entities"
+"Progressive Business" = "Party-linked entities"
+"Mineralogy" = "Mining & energy"
+
+[sectors]
+"Party-linked entities" = ["labor party", "liberal party", "national party", "greens", "branch", "division", "federal secretariat", "fundraising", "forum"]
+"Unions" = ["union", "workers", "cfmeu", "cfmmeu", "awu", "sda", "aeu", "anmf", "ctu", "trades hall", "employees", "nurses"]
+"Property & development" = ["property", "properties", "developments", "development", "developer", "construction", "builders", "homes", "realty", "real estate", "land", "estate"]
+"Mining & energy" = ["mining", "minerals", "resources", "coal", "gas", "petroleum", "energy", "oil", "iron", "lithium", "mineral"]
+"Gambling & hospitality" = ["hotels", "hotel", "clubs", "gaming", "wagering", "betting", "sportsbet", "tabcorp", "casino", "crown", "star entertainment", "pubs"]
+"Finance & banking" = ["bank", "capital", "investments", "investment", "financial", "finance", "securities", "asset", "funds management", "superannuation"]
+"Health & pharma" = ["pharma", "pharmaceutical", "health", "medical", "hospital", "pharmacy", "pharmacists"]
+"Lobbying & consulting" = ["consulting", "consultants", "advisory", "strategies", "lobby", "public affairs", "government relations"]
+"Media & telco" = ["media", "news", "telecom", "telstra", "optus", "broadcast"]
+"Industry associations" = ["association", "council", "chamber", "federation", "institute", "industry"]

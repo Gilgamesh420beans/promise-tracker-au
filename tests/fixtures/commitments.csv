@@ -1,0 +1,4 @@
+ID,Party,Commitment,Portfolio,Cost
+FIX-1,Australian Labor Party,[FIXTURE] Expand Free TAFE places for aged care,Skills,"120.5"
+FIX-2,Liberal Party,[FIXTURE] Cut fuel excise for 12 months,Treasury,"-3000"
+FIX-3,Unknown Party,[FIXTURE] Ignored because party is not recognised,Other,1

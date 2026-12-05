@@ -1,0 +1,11 @@
+# Indicators a claim can be checked against. When an article says a policy caused something to happen to
+# one of these, the site compares the change here with the same change in comparable places over the same
+# period (the "peers"). If comparable places saw the same thing, timing alone can't show the policy caused it.
+# series ids refer to metric series loaded by the abs_sdmx / ckan_csv / manual_csv adapters. VERIFY each.
+indicator = [
+  { id = "inflation", name = "Inflation (CPI, annual %)", series = "abs_cpi_annual_au", peers = ["oecd_cpi_annual_g7", "oecd_cpi_annual_nz", "oecd_cpi_annual_ca"] },
+  { id = "unemployment", name = "Unemployment rate (%)", series = "abs_unemployment_au", peers = ["oecd_unemployment_nz", "oecd_unemployment_ca"] },
+  { id = "dwelling_approvals", name = "Dwelling approvals", series = "abs_dwelling_approvals_au", peers = [] },
+  { id = "rents", name = "Rents (CPI rents, annual %)", series = "abs_cpi_rents_au", peers = [] },
+  { id = "apprentice_commencements", name = "Apprentice commencements", series = "ncver_trade_commencements", peers = [] },
+]

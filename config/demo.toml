@@ -1,0 +1,94 @@
+# Offline demo: every adapter reads saved sample responses from tests/fixtures.
+# The fixtures are SYNTHETIC test data shaped like the real responses; never publish them.
+
+[federal_legislation]
+fixture = "legislation_titles.json"
+
+[aph_bills]
+url = "https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results"
+fixture = "aph_bills.html"
+
+[state_bills]
+  [[state_bills.parliaments]]
+  jurisdiction = "VIC"
+  publisher = "Parliament of Victoria"
+  url = "https://www.parliament.vic.gov.au/bills"
+  fixture = "vic_bills.html"
+  item = ".bill-listing-item"
+  title = ".bill-title"
+  link = "a"
+  date = ".introduced-date"
+  status = ".bill-status"
+
+[abs_sdmx]
+  [[abs_sdmx.series]]
+  series_id = "kap_housing_apprentices"
+  dataflow = "FIXTURE"
+  key = "all"
+  fixture = "abs_sdmx.json"
+
+[ckan_csv]
+  [[ckan_csv.datasets]]
+  series_id = "free_tafe_construction"
+  package = "fixture-free-tafe"
+  resource_match = "enrolments"
+  date_col = "Date"
+  value_col = "Enrolments"
+  fixture_meta = "ckan_package.json"
+  fixture_csv = "ckan_enrolments.csv"
+
+[donations]
+  [[donations.registers]]
+  jurisdiction = "FED"
+  register_url = "https://transparency.aec.gov.au/"
+  receipts_url = "https://transparency.aec.gov.au/fixture/receipts.csv"
+  returns_url = "https://transparency.aec.gov.au/fixture/returns.csv"
+  fixture_receipts = "aec_receipts.csv"
+  fixture_returns = "aec_returns.csv"
+  [[donations.registers]]
+  jurisdiction = "QLD"
+  register_url = "https://disclosures.ecq.qld.gov.au/"
+  receipts_url = "https://disclosures.ecq.qld.gov.au/fixture.csv"
+  fixture_receipts = "qld_receipts.csv"
+  [donations.registers.receipt_columns]
+  recipient = "Recipient"
+  donor = "Donor"
+  type = "Gift Type"
+  amount = "Amount"
+  year = "Period"
+
+[rss]
+  [[rss.feeds]]
+  url = "https://www.news.com.au/rss-fixture"
+  fixture = "news_rss.xml"
+  kind = "news"
+  independence = "independent"
+  publisher = "news.com.au"
+  [[rss.feeds]]
+  url = "https://ministers.example.gov.au/rss-fixture"
+  fixture = "releases_rss.xml"
+  kind = "ministerial_release"
+  independence = "minister"
+  jurisdiction = "FED"
+  publisher = "Minister (fixture)"
+  [[rss.feeds]]
+  url = "https://commentary.example/rss-fixture"
+  fixture = "commentary_rss.xml"
+  kind = "news"
+  independence = "independent"
+  [[rss.feeds]]
+  url = "https://lnp.org.au/rss-fixture"
+  fixture = "party_rss.xml"
+  kind = "party"
+  independence = "party"
+  jurisdiction = "QLD"
+  publisher = "LNP (fixture)"
+
+[commitments]
+  [[commitments.tables]]
+  url = "https://www.pbo.gov.au/fixture/commitments.csv"
+  fixture = "commitments.csv"
+  jurisdiction = "FED"
+  made_on = "2025-05-03"
+  id_prefix = "pbo-ecr-2025"
+  cost_multiplier = 1000000

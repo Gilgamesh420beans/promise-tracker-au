@@ -1,0 +1,390 @@
+{
+ "record_reading:https://www.abc.net.au/news/fixture-free-tafe-ncver": {
+  "about_promises": [
+   {
+    "promise_id": "fed-alp-free-tafe-construction",
+    "relation": "progress",
+    "summary": "Official NCVER data shows 24,616 enrolments, above the 20,000 target.",
+    "figures": [
+     {
+      "label": "Enrolments",
+      "value": 24616,
+      "unit": "people",
+      "kind": "progress"
+     },
+     {
+      "label": "Target",
+      "value": 20000,
+      "unit": "people",
+      "kind": "target"
+     }
+    ],
+    "quote": "24,616 people enrolled in Free TAFE construction courses by June"
+   }
+  ],
+  "tone": [],
+  "claims": [
+   {
+    "text": "Making construction courses free increased enrolments",
+    "party": null,
+    "promise_id": "fed-alp-free-tafe-construction",
+    "type": "causal",
+    "direction": "credit",
+    "evidence_cited": "evaluation_or_study",
+    "evidence_ref": "Comparison with fee-paying courses",
+    "indicator": "apprentice_commencements",
+    "quote": "a comparison with fee-paying courses found enrolments rose faster in the free courses"
+   }
+  ],
+  "framing": [],
+  "issues": [
+   "skills-education",
+   "housing"
+  ],
+  "new_issue": null,
+  "campaign_promises": []
+ },
+ "record_check:https://www.abc.net.au/news/fixture-free-tafe-ncver#a comparison with fee-paying courses fou": {
+  "evidence": "data_without_comparison",
+  "other_causes_mentioned": false,
+  "note": "Free and fee-paying courses may attract different students; the comparison as reported doesn't rule that out."
+ },
+ "record_reading:https://www.news.com.au/finance/opinion/fixture-spending-inflation": {
+  "about_promises": [],
+  "tone": [
+   {
+    "party": "{alp}",
+    "tone": "unfavourable",
+    "basis": "Blames the party's spending for inflation."
+   }
+  ],
+  "claims": [
+   {
+    "text": "Government spending caused inflation to stay high",
+    "party": "{alp}",
+    "promise_id": null,
+    "type": "causal",
+    "direction": "blame",
+    "evidence_cited": "none",
+    "evidence_ref": null,
+    "indicator": "inflation",
+    "quote": "the government's spending spree is to blame"
+   }
+  ],
+  "framing": [
+   {
+    "type": "timing_as_cause",
+    "quote": "Inflation has stayed high since {alp} took office",
+    "note": "Links inflation to the party because of timing alone."
+   },
+   {
+    "type": "ignores_wider_trend",
+    "quote": "Inflation has stayed high since {alp} took office",
+    "note": "Doesn't say whether inflation was also high in comparable countries."
+   },
+   {
+    "type": "loaded_language",
+    "quote": "Every dollar of spending pours fuel on the fire",
+    "note": "An emotive image in place of evidence."
+   }
+  ],
+  "issues": [
+   "cost-of-living",
+   "budget-tax"
+  ],
+  "new_issue": null,
+  "campaign_promises": []
+ },
+ "record_check:https://www.news.com.au/finance/opinion/fixture-spending-inflation#the government's spending spree is to bl": {
+  "evidence": "none",
+  "other_causes_mentioned": false,
+  "note": "The column offers no data or study linking spending to inflation."
+ },
+ "record_reading:https://www.theguardian.com/australia-news/fixture-rail-cost": {
+  "about_promises": [],
+  "tone": [],
+  "claims": [],
+  "framing": [
+   {
+    "type": "cost_without_benefit",
+    "quote": "The cost of the rail line has climbed to $12 billion",
+    "note": "Gives the cost but not the expected benefits or benefit-cost ratio."
+   },
+   {
+    "type": "loaded_language",
+    "quote": "a blowout critics called a waste of taxpayers' money",
+    "note": "Unnamed critics' label used without evidence."
+   }
+  ],
+  "issues": [
+   "transport"
+  ],
+  "new_issue": null,
+  "campaign_promises": []
+ },
+ "record_reading:https://aap.com.au/news/fixture-rural-nurses": {
+  "about_promises": [],
+  "tone": [
+   {
+    "party": "{lnp}",
+    "tone": "neutral",
+    "basis": "Reports the pledge without comment."
+   }
+  ],
+  "claims": [],
+  "framing": [],
+  "issues": [
+   "health"
+  ],
+  "new_issue": null,
+  "campaign_promises": [
+   {
+    "party": "{lnp}",
+    "title": "[FIXTURE] Fund 500 extra nurses for rural hospitals over four years",
+    "specific": true,
+    "cost_aud": 120000000,
+    "deadline": "within four years",
+    "target": "500 extra nurses",
+    "portfolio": "Health",
+    "issues": [
+     "health",
+     "regions"
+    ],
+    "quote": "will fund 500 extra nurses for rural hospitals over four years"
+   }
+  ]
+ },
+ "record_reading:https://lnp.org.au/news/fixture-rural-nurses": {
+  "about_promises": [],
+  "tone": [
+   {
+    "party": "{lnp}",
+    "tone": "favourable",
+    "basis": "The party's own announcement."
+   }
+  ],
+  "claims": [],
+  "framing": [],
+  "issues": [
+   "health",
+   "regions"
+  ],
+  "new_issue": null,
+  "campaign_promises": [
+   {
+    "party": "{lnp}",
+    "title": "[FIXTURE] 500 more nurses for rural hospitals over four years",
+    "specific": true,
+    "cost_aud": 120000000,
+    "deadline": "within four years",
+    "target": "500 more nurses",
+    "portfolio": "Health",
+    "issues": [
+     "health",
+     "regions"
+    ],
+    "quote": "will deliver 500 more nurses for rural hospitals over four years"
+   }
+  ]
+ },
+ "record_reading:https://www.news.com.au/finance/fixture-apprentice-article": {
+  "about_promises": [
+   {
+    "promise_id": "fed-alp-housing-apprentice-10k",
+    "relation": "setback",
+    "summary": "Industry figures suggest fewer new starters despite the payments.",
+    "figures": [],
+    "quote": "fewer new starters joined the Key Apprenticeship Program despite the payments"
+   }
+  ],
+  "tone": [],
+  "claims": [],
+  "framing": [
+   {
+    "type": "unnamed_sources",
+    "quote": "Industry figures say fewer new starters joined",
+    "note": "The industry figures aren't named or linked."
+   }
+  ],
+  "issues": [
+   "housing",
+   "skills-education"
+  ],
+  "new_issue": null,
+  "campaign_promises": []
+ },
+ "record_reading:https://ministers.example.gov.au/fixture-free-tafe-release": {
+  "about_promises": [
+   {
+    "promise_id": "fed-alp-free-tafe-construction",
+    "relation": "government_claim",
+    "summary": "The minister says the program exceeded its enrolment target.",
+    "figures": [],
+    "quote": "The Free TAFE Construction program has exceeded its enrolment target"
+   },
+   {
+    "promise_id": "fed-alp-housing-apprentice-10k",
+    "relation": "not_about",
+    "summary": "",
+    "figures": [],
+    "quote": ""
+   }
+  ],
+  "tone": [],
+  "claims": [],
+  "framing": [],
+  "issues": [
+   "skills-education"
+  ],
+  "new_issue": null,
+  "campaign_promises": []
+ },
+ "record_tags:fed-alp-free-tafe-construction": {
+  "issues": [
+   "skills-education",
+   "housing"
+  ],
+  "keywords": [
+   "Free TAFE Construction",
+   "fee-free construction courses",
+   "construction enrolments"
+  ],
+  "specific": true
+ },
+ "record_tags:fed-alp-housing-apprentice-10k": {
+  "issues": [
+   "housing",
+   "skills-education"
+  ],
+  "keywords": [
+   "Key Apprenticeship Program",
+   "$10,000 apprentice payment",
+   "housing construction apprentices"
+  ],
+  "specific": true
+ },
+ "record_tags:vic-lib-2026-1": {
+  "issues": [
+   "crime-justice"
+  ],
+  "keywords": [
+   "tougher sentences",
+   "serious offences penalties"
+  ],
+  "specific": true
+ },
+ "record_tags:vic-lib-2026-2": {
+  "issues": [
+   "crime-justice"
+  ],
+  "keywords": [
+   "bail laws",
+   "bail reform"
+  ],
+  "specific": true
+ },
+ "record_tags:vic-lib-2026-3": {
+  "issues": [
+   "housing"
+  ],
+  "keywords": [
+   "housing development",
+   "planning approvals",
+   "new homes"
+  ],
+  "specific": false
+ },
+ "record_tags:vic-lib-2026-4": {
+  "issues": [
+   "local-services"
+  ],
+  "keywords": [
+   "weekly rubbish collection",
+   "bin collection"
+  ],
+  "specific": true
+ },
+ "record_tags:vic-lib-2026-5": {
+  "issues": [
+   "budget-tax"
+  ],
+  "keywords": [
+   "public sector hiring freeze",
+   "non-frontline positions"
+  ],
+  "specific": true
+ },
+ "research:vic-lib-2026-3": {
+  "text": "[FIXTURE] A synthetic evaluation found approvals rose in reformed areas.",
+  "citations": [
+   {
+    "url": "https://www.example.org/fixture-planning-evaluation",
+    "title": "[FIXTURE] Evaluation of a planning reform",
+    "cited_text": "[FIXTURE] approvals rose 12% in reformed areas relative to similar areas without the reform"
+   },
+   {
+    "url": "https://www.example.org/fixture-weak-study",
+    "title": "[FIXTURE] A weak study",
+    "cited_text": "[FIXTURE] approvals were higher after the reform"
+   }
+  ]
+ },
+ "record_comparisons:vic-lib-2026-3": {
+  "comparisons": [
+   {
+    "place": "Fixtureland (synthetic)",
+    "scope": "international",
+    "policy_name": "[FIXTURE] Upzoning reform",
+    "years": "2016-2021",
+    "still_running": true,
+    "similarity": "Medium",
+    "similarity_notes": "Allowed more homes on existing residential land.",
+    "what_happened": "Approvals rose 12% relative to similar areas without the reform.",
+    "verdict": "Worked",
+    "key_difference": "Applied city-wide; Victoria's promise is not yet specified.",
+    "url": "https://www.example.org/fixture-planning-evaluation",
+    "cited_text": "approvals rose 12% in reformed areas relative to similar areas without the reform"
+   },
+   {
+    "place": "Otherland (synthetic)",
+    "scope": "international",
+    "policy_name": "[FIXTURE] Fast-track approvals",
+    "years": "2019-2022",
+    "still_running": false,
+    "similarity": "High",
+    "similarity_notes": "Faster approvals.",
+    "what_happened": "Approvals were higher after the reform, proving it worked.",
+    "verdict": "Worked",
+    "key_difference": "Smaller market.",
+    "url": "https://www.example.org/fixture-weak-study",
+    "cited_text": "approvals were higher after the reform"
+   },
+   {
+    "place": "Madeupland",
+    "scope": "international",
+    "policy_name": "[FIXTURE] Invented",
+    "years": "2020",
+    "still_running": false,
+    "similarity": "High",
+    "similarity_notes": "x",
+    "what_happened": "x",
+    "verdict": "Worked",
+    "key_difference": "x",
+    "url": "https://www.example.org/not-cited",
+    "cited_text": "something never cited"
+   }
+  ]
+ },
+ "record_comparison_check:vic-lib-2026-3#https://www.example.org/fixture-planning-evaluation": {
+  "passage_supports_finding": true,
+  "verdict_fair": true,
+  "design_similar": true,
+  "note": "The passage compares reformed with similar unreformed areas."
+ },
+ "record_comparison_check:vic-lib-2026-3#https://www.example.org/fixture-weak-study": {
+  "passage_supports_finding": true,
+  "verdict_fair": false,
+  "design_similar": true,
+  "note": "'Higher after' doesn't show the reform caused it; 'Worked' is too strong."
+ }
+}
