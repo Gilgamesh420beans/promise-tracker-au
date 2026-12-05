@@ -1,0 +1,23 @@
+# Pages and files to describe in the report (so the right URLs, selectors and column names can be set).
+# One URL per line; lines starting with # are ignored.
+https://api.prod.legislation.gov.au/v1/titles?$top=3&$orderby=registeredAt%20desc
+https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results?page=1&drt=2&drv=7&drvH=7&pnu=48&pnuH=48&ito=1&st=1&sr=1&q=
+https://transparency.aec.gov.au/Download/AllAnnualData
+https://www.pbo.gov.au/elections/2025-general-election
+https://www.abc.net.au/news/feed/51120/rss.xml
+https://www.abc.net.au/news/feed/2942460/rss.xml
+https://www.theguardian.com/australia-news/australian-politics/rss
+https://www.pm.gov.au/media/rss.xml
+https://www.parliament.vic.gov.au/bills
+https://www.parliament.nsw.gov.au/bills/Pages/current-bills.aspx
+https://www.parliament.qld.gov.au/Work-of-the-Assembly/Bills-and-Legislation
+https://www.parliament.wa.gov.au/parliament/bills.nsf/WebCurrentBills?OpenView
+https://www.legislation.sa.gov.au/legislation/bills
+https://www.parliament.tas.gov.au/bills
+https://www.parliament.act.gov.au/parliamentary-business/in-the-chamber/bills
+https://parliament.nt.gov.au/business/bills
+https://disclosures.ecq.qld.gov.au/
+https://data.api.abs.gov.au/rest/dataflow/ABS/CPI
+https://data.api.abs.gov.au/rest/data/ABS,CPI,2.0.0/3.10001.10.50.Q?startPeriod=2022-Q1&format=jsondata
+https://data.gov.au/data/api/3/action/package_search?q=apprentices%20trainees&rows=5
+https://www.ncver.edu.au/research-and-statistics/data/all-data
