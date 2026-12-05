@@ -111,6 +111,13 @@ button.chip { font-family: inherit; cursor: pointer; }
 .big-btn:hover { color: inherit; transform: translateY(-1px); }
 
 /* state map */
+.ausmap { width: 100%; height: auto; display: block; font-family: inherit; }
+.ausmap .st { stroke: #fff; stroke-width: 2.5; cursor: pointer; transition: filter .15s; outline: none; }
+.ausmap .st:hover, .ausmap .st:focus-visible { filter: brightness(1.12) saturate(1.1); }
+.ausmap .st:focus-visible { stroke: var(--ink); stroke-width: 4; }
+.ausmap .st-sel { fill: none; stroke: var(--ink); stroke-width: 5; pointer-events: none; }
+.ausmap .st-label { cursor: pointer; }
+.ausmap .st-label text { pointer-events: none; }
 .tilemap { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); grid-template-rows: repeat(5, minmax(64px, 88px)); gap: 10px; }
 .tile { font: inherit; text-align: left; cursor: pointer; border-radius: 14px; border: 7px solid; padding: 8px 10px; display: flex; flex-direction: column; justify-content: flex-end; position: relative; }
 .tile b { font-size: 20px; }

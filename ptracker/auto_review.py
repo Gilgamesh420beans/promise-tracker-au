@@ -18,6 +18,7 @@ from sqlalchemy.orm import Session
 
 from . import corrections as corr
 from . import models as m
+from .status_rules import SHORTFALL_KINDS
 from .pipeline import make_proposals, rescore
 from .review import approve, reject
 
@@ -60,6 +61,11 @@ def confirm_matches(s: Session, rep: AutoReport, blocked: set[tuple[str, str]] =
     return touched
 
 
+# How far along a status is; a proposal may only lower this with strong evidence.
+RANK = {m.Status.NOT_STARTED: 0, m.Status.STALLED: 0, m.Status.IN_PROGRESS: 1, m.Status.PARTLY_DELIVERED: 2,
+        m.Status.DELIVERED: 3}
+
+
 def apply_proposals(s: Session, rep: AutoReport, today: dt.date, pinned: set[str] = frozenset()) -> None:
     for prop in s.scalars(select(m.StatusProposal).where(m.StatusProposal.state == "pending")):
         if prop.promise_id in pinned:
@@ -71,6 +77,13 @@ def apply_proposals(s: Session, rep: AutoReport, today: dt.date, pinned: set[str
                 src and src.kind in CANCEL_TRUSTED_KINDS for src in sources):
             rep.proposals_held += 1
             continue   # wait for an official statement
+        if (prop.proposed_status in RANK and RANK[prop.proposed_status] < RANK.get(prop.current_status, 0)
+                and not any(src and src.kind in SHORTFALL_KINDS for src in sources)):
+            # Never move a promise backwards on missing evidence: a step back needs official data,
+            # an audit or research showing it (same standard as a shortfall).
+            reject(s, prop.id, AUTHOR, "a step back needs official data, an audit or research")
+            rep.proposals_held += 1
+            continue
         if prop.proposed_status in HOLD_IN_AUTOMATIC_MODE:
             # Absence of evidence is not evidence: without a human check, the site shows
             # "no public activity found for N months" instead of a verdict.

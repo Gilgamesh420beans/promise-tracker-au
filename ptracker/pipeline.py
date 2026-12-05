@@ -6,6 +6,7 @@ match to promises -> score -> propose status changes -> (editor approves).
 from __future__ import annotations
 
 import datetime as dt
+import re
 import logging
 import tomllib
 from dataclasses import dataclass, field
@@ -243,11 +244,56 @@ def import_promises(session: Session, records) -> int:
                       keywords=[r.title] if len(r.title) < 80 else [], source_ref=r.external_id,
                       topics=[r.portfolio.lower()] if r.portfolio else [], origin="official list")
         p.statuses.append(m.StatusChange(status=m.Status.NOT_STARTED, effective_from=r.made_on,
-                                         reason="Imported from an official list of election commitments.",
+                                         reason="Imported from a list of election commitments.",
                                          approved_by="automatic import"))
         session.add(p)
+        session.flush()
+        if r.status and r.status_source:
+            _initial_status(session, p, r)
         n += 1
     return n
+
+
+def _source_kind_for(url: str) -> tuple[m.SourceKind, m.Independence]:
+    host = url.split("/")[2].lower() if "//" in url else url.lower()
+    if "parliament" in host or host.startswith("hansard"):
+        return m.SourceKind.LEGISLATION if "legislation" in host else m.SourceKind.MINISTERIAL_RELEASE, m.Independence.MINISTER
+    if host.endswith("gov.au") or host in ("arr.news", "www.miragenews.com", "miragenews.com"):   # incl. republished releases
+        return m.SourceKind.MINISTERIAL_RELEASE, m.Independence.MINISTER
+    if any(p in host for p in ("alp.org.au", "liberal.org.au", "clp.org.au", "lnp.org.au", "actlabor")):
+        return m.SourceKind.PARTY, m.Independence.PARTY
+    return m.SourceKind.NEWS, m.Independence.INDEPENDENT
+
+
+def _initial_status(session: Session, p: m.Promise, r) -> None:
+    """A starting status from initial research, recorded with the source that shows it.
+
+    Labelled as initial research; from then on the automatic rules take over like any other promise."""
+    try:
+        status = m.Status(r.status)
+    except ValueError:
+        return
+    src = session.scalar(select(m.Source).where(m.Source.url == r.status_source))
+    if src is None:
+        kind, indep = _source_kind_for(r.status_source)
+        src = m.Source(kind=kind, independence=indep, url=r.status_source, adapter="initial research",
+                       title=(r.status_note or p.title)[:500],
+                       publisher=re.sub(r"^www\.", "", r.status_source.split("/")[2]) if "//" in r.status_source else None,
+                       published_at=r.status_date)
+        session.add(src)
+        session.flush()
+    if not session.scalar(select(m.EvidenceLink).where(m.EvidenceLink.promise_id == p.id,
+                                                       m.EvidenceLink.source_id == src.id)):
+        session.add(m.EvidenceLink(promise_id=p.id, source_id=src.id, layer=3, stance="supports",
+                                   match_score=1.0, confirmed=True, confirmed_by="initial research",
+                                   ai_summary=r.status_note))
+    if status != m.Status.NOT_STARTED:
+        note = r.status_note or "see linked source"
+        if src.independence == m.Independence.MINISTER:
+            note += " Source is the government's own statement."
+        p.statuses.append(m.StatusChange(status=status, effective_from=r.status_date or p.made_on,
+                                         reason=f"Initial research: {note}", approved_by="initial research (sourced)",
+                                         evidence_source_ids=[src.id]))
 
 
 def make_proposals(session: Session, promise_ids, today: dt.date | None = None) -> int:

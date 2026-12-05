@@ -298,3 +298,52 @@ def test_state_promises_from_repo_csv(tmp_path):
                                 Fetcher("commitments", offline=False))
     rec = a.run().promises[0]
     assert rec.title == "Build a test road" and rec.source_url == "https://example.org/policy.pdf"
+
+
+def test_state_promise_lists_import_with_sourced_status(tmp_path):
+    from sqlalchemy.orm import Session
+    from ptracker.db import make_engine
+    from ptracker.ingest.adapters import REGISTRY
+    from ptracker.ingest.base import Fetcher
+    from ptracker.pipeline import import_promises
+    import tomllib
+    cfg = tomllib.load(open(Path(__file__).parent.parent / "config" / "sources.toml", "rb"))["commitments"]
+    batch = REGISTRY["commitments"](cfg, Fetcher("commitments", offline=False)).run()
+    assert len(batch.promises) >= 25 and {r.jurisdiction for r in batch.promises} >= {"NSW", "QLD", "WA", "SA", "TAS", "ACT", "NT"}
+    assert all(r.source_url.startswith("http") for r in batch.promises)
+    assert all(r.status_source for r in batch.promises if r.status)   # never a status without a source
+    eng = make_engine(f"sqlite:///{tmp_path}/imp.db")
+    init_db(eng)
+    with Session(eng) as sess:
+        seed(sess)
+        sess.flush()
+        assert import_promises(sess, batch.promises) == len(batch.promises)
+        sess.flush()
+        nt = sess.scalar(select(m.Promise).where(m.Promise.source_ref == "nt-2024:declans-law"))
+        assert nt.party_id == "clp" and nt.status == m.Status.DELIVERED and nt.term_id is not None
+        assert nt.current.reason.startswith("Initial research:") and nt.current.evidence_source_ids
+        link = sess.scalar(select(m.EvidenceLink).where(m.EvidenceLink.promise_id == nt.id))
+        assert link.confirmed and link.source.kind == m.SourceKind.NEWS
+        act = sess.scalar(select(m.Promise).where(m.Promise.source_ref == "act-2024:school-meals"))
+        assert act.status == m.Status.IN_PROGRESS and "government's own statement" in act.current.reason
+        assert import_promises(sess, batch.promises) == 0     # imported once only
+
+
+def test_rules_never_step_back_without_strong_evidence(tmp_path):
+    from sqlalchemy.orm import Session
+    from ptracker.auto_review import AutoReport, apply_proposals
+    from ptracker.db import make_engine
+    eng = make_engine(f"sqlite:///{tmp_path}/back.db")
+    init_db(eng)
+    with Session(eng) as sess:
+        seed(sess)
+        sess.flush()
+        p = sess.get(m.Promise, "vic-lib-2026-2")
+        p.statuses.append(m.StatusChange(status=m.Status.IN_PROGRESS, effective_from=dt.date(2026, 12, 1),
+                                         reason="Initial research", approved_by="initial research (sourced)"))
+        sess.add(m.StatusProposal(promise_id=p.id, current_status=m.Status.IN_PROGRESS,
+                                  proposed_status=m.Status.NOT_STARTED, reason="No bill recorded", evidence_source_ids=[]))
+        sess.flush()
+        rep = AutoReport()
+        apply_proposals(sess, rep, dt.date(2026, 12, 5))
+        assert rep.proposals_applied == 0 and p.status == m.Status.IN_PROGRESS

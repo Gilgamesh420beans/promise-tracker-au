@@ -217,3 +217,22 @@ def test_fallback_tags_without_ai():
         airun.fallback_tags(sess)
         assert set(sess.get(m.Promise, "fed-alp-free-tafe-construction").issues) == {"skills-education", "housing"}
         assert sess.get(m.Promise, "vic-lib-2026-2").issues == ["crime-justice"]
+
+
+def test_fallback_tags_avoid_false_friends():
+    eng = make_engine(f"sqlite:///{tempfile.mkdtemp()}/ff.db")
+    init_db(eng)
+    with Session(eng) as sess:
+        seed(sess)
+        sess.flush()
+        airun.ensure_issues(sess)
+        for pid, title, portfolio in [("x1", "Boost the first home owner grant to $30,000", "Housing"),
+                                      ("x2", "Remove the public sector wage cap", "Industrial relations"),
+                                      ("x3", "Fare-free Fridays on buses and light rail", "Transport")]:
+            sess.add(m.Promise(id=pid, jurisdiction_code="ACT", party_id="alp", title=title, portfolio=portfolio,
+                               made_on=dt.date(2024, 10, 19)))
+        sess.flush()
+        airun.fallback_tags(sess)
+        assert sess.get(m.Promise, "x1").issues == ["housing"]
+        assert "defence-foreign" not in sess.get(m.Promise, "x2").issues
+        assert sess.get(m.Promise, "x3").issues == ["transport"]

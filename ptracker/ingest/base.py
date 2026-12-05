@@ -95,6 +95,11 @@ class PromiseRecord:
     source_url: str
     portfolio: str | None = None
     cost_aud: float | None = None
+    # Optional starting status from initial research, only used with a source that shows it
+    status: str | None = None
+    status_date: "dt.date | None" = None
+    status_source: str | None = None
+    status_note: str | None = None
 
 
 @dataclass
