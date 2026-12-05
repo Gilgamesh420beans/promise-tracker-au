@@ -72,7 +72,7 @@ export default async function PromisePage({ params }: Props) {
           {p.status_history.map((h, i) => (
             <li key={i} className="stack" style={{ ["--gap" as string]: "3px", borderTop: "4px solid var(--line)", padding: "10px 12px 0 0" }}>
               <b>{h.status}</b><span className="mono subtle">{date(h.date)}</span>
-              <span className="subtle">{h.reason}</span><span className="subtle">{h.automatic ? `Assessed automatically (${h.approved_by})` : `Approved by ${h.approved_by}`}</span>
+              <span className="subtle">{h.reason}</span><span className="subtle">{h.approved_by.startsWith("initial research") ? "Set from initial research, with the source linked below" : h.automatic ? `Assessed automatically (${h.approved_by})` : h.approved_by === "correction" ? "Public correction" : `Approved by ${h.approved_by}`}</span>
             </li>
           ))}
         </ol>
@@ -96,7 +96,7 @@ export default async function PromisePage({ params }: Props) {
       })}
 
       <section className="card" style={{ padding: 0, overflow: "hidden" }}>
-        <div className="row between" style={{ padding: "18px 22px" }}><h2 style={{ fontSize: 18 }}>Evidence · {p.evidence.length} sources</h2><span className="subtle">Open a source to see who&apos;s behind it</span></div>
+        <div className="row between" style={{ padding: "18px 22px" }}><h2 style={{ fontSize: 18 }}>Evidence · {p.evidence.length} source{p.evidence.length === 1 ? "" : "s"}</h2><span className="subtle">Open a source to see who&apos;s behind it</span></div>
         {p.evidence.map((e) => <EvidenceRow key={e.id} e={e} />)}
       </section>
 

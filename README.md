@@ -83,9 +83,12 @@ A note is required and is shown publicly in the promise's history as "Correction
 
 ## State promises
 
-No state publishes a machine-readable promise list, so after each state election add the promises to a CSV
-in `config/` (template: `config/state_promises.csv`, one row per promise with a link to the party's policy
-document) and point a `[[commitments.tables]]` entry at it with `path =` (example in `config/sources.toml`).
+No state publishes a machine-readable promise list, so each election has a CSV in `config/promises/`
+(e.g. `qld-2024.csv`): one row per promise with a link to the party's own announcement (`Source`). A row can
+also carry a starting status from research, but only with the source that shows it (`Status`, `StatusDate`,
+`StatusSource`, `StatusNote`); it is labelled "initial research" on the site. Each CSV has a
+`[[commitments.tables]]` entry in `config/sources.toml`. Rows are imported once; after that the automatic
+rules track them, and they never move a promise backwards without official data, an audit or research.
 
 ## How it fits together
 

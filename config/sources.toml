@@ -6,9 +6,54 @@
 # fortnightly by default. `cron` lines below are only used by the optional always-on scheduler.
 
 [commitments]
-enabled = false   # enable once the table URL and columns are verified
+enabled = true
+  # State promises: one CSV per election in config/promises/, researched by hand with a link to the party's
+  # own announcement (Source) and, where a source shows it, a starting status (Status, StatusDate, StatusSource,
+  # StatusNote). Rows are imported once; after that the automatic rules track them like any other promise.
+  [[commitments.tables]]
+  path = "config/promises/nsw-2023.csv"
+  jurisdiction = "NSW"
+  made_on = "2023-03-25"
+  id_prefix = "nsw-2023"
+  columns = { title = "Promise" }
+  [[commitments.tables]]
+  path = "config/promises/qld-2024.csv"
+  jurisdiction = "QLD"
+  made_on = "2024-10-26"
+  id_prefix = "qld-2024"
+  columns = { title = "Promise" }
+  [[commitments.tables]]
+  path = "config/promises/wa-2025.csv"
+  jurisdiction = "WA"
+  made_on = "2025-03-08"
+  id_prefix = "wa-2025"
+  columns = { title = "Promise" }
+  [[commitments.tables]]
+  path = "config/promises/sa-2026.csv"
+  jurisdiction = "SA"
+  made_on = "2026-03-21"
+  id_prefix = "sa-2026"
+  columns = { title = "Promise" }
+  [[commitments.tables]]
+  path = "config/promises/tas-2025.csv"
+  jurisdiction = "TAS"
+  made_on = "2025-07-19"
+  id_prefix = "tas-2025"
+  columns = { title = "Promise" }
+  [[commitments.tables]]
+  path = "config/promises/act-2024.csv"
+  jurisdiction = "ACT"
+  made_on = "2024-10-19"
+  id_prefix = "act-2024"
+  columns = { title = "Promise" }
+  [[commitments.tables]]
+  path = "config/promises/nt-2024.csv"
+  jurisdiction = "NT"
+  made_on = "2024-08-24"
+  id_prefix = "nt-2024"
+  columns = { title = "Promise" }
   # Federal: PBO Election Commitments Report (published after each election, e.g. 20 June 2025).
-  # VERIFY: find the downloadable table (CSV/XLSX) on https://www.pbo.gov.au/elections and set columns.
+  # VERIFY: find the downloadable table (CSV/XLSX) on https://www.pbo.gov.au/elections, then add:
   # [[commitments.tables]]
   # url = "https://www.pbo.gov.au/....xlsx"
   # source_page = "https://www.pbo.gov.au/elections/2025-general-election/2025-election-commitments-report"
@@ -16,18 +61,7 @@ enabled = false   # enable once the table URL and columns are verified
   # made_on = "2025-05-03"
   # id_prefix = "pbo-ecr-2025"
   # cost_multiplier = 1000000   # if costs are in $m
-  # [commitments.tables.columns]
-  # party = "Party"; title = "Commitment"; id = "Costing ID"; portfolio = "Portfolio"; cost = "Total ($m)"
-  # Add NSW / VIC parliamentary budget office election costings the same way.
-  # State promises (no state publishes a machine-readable list): keep one CSV per election in this
-  # repository, one row per promise with a link to the party's own policy document in the Source column.
-  # [[commitments.tables]]
-  # path = "config/state_promises.csv"
-  # jurisdiction = "VIC"
-  # made_on = "2026-11-28"
-  # id_prefix = "vic-2026"
-  # [commitments.tables.columns]
-  # party = "Party"; title = "Promise"; id = "ID"; portfolio = "Portfolio"; cost = "Cost"; source = "Source"
+  # columns = { party = "Party", title = "Commitment", id = "Costing ID", portfolio = "Portfolio", cost = "Total ($m)" }
 
 [federal_legislation]
 enabled = true

@@ -286,11 +286,17 @@ class CommitmentsTable(Adapter):
                     cost_v = float(cost) * float(t.get("cost_multiplier", 1)) if cost else None
                 except ValueError:
                     cost_v = None
+                status = (row.get(c.get("status", "Status")) or "").strip() or None
+                status_src = (row.get(c.get("status_source", "StatusSource")) or "").strip() or None
+                status_date = (row.get(c.get("status_date", "StatusDate")) or "").strip()
                 b.promises.append(PromiseRecord(
                     t["jurisdiction"], party, title[:300], made,
                     f"{t.get('id_prefix', 'list')}:{(row.get(c['id']) or i)}".strip(),
                     (row.get(c.get("source", "Source")) or "").strip() or t.get("source_page", loc),
-                    (row.get(c["portfolio"]) or None), cost_v))
+                    (row.get(c["portfolio"]) or None), cost_v,
+                    status if status and status_src else None,
+                    parse_date(status_date) if status_date else None, status_src,
+                    (row.get(c.get("status_note", "StatusNote")) or "").strip() or None))
         return b
 
 

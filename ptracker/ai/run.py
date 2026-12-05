@@ -106,14 +106,15 @@ def discover_issues(s: Session, today: dt.date, min_sources: int = 15, min_outle
 def fallback_tags(s: Session) -> int:
     """Without the AI: tag by matching words from each issue's name and description (rough, but better than none)."""
     issues = list(s.scalars(select(m.Issue)))
-    generic = {"public", "servic", "govern", "local", "other", "suppor", "relief", "income", "reform", "planni"}
-    stems = {i.id: {w[:6] for w in re.findall(r"[a-z]{4,}", f"{i.name} {i.description or ''}".lower())} - generic
+    generic = {"public", "service", "governm", "local", "other", "support", "relief", "income", "reform", "plannin",
+               "first", "relatio", "assets", "sector", "rights", "land", "anti"}
+    stems = {i.id: {w[:7] for w in re.findall(r"[a-z]{4,}", f"{i.name} {i.description or ''}".lower())} - generic
              for i in issues}
     n = 0
     for p in s.scalars(select(m.Promise)):
         if p.issues:
             continue
-        words = {w[:6] for w in re.findall(r"[a-z]{4,}", f"{p.title} {p.portfolio or ''} {' '.join(p.topics or [])}".lower())}
+        words = {w[:7] for w in re.findall(r"[a-z]{4,}", f"{p.title} {p.portfolio or ''} {' '.join(p.topics or [])}".lower())}
         hits = sorted(((len(words & st), iid) for iid, st in stems.items() if words & st), reverse=True)
         if hits:
             p.issues = [iid for score, iid in hits[:2] if score >= max(1, hits[0][0] - 1)]
