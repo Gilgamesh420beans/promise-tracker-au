@@ -145,7 +145,7 @@ export interface Board { jurisdiction: string; columns: { name: BoardColumnName;
 
 export interface TimelineRow { id: string; title: string; lane?: string | null; status: string; start: number; end: number;
   deadline?: number | null; milestones?: { type: string; x: number; label: string | null }[];
-  delivery_rate?: number | null; promises?: number }
+  delivery_rate?: number | null; promises?: number; party?: string; leader?: string | null }
 
 export interface Timeline { zoom: Zoom; today: number; ticks: { key: string; label: string; x: number }[]; rows: TimelineRow[];
   groups?: { key: string; label: string; counts: Record<string, number>; promise_ids: string[] }[] }
@@ -182,4 +182,9 @@ export interface DonationsSummary {
   parties: { party: string; name: string; short: string; colour: string; years: Record<string, DonationYear> }[];
   register_url: string | null;
   threshold_note: string | null;
+}
+
+export interface Government {
+  id: number; label: string; party: string; leader: string | null; start: string; end: string | null;
+  current: boolean; promises: number; delivered_pct: number | null;
 }

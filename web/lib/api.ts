@@ -1,7 +1,7 @@
 import "server-only";
 import fs from "node:fs";
 import path from "node:path";
-import { ApiError, type AiInfo, type Board, type Claim, type Coverage, type DonationsSummary, type Issue, type JurisdictionSummary, type PromiseDetail,
+import { ApiError, type AiInfo, type Government, type Board, type Claim, type Coverage, type DonationsSummary, type Issue, type JurisdictionSummary, type PromiseDetail,
   type PromiseSummary, type Sort, type Timeline, type Zoom } from "./types";
 
 export * from "./types";
@@ -23,6 +23,7 @@ interface Snapshot {
   methodology: Methodology;
   donations?: Record<string, DonationsSummary>;
   issues?: Issue[];
+  governments?: Record<string, Government[]>;
   coverage?: Coverage;
   claims?: Claim[];
   ai?: AiInfo;
@@ -50,6 +51,7 @@ export const api = {
   promise: async (id: string) => snapshot().promises[id] ?? notFound(id),
   methodology: async () => snapshot().methodology,
   issues: async (): Promise<Issue[]> => snapshot().issues ?? [],
+  governments: async (code: string): Promise<Government[]> => snapshot().governments?.[code] ?? [],
   coverage: async (): Promise<Coverage> => snapshot().coverage ?? { by: "outlet", min_articles: 20, average_net: {}, groups: [] },
   claims: async (): Promise<Claim[]> => snapshot().claims ?? [],
   ai: async (): Promise<AiInfo> => snapshot().ai ?? { enabled: false, model: "", prompt_version: "", sources_read: 0, claims: 0, spent_usd_total: 0 },

@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { ZOOMS, ZOOM_LABELS, type Board, type PromiseSummary, type Sort, type Timeline, type Zoom } from "@/lib/types";
-import { STATUS_KEY, date } from "@/lib/format";
+import { STATUS_KEY, date, party } from "@/lib/format";
 import { Empty, StatusPill } from "@/components/ui";
 
 type View = "board" | "timeline" | "list";
@@ -146,9 +146,16 @@ function TimelineView({ tl, zoom }: { tl: Timeline; zoom: Zoom }) {
                 <br /><span className="subtle">{zoom === "decade" ? `${r.promises ?? 0} promises tracked` : `${r.lane ?? ""} · ${r.status}`}</span>
               </span>
               <div className="tl-track">
-                <div className="tl-bar" style={{ left: pos(r.start), width: width(r.start, r.end), background: `var(--s-${key}-bg)`, borderColor: `var(--s-${key})` }}>
-                  {zoom === "decade" ? (r.delivery_rate == null ? "delivery rate: not enough data" : `${r.delivery_rate}% delivered`) : r.status}
-                </div>
+                {zoom === "decade" ? (
+                  <div className="tl-bar" title={r.delivery_rate == null ? "No promises tracked for this government yet" : `${r.delivery_rate}% delivered`}
+                    style={{ left: pos(r.start), width: width(r.start, r.end), background: party(r.party).colour, borderColor: party(r.party).colour, color: party(r.party).ink }}>
+                    {r.delivery_rate == null ? "" : `${r.delivery_rate}% delivered`}
+                  </div>
+                ) : (
+                  <div className="tl-bar" style={{ left: pos(r.start), width: width(r.start, r.end), background: `var(--s-${key}-bg)`, borderColor: `var(--s-${key})` }}>
+                    {r.status}
+                  </div>
+                )}
                 {(r.milestones ?? []).map((m, i) => <span key={i} className="tl-ms" style={{ left: pos(m.x) }} title={`${m.type}: ${m.label ?? ""}`} />)}
                 <span className="tl-today" style={{ left: pos(tl.today) }} aria-hidden="true" />
                 {r.deadline != null && <span className="tl-deadline" style={{ left: pos(r.deadline) }} title="Promised deadline" />}

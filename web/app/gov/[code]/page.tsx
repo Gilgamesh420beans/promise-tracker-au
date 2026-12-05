@@ -5,6 +5,7 @@ import { Breadcrumb } from "@/components/ui";
 import GovViews from "@/components/GovViews";
 import DonationsTracker from "@/components/DonationsTracker";
 import IssueGroups from "@/components/IssueGroups";
+import GovernmentHistory from "@/components/GovernmentHistory";
 
 type Props = { params: Promise<{ code: string }> };
 export const dynamicParams = false;
@@ -22,6 +23,7 @@ export default async function Gov({ params }: Props) {
   const code = (await params).code;
   const [j, board, timelines, donations, issues, all] = await Promise.all([api.jurisdiction(code), api.board(code),
     api.timelines(code), api.donations(code), api.issues(), api.promises({ jurisdiction: code })]);
+  const governments = await api.governments(code);
   const governing = all.filter((p) => p.in_government);
   const campaign = all.filter((p) => !p.in_government && p.origin === "campaign coverage");
   const others = all.filter((p) => !p.in_government && p.origin !== "campaign coverage");
@@ -75,6 +77,8 @@ export default async function Gov({ params }: Props) {
           </details>
         )}
       </section>
+
+      <GovernmentHistory governments={governments} generated={api.generated()} />
 
       <DonationsTracker data={donations} place={code === "FED" ? "federal politics" : j.name} />
     </div>

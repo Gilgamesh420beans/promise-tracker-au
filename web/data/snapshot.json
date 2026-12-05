@@ -6702,9 +6702,88 @@
     "zoom": "decade",
     "rows": [
      {
+      "id": "term-13",
+      "title": "Howard Coalition Government (4th term)",
+      "start": 2004.8169398907103,
+      "party": "lib",
+      "leader": "John Howard",
+      "end": 2007.9205479452055,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-14",
+      "title": "Rudd Labor Government",
+      "start": 2007.9205479452055,
+      "party": "alp",
+      "leader": "Kevin Rudd",
+      "end": 2010.4767123287672,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-15",
+      "title": "Gillard Labor Government",
+      "start": 2010.4767123287672,
+      "party": "alp",
+      "leader": "Julia Gillard",
+      "end": 2013.4849315068493,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-16",
+      "title": "Rudd Labor Government (2013)",
+      "start": 2013.4849315068493,
+      "party": "alp",
+      "leader": "Kevin Rudd",
+      "end": 2013.7123287671234,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-17",
+      "title": "Abbott Coalition Government",
+      "start": 2013.7123287671234,
+      "party": "lib",
+      "leader": "Tony Abbott",
+      "end": 2015.704109589041,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-18",
+      "title": "Turnbull Coalition Government",
+      "start": 2015.704109589041,
+      "party": "lib",
+      "leader": "Malcolm Turnbull",
+      "end": 2018.6438356164383,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-19",
+      "title": "Morrison Coalition Government (2018\u201319)",
+      "start": 2018.6438356164383,
+      "party": "lib",
+      "leader": "Scott Morrison",
+      "end": 2019.4054794520548,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
       "id": "term-11",
       "title": "Morrison Coalition Government",
       "start": 2019.4054794520548,
+      "party": "lib",
+      "leader": "Scott Morrison",
       "end": 2022.3890410958904,
       "status": "government",
       "delivery_rate": null,
@@ -6714,6 +6793,8 @@
       "id": "term-10",
       "title": "Albanese Labor Government (term 1)",
       "start": 2022.3890410958904,
+      "party": "alp",
+      "leader": "Anthony Albanese",
       "end": 2025.3616438356164,
       "status": "government",
       "delivery_rate": null,
@@ -6723,6 +6804,8 @@
       "id": "term-1",
       "title": "Albanese Labor Government (term 2)",
       "start": 2025.3616438356164,
+      "party": "alp",
+      "leader": "Anthony Albanese",
       "end": 2026.9260273972602,
       "status": "government",
       "delivery_rate": 100,
@@ -6730,6 +6813,11 @@
      }
     ],
     "ticks": [
+     {
+      "key": "2000s",
+      "label": "2000s",
+      "x": 2000.0
+     },
      {
       "key": "2010s",
       "label": "2010s",
@@ -7410,6 +7498,11 @@
     "today": 2026.9260273972602,
     "ticks": [
      {
+      "key": "2021-10-05",
+      "label": "Perrottet Liberal\u2013National Government",
+      "x": 2021.7589041095891
+     },
+     {
       "key": "2023-03-28",
       "label": "Minns Labor Government",
       "x": 2023.2356164383561
@@ -7469,8 +7562,8 @@
     ],
     "groups": [
      {
-      "key": "0000",
-      "label": "Before tracked terms",
+      "key": "2021-10-05",
+      "label": "Perrottet Liberal\u2013National Government",
       "counts": {
        "Delivered": 4,
        "In progress": 1
@@ -7489,9 +7582,44 @@
     "zoom": "decade",
     "rows": [
      {
+      "id": "term-20",
+      "title": "Baird Liberal\u2013National Government",
+      "start": 2014.3068493150686,
+      "party": "lib",
+      "leader": "Mike Baird",
+      "end": 2017.0602739726028,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-21",
+      "title": "Berejiklian Liberal\u2013National Government",
+      "start": 2017.0602739726028,
+      "party": "lib",
+      "leader": "Gladys Berejiklian",
+      "end": 2021.7589041095891,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-22",
+      "title": "Perrottet Liberal\u2013National Government",
+      "start": 2021.7589041095891,
+      "party": "lib",
+      "leader": "Dominic Perrottet",
+      "end": 2023.2356164383561,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
       "id": "term-2",
       "title": "Minns Labor Government",
       "start": 2023.2356164383561,
+      "party": "alp",
+      "leader": "Chris Minns",
       "end": 2026.9260273972602,
       "status": "government",
       "delivery_rate": 80,
@@ -7499,6 +7627,11 @@
      }
     ],
     "ticks": [
+     {
+      "key": "2010s",
+      "label": "2010s",
+      "x": 2010.0
+     },
      {
       "key": "2020s",
       "label": "2020s",
@@ -7963,9 +8096,22 @@
     "zoom": "decade",
     "rows": [
      {
+      "id": "term-23",
+      "title": "Andrews Labor Government",
+      "start": 2014.9232876712329,
+      "party": "alp",
+      "leader": "Daniel Andrews",
+      "end": 2022.9013698630138,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
       "id": "term-12",
       "title": "Andrews\u2013Allan\u2013Carroll Labor Government (2022\u201326 term)",
       "start": 2022.9013698630138,
+      "party": "alp",
+      "leader": "Ben Carroll",
       "end": 2026.9068493150685,
       "status": "government",
       "delivery_rate": null,
@@ -7975,6 +8121,8 @@
       "id": "term-3",
       "title": "Wilson Liberal\u2013National Government",
       "start": 2026.9068493150685,
+      "party": "lib",
+      "leader": "Jess Wilson",
       "end": 2026.9260273972602,
       "status": "government",
       "delivery_rate": 0,
@@ -7982,6 +8130,11 @@
      }
     ],
     "ticks": [
+     {
+      "key": "2010s",
+      "label": "2010s",
+      "x": 2010.0
+     },
      {
       "key": "2020s",
       "label": "2020s",
@@ -8508,6 +8661,11 @@
     "today": 2026.9260273972602,
     "ticks": [
      {
+      "key": "2023-12-15",
+      "label": "Miles Labor Government",
+      "x": 2023.9534246575342
+     },
+     {
       "key": "2024-10-28",
       "label": "Crisafulli LNP Government",
       "x": 2024.8224043715848
@@ -8567,8 +8725,8 @@
     ],
     "groups": [
      {
-      "key": "0000",
-      "label": "Before tracked terms",
+      "key": "2023-12-15",
+      "label": "Miles Labor Government",
       "counts": {
        "Delivered": 5
       },
@@ -8586,9 +8744,33 @@
     "zoom": "decade",
     "rows": [
      {
+      "id": "term-24",
+      "title": "Palaszczuk Labor Government",
+      "start": 2015.1205479452055,
+      "party": "alp",
+      "leader": "Annastacia Palaszczuk",
+      "end": 2023.9534246575342,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-25",
+      "title": "Miles Labor Government",
+      "start": 2023.9534246575342,
+      "party": "alp",
+      "leader": "Steven Miles",
+      "end": 2024.8224043715848,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
       "id": "term-4",
       "title": "Crisafulli LNP Government",
       "start": 2024.8224043715848,
+      "party": "lnp",
+      "leader": "David Crisafulli",
       "end": 2026.9260273972602,
       "status": "government",
       "delivery_rate": 100,
@@ -8596,6 +8778,11 @@
      }
     ],
     "ticks": [
+     {
+      "key": "2010s",
+      "label": "2010s",
+      "x": 2010.0
+     },
      {
       "key": "2020s",
       "label": "2020s",
@@ -9047,6 +9234,11 @@
     "today": 2026.9260273972602,
     "ticks": [
      {
+      "key": "2023-06-08",
+      "label": "Cook Labor Government (term 1)",
+      "x": 2023.4328767123288
+     },
+     {
       "key": "2025-03-08",
       "label": "Cook Labor Government",
       "x": 2025.1808219178083
@@ -9115,9 +9307,44 @@
     "zoom": "decade",
     "rows": [
      {
+      "id": "term-26",
+      "title": "Barnett Liberal Government",
+      "start": 2008.7267759562842,
+      "party": "lib",
+      "leader": "Colin Barnett",
+      "end": 2017.2054794520548,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-27",
+      "title": "McGowan Labor Government",
+      "start": 2017.2054794520548,
+      "party": "alp",
+      "leader": "Mark McGowan",
+      "end": 2023.4328767123288,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-28",
+      "title": "Cook Labor Government (term 1)",
+      "start": 2023.4328767123288,
+      "party": "alp",
+      "leader": "Roger Cook",
+      "end": 2025.1808219178083,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
       "id": "term-5",
       "title": "Cook Labor Government",
       "start": 2025.1808219178083,
+      "party": "alp",
+      "leader": "Roger Cook",
       "end": 2026.9260273972602,
       "status": "government",
       "delivery_rate": 25,
@@ -9125,6 +9352,16 @@
      }
     ],
     "ticks": [
+     {
+      "key": "2000s",
+      "label": "2000s",
+      "x": 2000.0
+     },
+     {
+      "key": "2010s",
+      "label": "2010s",
+      "x": 2010.0
+     },
      {
       "key": "2020s",
       "label": "2020s",
@@ -9394,6 +9631,11 @@
     "today": 2026.9260273972602,
     "ticks": [
      {
+      "key": "2022-03-21",
+      "label": "Malinauskas Labor Government (term 1)",
+      "x": 2022.2164383561644
+     },
+     {
       "key": "2026-03-21",
       "label": "Malinauskas Labor Government (term 2)",
       "x": 2026.2164383561644
@@ -9439,9 +9681,44 @@
     "zoom": "decade",
     "rows": [
      {
+      "id": "term-29",
+      "title": "Weatherill Labor Government",
+      "start": 2011.8027397260273,
+      "party": "alp",
+      "leader": "Jay Weatherill",
+      "end": 2018.2109589041097,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-30",
+      "title": "Marshall Liberal Government",
+      "start": 2018.2109589041097,
+      "party": "lib",
+      "leader": "Steven Marshall",
+      "end": 2022.2164383561644,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-31",
+      "title": "Malinauskas Labor Government (term 1)",
+      "start": 2022.2164383561644,
+      "party": "alp",
+      "leader": "Peter Malinauskas",
+      "end": 2026.2164383561644,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
       "id": "term-6",
       "title": "Malinauskas Labor Government (term 2)",
       "start": 2026.2164383561644,
+      "party": "alp",
+      "leader": "Peter Malinauskas",
       "end": 2026.9260273972602,
       "status": "government",
       "delivery_rate": 0,
@@ -9449,6 +9726,11 @@
      }
     ],
     "ticks": [
+     {
+      "key": "2010s",
+      "label": "2010s",
+      "x": 2010.0
+     },
      {
       "key": "2020s",
       "label": "2020s",
@@ -9817,6 +10099,11 @@
     "today": 2026.9260273972602,
     "ticks": [
      {
+      "key": "2022-04-08",
+      "label": "Rockliff Liberal Government (2022\u201325)",
+      "x": 2022.2657534246575
+     },
+     {
       "key": "2025-07-19",
       "label": "Rockliff Liberal Government",
       "x": 2025.545205479452
@@ -9873,9 +10160,44 @@
     "zoom": "decade",
     "rows": [
      {
+      "id": "term-32",
+      "title": "Hodgman Liberal Government",
+      "start": 2014.2438356164384,
+      "party": "lib",
+      "leader": "Will Hodgman",
+      "end": 2020.051912568306,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-33",
+      "title": "Gutwein Liberal Government",
+      "start": 2020.051912568306,
+      "party": "lib",
+      "leader": "Peter Gutwein",
+      "end": 2022.2657534246575,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-34",
+      "title": "Rockliff Liberal Government (2022\u201325)",
+      "start": 2022.2657534246575,
+      "party": "lib",
+      "leader": "Jeremy Rockliff",
+      "end": 2025.545205479452,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
       "id": "term-7",
       "title": "Rockliff Liberal Government",
       "start": 2025.545205479452,
+      "party": "lib",
+      "leader": "Jeremy Rockliff",
       "end": 2026.9260273972602,
       "status": "government",
       "delivery_rate": 100,
@@ -9883,6 +10205,11 @@
      }
     ],
     "ticks": [
+     {
+      "key": "2010s",
+      "label": "2010s",
+      "x": 2010.0
+     },
      {
       "key": "2020s",
       "label": "2020s",
@@ -10501,6 +10828,11 @@
     "today": 2026.9260273972602,
     "ticks": [
      {
+      "key": "2014-12-11",
+      "label": "Barr Labor Government (2014\u201324)",
+      "x": 2014.9424657534246
+     },
+     {
       "key": "2024-10-19",
       "label": "Barr Labor Government",
       "x": 2024.7978142076502
@@ -10602,9 +10934,22 @@
     "zoom": "decade",
     "rows": [
      {
+      "id": "term-35",
+      "title": "Barr Labor Government (2014\u201324)",
+      "start": 2014.9424657534246,
+      "party": "alp",
+      "leader": "Andrew Barr",
+      "end": 2024.7978142076502,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
       "id": "term-8",
       "title": "Barr Labor Government",
       "start": 2024.7978142076502,
+      "party": "alp",
+      "leader": "Andrew Barr",
       "end": 2026.9260273972602,
       "status": "government",
       "delivery_rate": 29,
@@ -10612,6 +10957,11 @@
      }
     ],
     "ticks": [
+     {
+      "key": "2010s",
+      "label": "2010s",
+      "x": 2010.0
+     },
      {
       "key": "2020s",
       "label": "2020s",
@@ -11065,6 +11415,11 @@
     "today": 2026.9260273972602,
     "ticks": [
      {
+      "key": "2023-12-21",
+      "label": "Lawler Labor Government",
+      "x": 2023.9698630136986
+     },
+     {
       "key": "2024-08-24",
       "label": "Finocchiaro CLP Government",
       "x": 2024.6448087431695
@@ -11121,9 +11476,55 @@
     "zoom": "decade",
     "rows": [
      {
+      "id": "term-36",
+      "title": "Giles CLP Government",
+      "start": 2013.1972602739727,
+      "party": "clp",
+      "leader": "Adam Giles",
+      "end": 2016.6639344262296,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-37",
+      "title": "Gunner Labor Government",
+      "start": 2016.6639344262296,
+      "party": "alp",
+      "leader": "Michael Gunner",
+      "end": 2022.3616438356164,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-38",
+      "title": "Fyles Labor Government",
+      "start": 2022.3616438356164,
+      "party": "alp",
+      "leader": "Natasha Fyles",
+      "end": 2023.9698630136986,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
+      "id": "term-39",
+      "title": "Lawler Labor Government",
+      "start": 2023.9698630136986,
+      "party": "alp",
+      "leader": "Eva Lawler",
+      "end": 2024.6448087431695,
+      "status": "government",
+      "delivery_rate": null,
+      "promises": 0
+     },
+     {
       "id": "term-9",
       "title": "Finocchiaro CLP Government",
       "start": 2024.6448087431695,
+      "party": "clp",
+      "leader": "Lia Finocchiaro",
       "end": 2026.9260273972602,
       "status": "government",
       "delivery_rate": 100,
@@ -11131,6 +11532,11 @@
      }
     ],
     "ticks": [
+     {
+      "key": "2010s",
+      "label": "2010s",
+      "x": 2010.0
+     },
      {
       "key": "2020s",
       "label": "2020s",
@@ -11408,5 +11814,454 @@
    "register_url": null,
    "threshold_note": null
   }
+ },
+ "governments": {
+  "FED": [
+   {
+    "id": 13,
+    "label": "Howard Coalition Government (4th term)",
+    "party": "lib",
+    "leader": "John Howard",
+    "start": "2004-10-26",
+    "end": "2007-12-03",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null
+   },
+   {
+    "id": 14,
+    "label": "Rudd Labor Government",
+    "party": "alp",
+    "leader": "Kevin Rudd",
+    "start": "2007-12-03",
+    "end": "2010-06-24",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null
+   },
+   {
+    "id": 15,
+    "label": "Gillard Labor Government",
+    "party": "alp",
+    "leader": "Julia Gillard",
+    "start": "2010-06-24",
+    "end": "2013-06-27",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null
+   },
+   {
+    "id": 16,
+    "label": "Rudd Labor Government (2013)",
+    "party": "alp",
+    "leader": "Kevin Rudd",
+    "start": "2013-06-27",
+    "end": "2013-09-18",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null
+   },
+   {
+    "id": 17,
+    "label": "Abbott Coalition Government",
+    "party": "lib",
+    "leader": "Tony Abbott",
+    "start": "2013-09-18",
+    "end": "2015-09-15",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null
+   },
+   {
+    "id": 18,
+    "label": "Turnbull Coalition Government",
+    "party": "lib",
+    "leader": "Malcolm Turnbull",
+    "start": "2015-09-15",
+    "end": "2018-08-24",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null
+   },
+   {
+    "id": 19,
+    "label": "Morrison Coalition Government (2018\u201319)",
+    "party": "lib",
+    "leader": "Scott Morrison",
+    "start": "2018-08-24",
+    "end": "2019-05-29",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null
+   },
+   {
+    "id": 11,
+    "label": "Morrison Coalition Government",
+    "party": "lib",
+    "leader": "Scott Morrison",
+    "start": "2019-05-29",
+    "end": "2022-05-23",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null
+   },
+   {
+    "id": 10,
+    "label": "Albanese Labor Government (term 1)",
+    "party": "alp",
+    "leader": "Anthony Albanese",
+    "start": "2022-05-23",
+    "end": "2025-05-13",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null
+   },
+   {
+    "id": 1,
+    "label": "Albanese Labor Government (term 2)",
+    "party": "alp",
+    "leader": "Anthony Albanese",
+    "start": "2025-05-13",
+    "end": null,
+    "current": true,
+    "promises": 2,
+    "delivered_pct": 100
+   }
+  ],
+  "NSW": [
+   {
+    "id": 20,
+    "label": "Baird Liberal\u2013National Government",
+    "party": "lib",
+    "leader": "Mike Baird",
+    "start": "2014-04-23",
+    "end": "2017-01-23",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null
+   },
+   {
+    "id": 21,
+    "label": "Berejiklian Liberal\u2013National Government",
+    "party": "lib",
+    "leader": "Gladys Berejiklian",
+    "start": "2017-01-23",
+    "end": "2021-10-05",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null
+   },
+   {
+    "id": 22,
+    "label": "Perrottet Liberal\u2013National Government",
+    "party": "lib",
+    "leader": "Dominic Perrottet",
+    "start": "2021-10-05",
+    "end": "2023-03-28",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null
+   },
+   {
+    "id": 2,
+    "label": "Minns Labor Government",
+    "party": "alp",
+    "leader": "Chris Minns",
+    "start": "2023-03-28",
+    "end": null,
+    "current": true,
+    "promises": 5,
+    "delivered_pct": 80
+   }
+  ],
+  "VIC": [
+   {
+    "id": 23,
+    "label": "Andrews Labor Government",
+    "party": "alp",
+    "leader": "Daniel Andrews",
+    "start": "2014-12-04",
+    "end": "2022-11-26",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null
+   },
+   {
+    "id": 12,
+    "label": "Andrews\u2013Allan\u2013Carroll Labor Government (2022\u201326 term)",
+    "party": "alp",
+    "leader": "Ben Carroll",
+    "start": "2022-11-26",
+    "end": "2026-11-28",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null
+   },
+   {
+    "id": 3,
+    "label": "Wilson Liberal\u2013National Government",
+    "party": "lib",
+    "leader": "Jess Wilson",
+    "start": "2026-11-28",
+    "end": null,
+    "current": true,
+    "promises": 5,
+    "delivered_pct": 0
+   }
+  ],
+  "QLD": [
+   {
+    "id": 24,
+    "label": "Palaszczuk Labor Government",
+    "party": "alp",
+    "leader": "Annastacia Palaszczuk",
+    "start": "2015-02-14",
+    "end": "2023-12-15",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null
+   },
+   {
+    "id": 25,
+    "label": "Miles Labor Government",
+    "party": "alp",
+    "leader": "Steven Miles",
+    "start": "2023-12-15",
+    "end": "2024-10-28",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null
+   },
+   {
+    "id": 4,
+    "label": "Crisafulli LNP Government",
+    "party": "lnp",
+    "leader": "David Crisafulli",
+    "start": "2024-10-28",
+    "end": null,
+    "current": true,
+    "promises": 5,
+    "delivered_pct": 100
+   }
+  ],
+  "WA": [
+   {
+    "id": 26,
+    "label": "Barnett Liberal Government",
+    "party": "lib",
+    "leader": "Colin Barnett",
+    "start": "2008-09-23",
+    "end": "2017-03-17",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null
+   },
+   {
+    "id": 27,
+    "label": "McGowan Labor Government",
+    "party": "alp",
+    "leader": "Mark McGowan",
+    "start": "2017-03-17",
+    "end": "2023-06-08",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null
+   },
+   {
+    "id": 28,
+    "label": "Cook Labor Government (term 1)",
+    "party": "alp",
+    "leader": "Roger Cook",
+    "start": "2023-06-08",
+    "end": "2025-03-08",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null
+   },
+   {
+    "id": 5,
+    "label": "Cook Labor Government",
+    "party": "alp",
+    "leader": "Roger Cook",
+    "start": "2025-03-08",
+    "end": null,
+    "current": true,
+    "promises": 4,
+    "delivered_pct": 25
+   }
+  ],
+  "SA": [
+   {
+    "id": 29,
+    "label": "Weatherill Labor Government",
+    "party": "alp",
+    "leader": "Jay Weatherill",
+    "start": "2011-10-21",
+    "end": "2018-03-19",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null
+   },
+   {
+    "id": 30,
+    "label": "Marshall Liberal Government",
+    "party": "lib",
+    "leader": "Steven Marshall",
+    "start": "2018-03-19",
+    "end": "2022-03-21",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null
+   },
+   {
+    "id": 31,
+    "label": "Malinauskas Labor Government (term 1)",
+    "party": "alp",
+    "leader": "Peter Malinauskas",
+    "start": "2022-03-21",
+    "end": "2026-03-21",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null
+   },
+   {
+    "id": 6,
+    "label": "Malinauskas Labor Government (term 2)",
+    "party": "alp",
+    "leader": "Peter Malinauskas",
+    "start": "2026-03-21",
+    "end": null,
+    "current": true,
+    "promises": 2,
+    "delivered_pct": 0
+   }
+  ],
+  "TAS": [
+   {
+    "id": 32,
+    "label": "Hodgman Liberal Government",
+    "party": "lib",
+    "leader": "Will Hodgman",
+    "start": "2014-03-31",
+    "end": "2020-01-20",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null
+   },
+   {
+    "id": 33,
+    "label": "Gutwein Liberal Government",
+    "party": "lib",
+    "leader": "Peter Gutwein",
+    "start": "2020-01-20",
+    "end": "2022-04-08",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null
+   },
+   {
+    "id": 34,
+    "label": "Rockliff Liberal Government (2022\u201325)",
+    "party": "lib",
+    "leader": "Jeremy Rockliff",
+    "start": "2022-04-08",
+    "end": "2025-07-19",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null
+   },
+   {
+    "id": 7,
+    "label": "Rockliff Liberal Government",
+    "party": "lib",
+    "leader": "Jeremy Rockliff",
+    "start": "2025-07-19",
+    "end": null,
+    "current": true,
+    "promises": 3,
+    "delivered_pct": 100
+   }
+  ],
+  "ACT": [
+   {
+    "id": 35,
+    "label": "Barr Labor Government (2014\u201324)",
+    "party": "alp",
+    "leader": "Andrew Barr",
+    "start": "2014-12-11",
+    "end": "2024-10-19",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null
+   },
+   {
+    "id": 8,
+    "label": "Barr Labor Government",
+    "party": "alp",
+    "leader": "Andrew Barr",
+    "start": "2024-10-19",
+    "end": null,
+    "current": true,
+    "promises": 7,
+    "delivered_pct": 29
+   }
+  ],
+  "NT": [
+   {
+    "id": 36,
+    "label": "Giles CLP Government",
+    "party": "clp",
+    "leader": "Adam Giles",
+    "start": "2013-03-14",
+    "end": "2016-08-31",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null
+   },
+   {
+    "id": 37,
+    "label": "Gunner Labor Government",
+    "party": "alp",
+    "leader": "Michael Gunner",
+    "start": "2016-08-31",
+    "end": "2022-05-13",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null
+   },
+   {
+    "id": 38,
+    "label": "Fyles Labor Government",
+    "party": "alp",
+    "leader": "Natasha Fyles",
+    "start": "2022-05-13",
+    "end": "2023-12-21",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null
+   },
+   {
+    "id": 39,
+    "label": "Lawler Labor Government",
+    "party": "alp",
+    "leader": "Eva Lawler",
+    "start": "2023-12-21",
+    "end": "2024-08-24",
+    "current": false,
+    "promises": 0,
+    "delivered_pct": null
+   },
+   {
+    "id": 9,
+    "label": "Finocchiaro CLP Government",
+    "party": "clp",
+    "leader": "Lia Finocchiaro",
+    "start": "2024-08-24",
+    "end": null,
+    "current": true,
+    "promises": 3,
+    "delivered_pct": 100
+   }
+  ]
  }
 }

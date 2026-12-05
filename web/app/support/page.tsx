@@ -6,7 +6,8 @@ export const metadata: Metadata = {
   description: "Promise Tracker AU is independent, automatic and reader-supported. No ads, no party money.",
 };
 
-const KOFI = process.env.NEXT_PUBLIC_KOFI_USERNAME ?? "";
+// The KOFI_USERNAME variable in GitHub overrides this default.
+const KOFI = process.env.NEXT_PUBLIC_KOFI_USERNAME || "jeff617689";
 
 export default function Support() {
   return (
@@ -27,7 +28,7 @@ export default function Support() {
             Support us on Ko-fi
           </a>
         ) : (
-          <div className="note">Donations open soon. (Site owner: set <code>NEXT_PUBLIC_KOFI_USERNAME</code> to show the Ko-fi button.)</div>
+          <div className="note">Donations open soon.</div>
         )}
         <span className="subtle">Opens Ko-fi in a new tab. Payments go through PayPal or Stripe; we never see your card details.</span>
       </section>

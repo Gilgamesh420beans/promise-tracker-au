@@ -347,3 +347,23 @@ def test_rules_never_step_back_without_strong_evidence(tmp_path):
         rep = AutoReport()
         apply_proposals(sess, rep, dt.date(2026, 12, 5))
         assert rep.proposals_applied == 0 and p.status == m.Status.IN_PROGRESS
+
+
+def test_history_adds_past_governments_once(tmp_path):
+    from sqlalchemy.orm import Session
+    from ptracker import history
+    from ptracker.db import make_engine
+    eng = make_engine(f"sqlite:///{tmp_path}/hist.db")
+    init_db(eng)
+    with Session(eng) as sess:
+        seed(sess)
+        sess.flush()
+        assert history.sync(sess) >= 25
+        assert history.sync(sess) == 0
+        fed = history.governments(sess, "FED", dt.date(2026, 12, 5))
+        assert fed[0]["start"] <= dt.date(2006, 12, 5) and fed[-1]["current"]
+        for code in ("FED", "NSW", "VIC", "QLD", "WA", "SA", "TAS", "ACT", "NT"):
+            g = history.governments(sess, code, dt.date(2026, 12, 5))
+            assert g[0]["start"] <= dt.date(2016, 12, 5), code
+            for a, b in zip(g, g[1:]):            # no gaps or overlaps between consecutive governments
+                assert a["end"] == b["start"], (code, a["label"], b["label"])
