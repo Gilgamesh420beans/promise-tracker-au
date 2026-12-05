@@ -28,6 +28,7 @@ from pathlib import Path
 from sqlalchemy import select
 
 from . import models as m
+from . import history
 from . import queries as q
 from . import review
 from .db import init_db, session_scope
@@ -78,6 +79,7 @@ def export(path: Path, today: dt.date) -> None:
             snap["boards"][j["code"]] = q.board(s, j["code"], today)
             snap.setdefault("donations", {})[j["code"]] = q.donations_summary(s, j["code"])
             j.pop("verify_note", None)
+            snap.setdefault("governments", {})[j["code"]] = history.governments(s, j["code"], today)
             snap["timelines"][j["code"]] = {z: q.timeline(s, j["code"], today, z)
                                             for z in ("month", "quarter", "fy", "year", "term", "decade")}
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -123,6 +125,9 @@ def main(argv: list[str]) -> None:
         init_db()
         with session_scope() as s:
             seed(s)
+            n_hist = history.sync(s)
+            if n_hist:
+                print(f"history: {n_hist} past governments added")
         cfg = load_config(ROOT / "config" / ("demo.toml" if offline else "sources.toml"))
         failures = attempted = 0
         with session_scope() as s:

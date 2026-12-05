@@ -172,7 +172,9 @@ def timeline(s: Session, code: str, today: dt.date, zoom: str = "term", date_fie
         for t in sorted(terms, key=lambda t: t.start):
             ps = list(s.scalars(select(m.Promise).where(m.Promise.term_id == t.id)))
             done = sum(p.status in (m.Status.DELIVERED, m.Status.PARTLY_DELIVERED) for p in ps)
+            gt = s.get(m.GovernmentTerm, t.id)
             rows.append({"id": f"term-{t.id}", "title": t.label, "start": to_year_fraction(t.start),
+                         "party": gt.party_id, "leader": gt.leader.name if gt.leader else None,
                          "end": to_year_fraction(t.end or today), "status": "government",
                          "delivery_rate": round(100 * done / len(ps)) if ps else None, "promises": len(ps)})
         start = start or min((t.start for t in terms), default=today)

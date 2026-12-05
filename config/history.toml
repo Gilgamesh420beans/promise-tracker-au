@@ -1,0 +1,42 @@
+# Past governments, for the timelines (federal back to 2004, states and territories back to about 2014).
+# One entry per premier/prime minister period; current governments come from the seed data.
+# Synced on every update: entries are added if missing (matched on jurisdiction + start), never deleted.
+# Dates: day the leader was sworn in, and the day the next one was. Corrections welcome.
+term = [
+  # Federal
+  { jurisdiction = "FED", party = "lib", leader = "John Howard",      label = "Howard Coalition Government (4th term)", start = "2004-10-26", end = "2007-12-03" },
+  { jurisdiction = "FED", party = "alp", leader = "Kevin Rudd",       label = "Rudd Labor Government",                  start = "2007-12-03", end = "2010-06-24" },
+  { jurisdiction = "FED", party = "alp", leader = "Julia Gillard",    label = "Gillard Labor Government",               start = "2010-06-24", end = "2013-06-27" },
+  { jurisdiction = "FED", party = "alp", leader = "Kevin Rudd",       label = "Rudd Labor Government (2013)",           start = "2013-06-27", end = "2013-09-18" },
+  { jurisdiction = "FED", party = "lib", leader = "Tony Abbott",      label = "Abbott Coalition Government",            start = "2013-09-18", end = "2015-09-15" },
+  { jurisdiction = "FED", party = "lib", leader = "Malcolm Turnbull", label = "Turnbull Coalition Government",          start = "2015-09-15", end = "2018-08-24" },
+  { jurisdiction = "FED", party = "lib", leader = "Scott Morrison",   label = "Morrison Coalition Government (2018–19)", start = "2018-08-24", end = "2019-05-29" },
+  # New South Wales
+  { jurisdiction = "NSW", party = "lib", leader = "Mike Baird",         label = "Baird Liberal–National Government",       start = "2014-04-23", end = "2017-01-23" },
+  { jurisdiction = "NSW", party = "lib", leader = "Gladys Berejiklian", label = "Berejiklian Liberal–National Government", start = "2017-01-23", end = "2021-10-05" },
+  { jurisdiction = "NSW", party = "lib", leader = "Dominic Perrottet",  label = "Perrottet Liberal–National Government",  start = "2021-10-05", end = "2023-03-28" },
+  # Victoria
+  { jurisdiction = "VIC", party = "alp", leader = "Daniel Andrews", label = "Andrews Labor Government", start = "2014-12-04", end = "2022-11-26" },
+  # Queensland
+  { jurisdiction = "QLD", party = "alp", leader = "Annastacia Palaszczuk", label = "Palaszczuk Labor Government", start = "2015-02-14", end = "2023-12-15" },
+  { jurisdiction = "QLD", party = "alp", leader = "Steven Miles",          label = "Miles Labor Government",      start = "2023-12-15", end = "2024-10-28" },
+  # Western Australia
+  { jurisdiction = "WA", party = "lib", leader = "Colin Barnett", label = "Barnett Liberal Government", start = "2008-09-23", end = "2017-03-17" },
+  { jurisdiction = "WA", party = "alp", leader = "Mark McGowan",  label = "McGowan Labor Government",   start = "2017-03-17", end = "2023-06-08" },
+  { jurisdiction = "WA", party = "alp", leader = "Roger Cook",    label = "Cook Labor Government (term 1)", start = "2023-06-08", end = "2025-03-08" },
+  # South Australia
+  { jurisdiction = "SA", party = "alp", leader = "Jay Weatherill",    label = "Weatherill Labor Government", start = "2011-10-21", end = "2018-03-19" },
+  { jurisdiction = "SA", party = "lib", leader = "Steven Marshall",   label = "Marshall Liberal Government", start = "2018-03-19", end = "2022-03-21" },
+  { jurisdiction = "SA", party = "alp", leader = "Peter Malinauskas", label = "Malinauskas Labor Government (term 1)", start = "2022-03-21", end = "2026-03-21" },
+  # Tasmania
+  { jurisdiction = "TAS", party = "lib", leader = "Will Hodgman",    label = "Hodgman Liberal Government", start = "2014-03-31", end = "2020-01-20" },
+  { jurisdiction = "TAS", party = "lib", leader = "Peter Gutwein",   label = "Gutwein Liberal Government", start = "2020-01-20", end = "2022-04-08" },
+  { jurisdiction = "TAS", party = "lib", leader = "Jeremy Rockliff", label = "Rockliff Liberal Government (2022–25)", start = "2022-04-08", end = "2025-07-19" },
+  # Australian Capital Territory
+  { jurisdiction = "ACT", party = "alp", leader = "Andrew Barr", label = "Barr Labor Government (2014–24)", start = "2014-12-11", end = "2024-10-19" },
+  # Northern Territory
+  { jurisdiction = "NT", party = "clp", leader = "Adam Giles",      label = "Giles CLP Government",   start = "2013-03-14", end = "2016-08-31" },
+  { jurisdiction = "NT", party = "alp", leader = "Michael Gunner",  label = "Gunner Labor Government", start = "2016-08-31", end = "2022-05-13" },
+  { jurisdiction = "NT", party = "alp", leader = "Natasha Fyles",   label = "Fyles Labor Government",  start = "2022-05-13", end = "2023-12-21" },
+  { jurisdiction = "NT", party = "alp", leader = "Eva Lawler",      label = "Lawler Labor Government", start = "2023-12-21", end = "2024-08-24" },
+]
