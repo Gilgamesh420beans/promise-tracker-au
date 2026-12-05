@@ -72,6 +72,12 @@ def apply_proposals(s: Session, rep: AutoReport, today: dt.date, pinned: set[str
             reject(s, prop.id, AUTHOR, "status set by a correction")
             rep.proposals_held += 1
             continue
+        promise = s.get(m.Promise, prop.promise_id)
+        if promise is not None and promise.term is not None and promise.term.ended is not None:
+            # A past government's record is settled history: corrections only, no automatic changes.
+            reject(s, prop.id, AUTHOR, "the government that made this promise has ended")
+            rep.proposals_held += 1
+            continue
         sources = [s.get(m.Source, i) for i in prop.evidence_source_ids]
         if prop.proposed_status == m.Status.CANCELLED and not any(
                 src and src.kind in CANCEL_TRUSTED_KINDS for src in sources):

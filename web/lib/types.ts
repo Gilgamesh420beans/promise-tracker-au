@@ -187,4 +187,5 @@ export interface DonationsSummary {
 export interface Government {
   id: number; label: string; party: string; leader: string | null; start: string; end: string | null;
   current: boolean; promises: number; delivered_pct: number | null;
+  promise_list: { id: string; title: string; status: string }[];
 }

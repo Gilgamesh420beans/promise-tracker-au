@@ -7,16 +7,20 @@ import { Empty, StatusPill } from "@/components/ui";
 
 type View = "board" | "timeline" | "list";
 const SORT_LABEL: Partial<Record<Sort, string>> = {
-  overdue: "Most overdue", deadline: "Deadline soonest", newest: "Newest", cost: "Largest cost",
+  overdue: "Most overdue", deadline: "Deadline soonest", newest: "Newest", oldest: "Oldest", cost: "Largest cost",
 };
 
 function sortItems(items: PromiseSummary[], sort: Sort) {
   const far = "9999-12-31";
+  // Ties fall back to title, so the order is stable and the same on every device.
+  const byTitle = (a: PromiseSummary, b: PromiseSummary) => a.title.localeCompare(b.title);
   const fn: Partial<Record<Sort, (a: PromiseSummary, b: PromiseSummary) => number>> = {
-    newest: (a, b) => b.made_on.localeCompare(a.made_on),
-    deadline: (a, b) => (a.deadline ?? far).localeCompare(b.deadline ?? far),
-    overdue: (a, b) => b.days_overdue - a.days_overdue || b.inactive_days - a.inactive_days,
-    cost: (a, b) => (b.cost_aud ?? 0) - (a.cost_aud ?? 0),
+    newest: (a, b) => b.made_on.localeCompare(a.made_on) || byTitle(a, b),
+    oldest: (a, b) => a.made_on.localeCompare(b.made_on) || byTitle(a, b),
+    deadline: (a, b) => (a.deadline ?? far).localeCompare(b.deadline ?? far) || byTitle(a, b),
+    overdue: (a, b) => b.days_overdue - a.days_overdue || b.inactive_days - a.inactive_days
+      || (a.deadline ?? far).localeCompare(b.deadline ?? far) || byTitle(a, b),
+    cost: (a, b) => (b.cost_aud ?? 0) - (a.cost_aud ?? 0) || byTitle(a, b),
   };
   return [...items].sort(fn[sort] ?? fn.overdue);
 }
@@ -84,7 +88,7 @@ export default function GovViews({ board, timelines, label }: { board: Board; ti
           </div>
         </section>
       ) : view === "timeline" ? (
-        <TimelineView tl={timelines[zoom]} zoom={zoom} />
+        <TimelineView tl={timelines[zoom]} zoom={zoom} order={all} />
       ) : (
         <section className="card hscroll" style={{ padding: 0 }}>
           <table className="list" style={{ minWidth: 820 }}>
@@ -121,23 +125,36 @@ function Card({ p, col }: { p: PromiseSummary; col: string }) {
   );
 }
 
-function TimelineView({ tl, zoom }: { tl: Timeline; zoom: Zoom }) {
+function TimelineView({ tl, zoom, order }: { tl: Timeline; zoom: Zoom; order: PromiseSummary[] }) {
   if (!tl) return <Empty title="Nothing to show at this zoom yet" />;
   const xs = [...tl.rows.flatMap((r) => [r.start, r.end, r.deadline ?? r.end]), ...tl.ticks.map((t) => t.x), tl.today];
   const lo = Math.min(...xs), hi = Math.max(...xs) + (zoom === "decade" ? 1 : 0.15);
   const pos = (x: number) => `${(((x - lo) / (hi - lo)) * 100).toFixed(2)}%`;
   const width = (a: number, b: number) => `${Math.max(1.2, ((b - a) / (hi - lo)) * 100).toFixed(2)}%`;
+  // At most ~12 labelled ticks, so month/quarter labels never squash together; the rest are plain lines.
+  const every = Math.max(1, Math.ceil(tl.ticks.length / 12));
+  // Rows follow the chosen sort (the server sends them in a fixed order); governments stay oldest-first.
+  const rank = new Map(order.map((p, i) => [p.id, i]));
+  const rows = zoom === "decade" ? tl.rows : [...tl.rows].sort((a, b) => (rank.get(a.id) ?? 1e9) - (rank.get(b.id) ?? 1e9));
+  // Group rows under period headings (e.g. each year) when the zoom groups promises by when they were made.
+  const groups = zoom !== "decade" && tl.groups && tl.groups.length > 1
+    ? tl.groups.map((g) => ({ label: g.label, rows: rows.filter((r) => g.promise_ids.includes(r.id)) })).filter((g) => g.rows.length)
+    : [{ label: "", rows }];
   return (
     <section className="card hscroll" aria-label={`Timeline, ${ZOOM_LABELS[zoom]} zoom`}>
       <div className="tl">
         <div className="tl-row">
           <span className="kicker">{zoom === "decade" ? "Government" : "Promise"}</span>
           <div className="tl-axis">{tl.ticks.map((t, i) => (
-            <span key={t.key} className="tl-tick" title={t.label} style={{ left: pos(t.x), maxWidth: width(t.x, tl.ticks[i + 1]?.x ?? hi) }}>{t.label}</span>
+            <span key={t.key} className={i % every === 0 ? "tl-tick" : "tl-tick tl-tick-minor"} title={t.label} style={{ left: pos(t.x) }}>
+              {i % every === 0 ? t.label : ""}
+            </span>
           ))}</div>
         </div>
         {tl.rows.length === 0 && <Empty title="Nothing to show at this zoom yet" />}
-        {tl.rows.map((r) => {
+        {groups.map((g) => (<div key={g.label || "all"} className="stack" style={{ ["--gap" as string]: "10px" }}>
+        {g.label && <div className="tl-group"><b>{g.label}</b> <span className="subtle">· made {g.rows.length === 1 ? "1 promise" : `${g.rows.length} promises`}</span></div>}
+        {g.rows.map((r) => {
           const key = STATUS_KEY[r.status] ?? "none";
           return (
             <div key={r.id} className="tl-row">
@@ -163,6 +180,7 @@ function TimelineView({ tl, zoom }: { tl: Timeline; zoom: Zoom }) {
             </div>
           );
         })}
+        </div>))}
         <p className="subtle" style={{ margin: "8px 0 0" }}>● milestone · <span style={{ color: "var(--s-bad)" }}>▮</span> promised deadline · <span style={{ color: "var(--accent)" }}>▮</span> today</p>
       </div>
     </section>

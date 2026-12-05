@@ -100,6 +100,7 @@ class PromiseRecord:
     status_date: "dt.date | None" = None
     status_source: str | None = None
     status_note: str | None = None
+    issues: list | None = None        # issue ids, if the list sets them (else tagged automatically)
 
 
 @dataclass
