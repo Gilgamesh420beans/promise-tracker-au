@@ -24,7 +24,7 @@ Partial failures still publish what worked. Raw fetched pages are kept 90 days a
 2. Cloudflare: create an API token from the *Edit Cloudflare Workers* template. The first run creates the Worker
    (a static-assets Worker, which is what Cloudflare now offers in place of Pages; config in `web/wrangler.jsonc`).
 3. In GitHub repo Settings: secrets `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`;
-   variables `CF_WORKER_NAME`, `KOFI_USERNAME`, `PT_USER_AGENT` (e.g. `PromiseTrackerAU/1.0 (+https://yoursite; you@email)`).
+   variables `CF_WORKER_NAME`, `KOFI_USERNAME`, `PT_USER_AGENT` (e.g. `PromiseTrackerAU/1.0 (+https://yoursite; you@email)`), and optionally `AUTHORISED_BY` for the footer.
 4. Ko-fi: create a page and connect PayPal or Stripe; put the page name in `KOFI_USERNAME`.
 5. Run the workflow once by hand (Actions -> Scheduled data update -> Run workflow), check the site.
 6. Verify each data source marked VERIFY in `config/sources.toml` (`python -m ptracker.cli probe <name>`),

@@ -158,7 +158,7 @@ export default async function PromisePage({ params }: Props) {
       )}
 
       <div className="row">
-        <a className="btn primary" href={`mailto:corrections@example.org?subject=${encodeURIComponent(`Correction: ${p.id}`)}`}>Suggest a correction</a>
+        <a className="btn primary" href={`mailto:promisetrackerau@gmail.com?subject=${encodeURIComponent(`Correction: ${p.id}`)}`}>Suggest a correction</a>
         <Link className="btn" href="/support/">Support this project</Link>
         <Link className="btn" href={`/gov/${p.jurisdiction}/`}>Back to the board</Link>
       </div>

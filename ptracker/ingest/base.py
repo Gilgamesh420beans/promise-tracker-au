@@ -20,7 +20,7 @@ import httpx
 from ..db import DATA_DIR
 from ..models import Independence, SourceKind
 
-USER_AGENT = os.environ.get("PT_USER_AGENT", "PromiseTrackerAU/0.1 (+https://example.org/about; contact@example.org)")
+USER_AGENT = os.environ.get("PT_USER_AGENT", "PromiseTrackerAU/1.0 (+https://promise-tracker-au.adrianjih01.workers.dev; promisetrackerau@gmail.com)")
 RAW_DIR = Path(os.environ.get("PT_RAW_DIR", DATA_DIR / "raw"))
 MIN_SECONDS_BETWEEN_REQUESTS = float(os.environ.get("PT_RATE_LIMIT", "2"))
 

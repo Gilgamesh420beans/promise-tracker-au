@@ -4,6 +4,7 @@
 # One-time setup (repo Settings):
 #   Secrets:   CLOUDFLARE_API_TOKEN (permission: Cloudflare Pages - Edit), CLOUDFLARE_ACCOUNT_ID
 #   Optional:  ANTHROPIC_API_KEY (turns on AI-assisted reading; capped by max_usd_per_run in config/ai.toml)
+#   Optional variable: AUTHORISED_BY (footer authorisation line, e.g. "A. Surname, Brisbane")
 #   Variables: CF_WORKER_NAME (the Cloudflare Worker's name, e.g. promise-tracker-au), KOFI_USERNAME, PT_USER_AGENT (include a contact email)
 # GitHub emails the repo owner if a scheduled run fails - that is the monitoring.
 name: Scheduled data update
@@ -60,7 +61,7 @@ jobs:
       - name: Build the static site
         if: steps.due.outputs.run == 'true'
         working-directory: web
-        env: { NEXT_PUBLIC_KOFI_USERNAME: "${{ vars.KOFI_USERNAME }}", NEXT_TELEMETRY_DISABLED: "1" }
+        env: { NEXT_PUBLIC_KOFI_USERNAME: "${{ vars.KOFI_USERNAME }}", NEXT_PUBLIC_AUTHORISED_BY: "${{ vars.AUTHORISED_BY }}", NEXT_TELEMETRY_DISABLED: "1" }
         run: npm ci && npm run build
 
       - name: Deploy to Cloudflare
