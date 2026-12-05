@@ -42,7 +42,8 @@ export default async function PromisePage({ params }: Props) {
         </div>
         <h1 style={{ maxWidth: 900 }}>{p.title}</h1>
         {p.origin === "campaign coverage" && <div className="info">Found automatically in election coverage: it was added because it is specific and was confirmed by the party&apos;s own announcement or by two separate outlets. The sources are listed below.</div>}
-        {!p.in_government && <div className="info">Commitment by a party not in government. It&apos;s listed for comparison but not judged, because it can&apos;t be delivered from opposition.</div>}
+        {p.past_government && <div className="info">Made by the {p.past_government}, which has since left office. Its status is fixed from the sourced record and isn&apos;t updated automatically.</div>}
+        {!p.in_government && !p.past_government && <div className="info">Commitment by a party not in government. It&apos;s listed for comparison but not judged, because it can&apos;t be delivered from opposition.</div>}
         {p.inactive_days >= 180 && <div className="note">No public activity found for {Math.floor(p.inactive_days / 30)} months (no bill, funding or matching official record since {date(p.last_activity)}). This is not a verdict that the promise was dropped.</div>}
         {p.quote && (
           <p className="muted" style={{ fontSize: 18, margin: 0, maxWidth: 860 }}>

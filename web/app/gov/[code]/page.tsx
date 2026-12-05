@@ -25,8 +25,8 @@ export default async function Gov({ params }: Props) {
     api.timelines(code), api.donations(code), api.issues(), api.promises({ jurisdiction: code })]);
   const governments = await api.governments(code);
   const governing = all.filter((p) => p.in_government);
-  const campaign = all.filter((p) => !p.in_government && p.origin === "campaign coverage");
-  const others = all.filter((p) => !p.in_government && p.origin !== "campaign coverage");
+  const campaign = all.filter((p) => !p.in_government && !p.past_government && p.origin === "campaign coverage");
+  const others = all.filter((p) => !p.in_government && !p.past_government && p.origin !== "campaign coverage");
   const gov = party(j.government?.party);
 
   return (

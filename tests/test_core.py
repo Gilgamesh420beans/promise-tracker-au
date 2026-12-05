@@ -367,3 +367,31 @@ def test_history_adds_past_governments_once(tmp_path):
             assert g[0]["start"] <= dt.date(2016, 12, 5), code
             for a, b in zip(g, g[1:]):            # no gaps or overlaps between consecutive governments
                 assert a["end"] == b["start"], (code, a["label"], b["label"])
+
+
+def test_past_state_promises_land_on_the_right_ended_term(tmp_path):
+    """Each row of the past-state list names its own jurisdiction and date, and is kept out of
+    the current government's lists."""
+    from sqlalchemy.orm import Session
+    from ptracker import history
+    from ptracker.db import make_engine
+    from ptracker.pipeline import load_config, run_adapter
+    from ptracker.queries import promise_dict
+    eng = make_engine(f"sqlite:///{tmp_path}/sh.db")
+    init_db(eng)
+    cfg = load_config()["commitments"]
+    cfg = {**cfg, "tables": [t for t in cfg["tables"] if "states-history" in t.get("path", "")]}
+    with Session(eng) as sess:
+        seed(sess)
+        sess.flush()
+        history.sync(sess)
+        run_adapter(sess, "commitments", cfg, offline=False, today=dt.date(2026, 12, 6))
+        ps = list(sess.scalars(select(m.Promise).where(m.Promise.source_ref.like("states-history%"))))
+        assert len(ps) >= 14 and {p.jurisdiction_code for p in ps} >= {"NSW", "VIC", "QLD", "WA", "SA", "TAS", "ACT", "NT"}
+        for p in ps:
+            assert p.term is not None and p.term.jurisdiction_code == p.jurisdiction_code, p.title
+            assert p.term.sworn_in <= p.made_on + dt.timedelta(days=150), p.title
+            assert any(c.reason.startswith("Initial research") for c in p.statuses), p.title
+        ended = [p for p in ps if p.term.ended is not None]
+        assert ended and all(promise_dict(p, dt.date(2026, 12, 6))["past_government"] for p in ended)
+        assert not any(promise_dict(p, dt.date(2026, 12, 6))["in_government"] for p in ended)

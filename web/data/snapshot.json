@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05",
+ "generated": "2026-12-06",
  "jurisdictions": [
   {
    "code": "FED",
@@ -88,7 +88,7 @@
    "total": 5,
    "pace": {
     "delivered_pct": 0,
-    "term_elapsed_pct": 0
+    "term_elapsed_pct": 1
    }
   },
   {
@@ -306,6 +306,7 @@
     "England"
    ],
    "in_government": true,
+   "past_government": null,
    "last_activity": "2026-11-13",
    "inactive_days": 0,
    "milestones": [
@@ -698,6 +699,7 @@
     "New Zealand"
    ],
    "in_government": true,
+   "past_government": null,
    "last_activity": "2026-11-13",
    "inactive_days": 0,
    "milestones": [
@@ -919,8 +921,9 @@
    "needs_primary_source": false,
    "tried_elsewhere": [],
    "in_government": true,
+   "past_government": null,
    "last_activity": "2026-11-28",
-   "inactive_days": 7,
+   "inactive_days": 8,
    "milestones": [],
    "quote": null,
    "made_at_url": null,
@@ -976,8 +979,9 @@
    "needs_primary_source": false,
    "tried_elsewhere": [],
    "in_government": true,
+   "past_government": null,
    "last_activity": "2026-11-28",
-   "inactive_days": 7,
+   "inactive_days": 8,
    "milestones": [],
    "quote": null,
    "made_at_url": null,
@@ -1042,8 +1046,9 @@
    "needs_primary_source": false,
    "tried_elsewhere": [],
    "in_government": true,
+   "past_government": null,
    "last_activity": "2026-11-28",
-   "inactive_days": 7,
+   "inactive_days": 8,
    "milestones": [],
    "quote": null,
    "made_at_url": null,
@@ -1099,8 +1104,9 @@
    "needs_primary_source": false,
    "tried_elsewhere": [],
    "in_government": true,
+   "past_government": null,
    "last_activity": "2026-11-28",
-   "inactive_days": 7,
+   "inactive_days": 8,
    "milestones": [],
    "quote": null,
    "made_at_url": null,
@@ -1154,8 +1160,9 @@
    "needs_primary_source": false,
    "tried_elsewhere": [],
    "in_government": true,
+   "past_government": null,
    "last_activity": "2026-11-28",
-   "inactive_days": 7,
+   "inactive_days": 8,
    "milestones": [],
    "quote": null,
    "made_at_url": null,
@@ -1211,6 +1218,7 @@
    "needs_primary_source": true,
    "tried_elsewhere": [],
    "in_government": true,
+   "past_government": null,
    "last_activity": "2023-09-19",
    "inactive_days": 0,
    "milestones": [],
@@ -1322,6 +1330,7 @@
    "needs_primary_source": true,
    "tried_elsewhere": [],
    "in_government": true,
+   "past_government": null,
    "last_activity": "2024-03-25",
    "inactive_days": 0,
    "milestones": [],
@@ -1442,8 +1451,9 @@
    "needs_primary_source": false,
    "tried_elsewhere": [],
    "in_government": true,
+   "past_government": null,
    "last_activity": "2025-10-01",
-   "inactive_days": 430,
+   "inactive_days": 431,
    "milestones": [],
    "quote": null,
    "made_at_url": "https://education.nsw.gov.au/news/latest-news/families-to-benefit-as-locations-of-100-new-public-preschools-re",
@@ -1553,6 +1563,7 @@
    "needs_primary_source": true,
    "tried_elsewhere": [],
    "in_government": true,
+   "past_government": null,
    "last_activity": "2023-09-19",
    "inactive_days": 0,
    "milestones": [],
@@ -1664,6 +1675,7 @@
    "needs_primary_source": true,
    "tried_elsewhere": [],
    "in_government": true,
+   "past_government": null,
    "last_activity": "2023-09-19",
    "inactive_days": 0,
    "milestones": [],
@@ -1775,6 +1787,7 @@
    "needs_primary_source": true,
    "tried_elsewhere": [],
    "in_government": true,
+   "past_government": null,
    "last_activity": "2024-12-12",
    "inactive_days": 0,
    "milestones": [],
@@ -1886,6 +1899,7 @@
    "needs_primary_source": true,
    "tried_elsewhere": [],
    "in_government": true,
+   "past_government": null,
    "last_activity": "2025-02-09",
    "inactive_days": 0,
    "milestones": [],
@@ -1997,6 +2011,7 @@
    "needs_primary_source": true,
    "tried_elsewhere": [],
    "in_government": true,
+   "past_government": null,
    "last_activity": "2025-02-09",
    "inactive_days": 0,
    "milestones": [],
@@ -2108,6 +2123,7 @@
    "needs_primary_source": true,
    "tried_elsewhere": [],
    "in_government": true,
+   "past_government": null,
    "last_activity": "2025-06-12",
    "inactive_days": 0,
    "milestones": [],
@@ -2236,6 +2252,7 @@
    "needs_primary_source": true,
    "tried_elsewhere": [],
    "in_government": true,
+   "past_government": null,
    "last_activity": "2024-12-10",
    "inactive_days": 0,
    "milestones": [],
@@ -2348,8 +2365,9 @@
    "needs_primary_source": false,
    "tried_elsewhere": [],
    "in_government": true,
+   "past_government": null,
    "last_activity": "2025-06-19",
-   "inactive_days": 534,
+   "inactive_days": 535,
    "milestones": [],
    "quote": null,
    "made_at_url": "https://aapnews.aap.com.au/news/made-in-wa-labor-spruiks-manufacturing-ahead-of-poll",
@@ -2459,6 +2477,7 @@
    "needs_primary_source": true,
    "tried_elsewhere": [],
    "in_government": true,
+   "past_government": null,
    "last_activity": "2025-06-18",
    "inactive_days": 0,
    "milestones": [],
@@ -2570,8 +2589,9 @@
    "needs_primary_source": false,
    "tried_elsewhere": [],
    "in_government": true,
+   "past_government": null,
    "last_activity": "2025-06-16",
-   "inactive_days": 537,
+   "inactive_days": 538,
    "milestones": [],
    "quote": null,
    "made_at_url": "https://theurbandeveloper.com/articles/wa-votes-western-australia-election-march-8-2025-property-policies",
@@ -2681,8 +2701,9 @@
    "needs_primary_source": false,
    "tried_elsewhere": [],
    "in_government": true,
+   "past_government": null,
    "last_activity": "2025-06-19",
-   "inactive_days": 534,
+   "inactive_days": 535,
    "milestones": [],
    "quote": null,
    "made_at_url": "https://www.miragenews.com/budget-boost-for-safer-stronger-wa-communities-1481083/",
@@ -2792,8 +2813,9 @@
    "needs_primary_source": false,
    "tried_elsewhere": [],
    "in_government": true,
+   "past_government": null,
    "last_activity": "2026-06-04",
-   "inactive_days": 184,
+   "inactive_days": 185,
    "milestones": [],
    "quote": null,
    "made_at_url": "https://www.indailysa.com.au/news/just-in/2026/02/23/downsizing-gets-housing-focus-amid-election-promises",
@@ -2912,8 +2934,9 @@
    "needs_primary_source": false,
    "tried_elsewhere": [],
    "in_government": true,
+   "past_government": null,
    "last_activity": "2026-06-04",
-   "inactive_days": 184,
+   "inactive_days": 185,
    "milestones": [],
    "quote": null,
    "made_at_url": "https://www.sa.alp.org.au/assets/documents/Booklet-Building-More-Homes.pdf",
@@ -3023,6 +3046,7 @@
    "needs_primary_source": true,
    "tried_elsewhere": [],
    "in_government": true,
+   "past_government": null,
    "last_activity": "2025-11-07",
    "inactive_days": 0,
    "milestones": [],
@@ -3143,6 +3167,7 @@
    "needs_primary_source": true,
    "tried_elsewhere": [],
    "in_government": true,
+   "past_government": null,
    "last_activity": "2025-12-12",
    "inactive_days": 0,
    "milestones": [],
@@ -3271,6 +3296,7 @@
    "needs_primary_source": true,
    "tried_elsewhere": [],
    "in_government": true,
+   "past_government": null,
    "last_activity": "2025-11-28",
    "inactive_days": 0,
    "milestones": [],
@@ -3382,6 +3408,7 @@
    "needs_primary_source": true,
    "tried_elsewhere": [],
    "in_government": true,
+   "past_government": null,
    "last_activity": "2025-07-31",
    "inactive_days": 0,
    "milestones": [],
@@ -3493,8 +3520,9 @@
    "needs_primary_source": false,
    "tried_elsewhere": [],
    "in_government": true,
+   "past_government": null,
    "last_activity": "2025-07-31",
-   "inactive_days": 492,
+   "inactive_days": 493,
    "milestones": [],
    "quote": null,
    "made_at_url": "https://region.com.au/?p=820918",
@@ -3604,8 +3632,9 @@
    "needs_primary_source": false,
    "tried_elsewhere": [],
    "in_government": true,
+   "past_government": null,
    "last_activity": "2025-07-31",
-   "inactive_days": 492,
+   "inactive_days": 493,
    "milestones": [],
    "quote": null,
    "made_at_url": "https://region.com.au/?p=820918",
@@ -3715,8 +3744,9 @@
    "needs_primary_source": false,
    "tried_elsewhere": [],
    "in_government": true,
+   "past_government": null,
    "last_activity": "2025-07-31",
-   "inactive_days": 492,
+   "inactive_days": 493,
    "milestones": [],
    "quote": null,
    "made_at_url": "https://region.com.au/?p=820918",
@@ -3826,8 +3856,9 @@
    "needs_primary_source": false,
    "tried_elsewhere": [],
    "in_government": true,
+   "past_government": null,
    "last_activity": "2025-07-31",
-   "inactive_days": 492,
+   "inactive_days": 493,
    "milestones": [],
    "quote": null,
    "made_at_url": "https://region.com.au/?p=820918",
@@ -3937,6 +3968,7 @@
    "needs_primary_source": true,
    "tried_elsewhere": [],
    "in_government": true,
+   "past_government": null,
    "last_activity": "2025-07-31",
    "inactive_days": 0,
    "milestones": [],
@@ -4048,8 +4080,9 @@
    "needs_primary_source": false,
    "tried_elsewhere": [],
    "in_government": true,
+   "past_government": null,
    "last_activity": "2025-07-31",
-   "inactive_days": 492,
+   "inactive_days": 493,
    "milestones": [],
    "quote": null,
    "made_at_url": "https://region.com.au/?p=820918",
@@ -4159,6 +4192,7 @@
    "needs_primary_source": true,
    "tried_elsewhere": [],
    "in_government": true,
+   "past_government": null,
    "last_activity": "2024-10-16",
    "inactive_days": 0,
    "milestones": [],
@@ -4279,6 +4313,7 @@
    "needs_primary_source": true,
    "tried_elsewhere": [],
    "in_government": true,
+   "past_government": null,
    "last_activity": "2024-10-18",
    "inactive_days": 0,
    "milestones": [],
@@ -4390,6 +4425,7 @@
    "needs_primary_source": true,
    "tried_elsewhere": [],
    "in_government": true,
+   "past_government": null,
    "last_activity": "2024-10-01",
    "inactive_days": 0,
    "milestones": [],
@@ -4517,7 +4553,8 @@
    "confidence_band": "Moderate",
    "needs_primary_source": true,
    "tried_elsewhere": [],
-   "in_government": true,
+   "in_government": false,
+   "past_government": "Hawke Labor Government",
    "last_activity": "1984-02-01",
    "inactive_days": 0,
    "milestones": [],
@@ -4629,7 +4666,8 @@
    "confidence_band": "Moderate",
    "needs_primary_source": true,
    "tried_elsewhere": [],
-   "in_government": true,
+   "in_government": false,
+   "past_government": "Hawke Labor Government",
    "last_activity": "1990-12-31",
    "inactive_days": 0,
    "milestones": [],
@@ -4740,7 +4778,8 @@
    "confidence_band": "Moderate",
    "needs_primary_source": false,
    "tried_elsewhere": [],
-   "in_government": true,
+   "in_government": false,
+   "past_government": "Keating Labor Government",
    "last_activity": "1995-05-09",
    "inactive_days": 0,
    "milestones": [],
@@ -4852,7 +4891,8 @@
    "confidence_band": "Moderate",
    "needs_primary_source": true,
    "tried_elsewhere": [],
-   "in_government": true,
+   "in_government": false,
+   "past_government": "Howard Coalition Government (1996\u20132004)",
    "last_activity": "1997-11-17",
    "inactive_days": 0,
    "milestones": [],
@@ -4963,7 +5003,8 @@
    "confidence_band": "Moderate",
    "needs_primary_source": true,
    "tried_elsewhere": [],
-   "in_government": true,
+   "in_government": false,
+   "past_government": "Howard Coalition Government (1996\u20132004)",
    "last_activity": "2000-07-01",
    "inactive_days": 0,
    "milestones": [],
@@ -5075,7 +5116,8 @@
    "confidence_band": "Moderate",
    "needs_primary_source": true,
    "tried_elsewhere": [],
-   "in_government": true,
+   "in_government": false,
+   "past_government": "Rudd Labor Government",
    "last_activity": "2007-12-03",
    "inactive_days": 0,
    "milestones": [],
@@ -5186,7 +5228,8 @@
    "confidence_band": "Moderate",
    "needs_primary_source": false,
    "tried_elsewhere": [],
-   "in_government": true,
+   "in_government": false,
+   "past_government": "Rudd Labor Government",
    "last_activity": "2010-04-27",
    "inactive_days": 0,
    "milestones": [],
@@ -5297,7 +5340,8 @@
    "confidence_band": "Moderate",
    "needs_primary_source": true,
    "tried_elsewhere": [],
-   "in_government": true,
+   "in_government": false,
+   "past_government": "Gillard Labor Government",
    "last_activity": "2012-07-01",
    "inactive_days": 0,
    "milestones": [],
@@ -5409,7 +5453,8 @@
    "confidence_band": "Moderate",
    "needs_primary_source": true,
    "tried_elsewhere": [],
-   "in_government": true,
+   "in_government": false,
+   "past_government": "Abbott Coalition Government",
    "last_activity": "2013-09-18",
    "inactive_days": 0,
    "milestones": [],
@@ -5521,7 +5566,8 @@
    "confidence_band": "Moderate",
    "needs_primary_source": true,
    "tried_elsewhere": [],
-   "in_government": true,
+   "in_government": false,
+   "past_government": "Abbott Coalition Government",
    "last_activity": "2014-09-02",
    "inactive_days": 0,
    "milestones": [],
@@ -5632,7 +5678,8 @@
    "confidence_band": "Moderate",
    "needs_primary_source": true,
    "tried_elsewhere": [],
-   "in_government": true,
+   "in_government": false,
+   "past_government": "Abbott Coalition Government",
    "last_activity": "2014-11-19",
    "inactive_days": 0,
    "milestones": [],
@@ -5743,7 +5790,8 @@
    "confidence_band": "Moderate",
    "needs_primary_source": false,
    "tried_elsewhere": [],
-   "in_government": true,
+   "in_government": false,
+   "past_government": "Turnbull Coalition Government",
    "last_activity": "2017-12-08",
    "inactive_days": 0,
    "milestones": [],
@@ -5855,7 +5903,8 @@
    "confidence_band": "Moderate",
    "needs_primary_source": false,
    "tried_elsewhere": [],
-   "in_government": true,
+   "in_government": false,
+   "past_government": "Turnbull Coalition Government",
    "last_activity": "2018-08-22",
    "inactive_days": 0,
    "milestones": [],
@@ -5966,7 +6015,8 @@
    "confidence_band": "Moderate",
    "needs_primary_source": true,
    "tried_elsewhere": [],
-   "in_government": true,
+   "in_government": false,
+   "past_government": "Morrison Coalition Government (2018\u201319)",
    "last_activity": "2022-05-21",
    "inactive_days": 0,
    "milestones": [],
@@ -6048,7 +6098,16 @@
     "did_not_work": 0,
     "unsupported": 0
    },
-   "similar_elsewhere": []
+   "similar_elsewhere": [
+    {
+     "id": "nsw-lib-set-up-a-permanent-independent-anti-corruption-commission-ic",
+     "title": "Set up a permanent, independent anti-corruption commission (ICAC)",
+     "jurisdiction": "NSW",
+     "party": "lib",
+     "status": "Delivered",
+     "made_on": "1988-03-19"
+    }
+   ]
   },
   "fed-lib-return-the-budget-to-surplus-in-2019-20": {
    "id": "fed-lib-return-the-budget-to-surplus-in-2019-20",
@@ -6077,7 +6136,8 @@
    "confidence_band": "Moderate",
    "needs_primary_source": true,
    "tried_elsewhere": [],
-   "in_government": true,
+   "in_government": false,
+   "past_government": "Morrison Coalition Government",
    "last_activity": "2020-07-23",
    "inactive_days": 0,
    "milestones": [],
@@ -6188,7 +6248,8 @@
    "confidence_band": "Moderate",
    "needs_primary_source": true,
    "tried_elsewhere": [],
-   "in_government": true,
+   "in_government": false,
+   "past_government": "Albanese Labor Government (term 1)",
    "last_activity": "2022-05-23",
    "inactive_days": 0,
    "milestones": [],
@@ -6270,6 +6331,1695 @@
     "did_not_work": 0,
     "unsupported": 0
    },
+   "similar_elsewhere": [
+    {
+     "id": "nsw-lib-set-up-a-permanent-independent-anti-corruption-commission-ic",
+     "title": "Set up a permanent, independent anti-corruption commission (ICAC)",
+     "jurisdiction": "NSW",
+     "party": "lib",
+     "status": "Delivered",
+     "made_on": "1988-03-19"
+    }
+   ]
+  },
+  "nsw-lib-set-up-a-permanent-independent-anti-corruption-commission-ic": {
+   "id": "nsw-lib-set-up-a-permanent-independent-anti-corruption-commission-ic",
+   "title": "Set up a permanent, independent anti-corruption commission (ICAC)",
+   "jurisdiction": "NSW",
+   "party": "lib",
+   "portfolio": "Integrity",
+   "topics": [
+    "integrity"
+   ],
+   "issues": [
+    "integrity"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "1988-03-19",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Delivered",
+   "board_column": "Delivered",
+   "outcome": null,
+   "delivered_on": "1989-03-13",
+   "last_change": "1989-03-13",
+   "days_overdue": 0,
+   "confidence": 61.2,
+   "confidence_band": "Moderate",
+   "needs_primary_source": true,
+   "tried_elsewhere": [],
+   "in_government": false,
+   "past_government": "Greiner Liberal\u2013National Government",
+   "last_activity": "1989-03-13",
+   "inactive_days": 0,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://www.parliament.nsw.gov.au/researchpapers/Documents/The%20Independent%20Commission%20Against%20Corruption%20-%20An%20Overview.pdf",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "1988-03-19",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "Delivered",
+     "outcome": null,
+     "date": "1989-03-13",
+     "reason": "Initial research: The ICAC began operating in March 1989 under the Independent Commission Against Corruption Act 1988. Source is the government's own statement.",
+     "approved_by": "initial research (sourced)",
+     "automatic": false,
+     "evidence_source_ids": [
+      318
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 318,
+     "title": "The ICAC began operating in March 1989 under the Independent Commission Against Corruption Act 1988.",
+     "url": "https://www.aph.gov.au/binaries/senate/pubs/pops/pop21/c01.pdf",
+     "publisher": "aph.gov.au",
+     "kind": "ministerial_release",
+     "published_at": "1989-03-13",
+     "reliability": 61.2,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 70.0,
+       "I": 40.0,
+       "H": 95.0,
+       "C": 20.0,
+       "X": 50.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 61.2,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": null,
+     "label": null,
+     "government_claim": true,
+     "relation": null,
+     "ai_summary": "The ICAC began operating in March 1989 under the Independent Commission Against Corruption Act 1988.",
+     "ai_quote": null,
+     "figures": []
+    }
+   ],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": [
+    {
+     "id": "fed-lib-set-up-a-commonwealth-integrity-commission",
+     "title": "Set up a Commonwealth Integrity Commission",
+     "jurisdiction": "FED",
+     "party": "lib",
+     "status": "Broken",
+     "made_on": "2018-12-13"
+    },
+    {
+     "id": "fed-alp-legislate-a-national-anti-corruption-commission-by-the-end-o",
+     "title": "Legislate a National Anti-Corruption Commission by the end of 2022",
+     "jurisdiction": "FED",
+     "party": "alp",
+     "status": "Delivered",
+     "made_on": "2022-05-21"
+    }
+   ]
+  },
+  "nsw-alp-remove-the-tolls-on-the-m4-m5-and-f6": {
+   "id": "nsw-alp-remove-the-tolls-on-the-m4-m5-and-f6",
+   "title": "Remove the tolls on the M4, M5 and F6",
+   "jurisdiction": "NSW",
+   "party": "alp",
+   "portfolio": "Roads",
+   "topics": [
+    "roads"
+   ],
+   "issues": [
+    "transport",
+    "cost-of-living"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "1995-03-25",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Partly delivered",
+   "board_column": "Partly delivered",
+   "outcome": null,
+   "delivered_on": "1995-12-31",
+   "last_change": "1995-12-31",
+   "days_overdue": 0,
+   "confidence": 64.0,
+   "confidence_band": "Moderate",
+   "needs_primary_source": false,
+   "tried_elsewhere": [],
+   "in_government": false,
+   "past_government": "Carr Labor Government",
+   "last_activity": "1995-12-31",
+   "inactive_days": 0,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://www.illawarramercury.com.au/story/6334423/the-day-waterfalls-f6-toll-came-to-an-end/",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "1995-03-25",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "Partly delivered",
+     "outcome": null,
+     "date": "1995-12-31",
+     "reason": "Initial research: Only the F6 toll was removed (in 1995); the government said tax problems stopped it removing the M4 and M5 tolls, which were private toll roads.",
+     "approved_by": "initial research (sourced)",
+     "automatic": false,
+     "evidence_source_ids": [
+      319
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 319,
+     "title": "Only the F6 toll was removed (in 1995); the government said tax problems stopped it removing the M4 and M5 tolls, which were private toll roads.",
+     "url": "https://www.illawarramercury.com.au/story/6334423/the-day-waterfalls-f6-toll-came-to-an-end/",
+     "publisher": "illawarramercury.com.au",
+     "kind": "news",
+     "published_at": "1995-12-31",
+     "reliability": 64.0,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 70.0,
+       "I": 100.0,
+       "H": 50.0,
+       "C": 20.0,
+       "X": 25.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 64.0,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": null,
+     "label": null,
+     "government_claim": false,
+     "relation": null,
+     "ai_summary": "Only the F6 toll was removed (in 1995); the government said tax problems stopped it removing the M4 and M5 tolls, which were private toll roads.",
+     "ai_quote": null,
+     "figures": []
+    }
+   ],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
+  },
+  "nsw-lib-build-the-north-west-rail-link": {
+   "id": "nsw-lib-build-the-north-west-rail-link",
+   "title": "Build the North West Rail Link",
+   "jurisdiction": "NSW",
+   "party": "lib",
+   "portfolio": "Transport",
+   "topics": [
+    "transport"
+   ],
+   "issues": [
+    "transport",
+    "housing"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "2011-03-26",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Delivered",
+   "board_column": "Delivered",
+   "outcome": null,
+   "delivered_on": "2019-05-26",
+   "last_change": "2019-05-26",
+   "days_overdue": 0,
+   "confidence": 68.5,
+   "confidence_band": "Moderate",
+   "needs_primary_source": true,
+   "tried_elsewhere": [],
+   "in_government": false,
+   "past_government": "O'Farrell Liberal\u2013National Government",
+   "last_activity": "2019-05-26",
+   "inactive_days": 0,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://en.wikipedia.org/wiki/Sydney_Metro_Northwest",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2011-03-26",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "Delivered",
+     "outcome": null,
+     "date": "2019-05-26",
+     "reason": "Initial research: Opened on 26 May 2019, built as a driverless metro rather than the extension of the existing network first promised.",
+     "approved_by": "initial research (sourced)",
+     "automatic": false,
+     "evidence_source_ids": [
+      320
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 320,
+     "title": "Opened on 26 May 2019, built as a driverless metro rather than the extension of the existing network first promised.",
+     "url": "https://en.wikipedia.org/wiki/Sydney_Metro_Northwest",
+     "publisher": "en.wikipedia.org",
+     "kind": "analysis",
+     "published_at": "2019-05-26",
+     "reliability": 68.5,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 75.0,
+       "I": 100.0,
+       "H": 70.0,
+       "C": 20.0,
+       "X": 25.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 68.5,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": null,
+     "label": null,
+     "government_claim": false,
+     "relation": null,
+     "ai_summary": "Opened on 26 May 2019, built as a driverless metro rather than the extension of the existing network first promised.",
+     "ai_quote": null,
+     "figures": []
+    }
+   ],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": [
+    {
+     "id": "vic-alp-don-t-build-the-east-west-link",
+     "title": "Don't build the East West Link",
+     "jurisdiction": "VIC",
+     "party": "alp",
+     "status": "Delivered",
+     "made_on": "2014-11-29"
+    }
+   ]
+  },
+  "vic-alp-remove-50-level-crossings-by-2022": {
+   "id": "vic-alp-remove-50-level-crossings-by-2022",
+   "title": "Remove 50 level crossings by 2022",
+   "jurisdiction": "VIC",
+   "party": "alp",
+   "portfolio": "Transport",
+   "topics": [
+    "transport"
+   ],
+   "issues": [
+    "transport"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "2014-11-29",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Delivered",
+   "board_column": "Delivered",
+   "outcome": null,
+   "delivered_on": "2021-11-21",
+   "last_change": "2021-11-21",
+   "days_overdue": 0,
+   "confidence": 61.2,
+   "confidence_band": "Moderate",
+   "needs_primary_source": true,
+   "tried_elsewhere": [],
+   "in_government": false,
+   "past_government": "Andrews Labor Government",
+   "last_activity": "2021-11-21",
+   "inactive_days": 0,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://www.premier.vic.gov.au/site-4/level-crossing-removals-are-labors-priority",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2014-11-29",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "Delivered",
+     "outcome": null,
+     "date": "2021-11-21",
+     "reason": "Initial research: The 50th crossing was removed in November 2021, a year early (government's own statement). Source is the government's own statement.",
+     "approved_by": "initial research (sourced)",
+     "automatic": false,
+     "evidence_source_ids": [
+      321
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 321,
+     "title": "The 50th crossing was removed in November 2021, a year early (government's own statement).",
+     "url": "https://www.premier.vic.gov.au/keeping-our-promises-50-level-crossings-gone-good",
+     "publisher": "premier.vic.gov.au",
+     "kind": "ministerial_release",
+     "published_at": "2021-11-21",
+     "reliability": 61.2,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 70.0,
+       "I": 40.0,
+       "H": 95.0,
+       "C": 20.0,
+       "X": 50.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 61.2,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": null,
+     "label": null,
+     "government_claim": true,
+     "relation": null,
+     "ai_summary": "The 50th crossing was removed in November 2021, a year early (government's own statement).",
+     "ai_quote": null,
+     "figures": []
+    }
+   ],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": [
+    {
+     "id": "nsw-alp-remove-the-tolls-on-the-m4-m5-and-f6",
+     "title": "Remove the tolls on the M4, M5 and F6",
+     "jurisdiction": "NSW",
+     "party": "alp",
+     "status": "Partly delivered",
+     "made_on": "1995-03-25"
+    }
+   ]
+  },
+  "vic-alp-don-t-build-the-east-west-link": {
+   "id": "vic-alp-don-t-build-the-east-west-link",
+   "title": "Don't build the East West Link",
+   "jurisdiction": "VIC",
+   "party": "alp",
+   "portfolio": "Transport",
+   "topics": [
+    "transport"
+   ],
+   "issues": [
+    "transport"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "2014-11-29",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Delivered",
+   "board_column": "Delivered",
+   "outcome": null,
+   "delivered_on": "2014-12-12",
+   "last_change": "2014-12-12",
+   "days_overdue": 0,
+   "confidence": 61.2,
+   "confidence_band": "Moderate",
+   "needs_primary_source": true,
+   "tried_elsewhere": [],
+   "in_government": false,
+   "past_government": "Andrews Labor Government",
+   "last_activity": "2014-12-12",
+   "inactive_days": 0,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://www.premier.vic.gov.au/site-4/level-crossing-removals-are-labors-priority",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2014-11-29",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "Delivered",
+     "outcome": null,
+     "date": "2014-12-12",
+     "reason": "Initial research: Works were suspended in December 2014 and the contract later cancelled. Source is the government's own statement.",
+     "approved_by": "initial research (sourced)",
+     "automatic": false,
+     "evidence_source_ids": [
+      322
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 322,
+     "title": "Works were suspended in December 2014 and the contract later cancelled.",
+     "url": "https://www.premier.vic.gov.au/site-4/level-crossing-removals-are-labors-priority",
+     "publisher": "premier.vic.gov.au",
+     "kind": "ministerial_release",
+     "published_at": "2014-12-12",
+     "reliability": 61.2,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 70.0,
+       "I": 40.0,
+       "H": 95.0,
+       "C": 20.0,
+       "X": 50.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 61.2,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": null,
+     "label": null,
+     "government_claim": true,
+     "relation": null,
+     "ai_summary": "Works were suspended in December 2014 and the contract later cancelled.",
+     "ai_quote": null,
+     "figures": []
+    }
+   ],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": [
+    {
+     "id": "nsw-lib-build-the-north-west-rail-link",
+     "title": "Build the North West Rail Link",
+     "jurisdiction": "NSW",
+     "party": "lib",
+     "status": "Delivered",
+     "made_on": "2011-03-26"
+    }
+   ]
+  },
+  "qld-alp-implement-the-fitzgerald-inquiry-s-anti-corruption-and-elect": {
+   "id": "qld-alp-implement-the-fitzgerald-inquiry-s-anti-corruption-and-elect",
+   "title": "Implement the Fitzgerald Inquiry's anti-corruption and electoral reforms",
+   "jurisdiction": "QLD",
+   "party": "alp",
+   "portfolio": "Integrity",
+   "topics": [
+    "integrity"
+   ],
+   "issues": [
+    "integrity",
+    "crime-justice"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "1989-12-02",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Delivered",
+   "board_column": "Delivered",
+   "outcome": null,
+   "delivered_on": "1992-09-19",
+   "last_change": "1992-09-19",
+   "days_overdue": 0,
+   "confidence": 68.5,
+   "confidence_band": "Moderate",
+   "needs_primary_source": true,
+   "tried_elsewhere": [],
+   "in_government": false,
+   "past_government": "Goss Labor Government",
+   "last_activity": "1992-09-19",
+   "inactive_days": 0,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://en.wikipedia.org/wiki/Fitzgerald_Inquiry",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "1989-12-02",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "Delivered",
+     "outcome": null,
+     "date": "1992-09-19",
+     "reason": "Initial research: The Goss government implemented the inquiry's recommendations, including electoral reform used at the 1992 election.",
+     "approved_by": "initial research (sourced)",
+     "automatic": false,
+     "evidence_source_ids": [
+      323
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 323,
+     "title": "The Goss government implemented the inquiry's recommendations, including electoral reform used at the 1992 election.",
+     "url": "https://en.wikipedia.org/wiki/Fitzgerald_Inquiry",
+     "publisher": "en.wikipedia.org",
+     "kind": "analysis",
+     "published_at": "1992-09-19",
+     "reliability": 68.5,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 75.0,
+       "I": 100.0,
+       "H": 70.0,
+       "C": 20.0,
+       "X": 25.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 68.5,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": null,
+     "label": null,
+     "government_claim": false,
+     "relation": null,
+     "ai_summary": "The Goss government implemented the inquiry's recommendations, including electoral reform used at the 1992 election.",
+     "ai_quote": null,
+     "figures": []
+    }
+   ],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
+  },
+  "qld-lnp-public-servants-have-nothing-to-fear-from-an-lnp-government": {
+   "id": "qld-lnp-public-servants-have-nothing-to-fear-from-an-lnp-government",
+   "title": "Public servants have 'nothing to fear' from an LNP government",
+   "jurisdiction": "QLD",
+   "party": "lnp",
+   "portfolio": "Public service",
+   "topics": [
+    "public service"
+   ],
+   "issues": [
+    "budget-tax",
+    "jobs-economy"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "2012-03-24",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Broken",
+   "board_column": "Off track",
+   "outcome": null,
+   "delivered_on": null,
+   "last_change": "2012-09-11",
+   "days_overdue": 0,
+   "confidence": 61.2,
+   "confidence_band": "Moderate",
+   "needs_primary_source": true,
+   "tried_elsewhere": [],
+   "in_government": false,
+   "past_government": "Newman LNP Government",
+   "last_activity": "2012-09-11",
+   "inactive_days": 0,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://documents.parliament.qld.gov.au/speeches/spk2013/Annastacia_Palaszczuk-Inala-20130806-618162832665.pdf",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2012-03-24",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "Broken",
+     "outcome": null,
+     "date": "2012-09-11",
+     "reason": "Initial research: The 2012 Budget removed about 14,000 public sector positions; the Premier said staff could choose redeployment or redundancy rather than being sacked. Source is the government's own statement.",
+     "approved_by": "initial research (sourced)",
+     "automatic": false,
+     "evidence_source_ids": [
+      324
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 324,
+     "title": "The 2012 Budget removed about 14,000 public sector positions; the Premier said staff could choose redeployment or redundancy rather than being sacked.",
+     "url": "https://documents.parliament.qld.gov.au/speeches/spk2012/Campbell%20Newman%20spk%20Ashgrove%202012_09_14_10.pdf",
+     "publisher": "documents.parliament.qld.gov.au",
+     "kind": "ministerial_release",
+     "published_at": "2012-09-11",
+     "reliability": 61.2,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 70.0,
+       "I": 40.0,
+       "H": 95.0,
+       "C": 20.0,
+       "X": 50.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 61.2,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": null,
+     "label": null,
+     "government_claim": true,
+     "relation": null,
+     "ai_summary": "The 2012 Budget removed about 14,000 public sector positions; the Premier said staff could choose redeployment or redundancy rather than being sacked.",
+     "ai_quote": null,
+     "figures": []
+    }
+   ],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
+  },
+  "wa-lib-build-the-max-light-rail-line-to-mirrabooka": {
+   "id": "wa-lib-build-the-max-light-rail-line-to-mirrabooka",
+   "title": "Build the MAX light rail line to Mirrabooka",
+   "jurisdiction": "WA",
+   "party": "lib",
+   "portfolio": "Transport",
+   "topics": [
+    "transport"
+   ],
+   "issues": [
+    "transport"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "2013-03-09",
+   "deadline": null,
+   "cost_aud": 1800000000.0,
+   "status": "Broken",
+   "board_column": "Off track",
+   "outcome": null,
+   "delivered_on": null,
+   "last_change": "2016-06-01",
+   "days_overdue": 0,
+   "confidence": 68.5,
+   "confidence_band": "Moderate",
+   "needs_primary_source": true,
+   "tried_elsewhere": [],
+   "in_government": false,
+   "past_government": "Barnett Liberal Government",
+   "last_activity": "2016-06-01",
+   "inactive_days": 0,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://www.railwaygazette.com/perth-light-rail-project-put-back-three-years/39024.article",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2013-03-09",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "Broken",
+     "outcome": null,
+     "date": "2016-06-01",
+     "reason": "Initial research: Deferred in December 2013 and cancelled in June 2016; the Premier conceded it was a broken promise.",
+     "approved_by": "initial research (sourced)",
+     "automatic": false,
+     "evidence_source_ids": [
+      325
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 325,
+     "title": "Deferred in December 2013 and cancelled in June 2016; the Premier conceded it was a broken promise.",
+     "url": "https://en.wikipedia.org/wiki/Metro_Area_Express_(Perth)",
+     "publisher": "en.wikipedia.org",
+     "kind": "analysis",
+     "published_at": "2016-06-01",
+     "reliability": 68.5,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 75.0,
+       "I": 100.0,
+       "H": 70.0,
+       "C": 20.0,
+       "X": 25.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 68.5,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": null,
+     "label": null,
+     "government_claim": false,
+     "relation": null,
+     "ai_summary": "Deferred in December 2013 and cancelled in June 2016; the Premier conceded it was a broken promise.",
+     "ai_quote": null,
+     "figures": []
+    }
+   ],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": [
+    {
+     "id": "act-alp-build-stage-1-of-a-canberra-light-rail-network",
+     "title": "Build Stage 1 of a Canberra light rail network",
+     "jurisdiction": "ACT",
+     "party": "alp",
+     "status": "Delivered",
+     "made_on": "2012-10-20"
+    },
+    {
+     "id": "act-alp-extend-light-rail-from-civic-to-woden",
+     "title": "Extend light rail from Civic to Woden",
+     "jurisdiction": "ACT",
+     "party": "alp",
+     "status": "In progress",
+     "made_on": "2024-10-19"
+    },
+    {
+     "id": "nsw-lib-build-the-north-west-rail-link",
+     "title": "Build the North West Rail Link",
+     "jurisdiction": "NSW",
+     "party": "lib",
+     "status": "Delivered",
+     "made_on": "2011-03-26"
+    }
+   ]
+  },
+  "wa-lib-build-a-rail-line-to-perth-airport-and-forrestfield": {
+   "id": "wa-lib-build-a-rail-line-to-perth-airport-and-forrestfield",
+   "title": "Build a rail line to Perth Airport and Forrestfield",
+   "jurisdiction": "WA",
+   "party": "lib",
+   "portfolio": "Transport",
+   "topics": [
+    "transport"
+   ],
+   "issues": [
+    "transport"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "2013-03-09",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Delivered",
+   "board_column": "Delivered",
+   "outcome": null,
+   "delivered_on": "2022-10-09",
+   "last_change": "2022-10-09",
+   "days_overdue": 0,
+   "confidence": 68.5,
+   "confidence_band": "Moderate",
+   "needs_primary_source": true,
+   "tried_elsewhere": [],
+   "in_government": false,
+   "past_government": "Barnett Liberal Government",
+   "last_activity": "2022-10-09",
+   "inactive_days": 0,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://www.sbs.com.au/news/article/scepticism-over-wa-libs-rail-track-record/o99layrw1",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2013-03-09",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "Delivered",
+     "outcome": null,
+     "date": "2022-10-09",
+     "reason": "Initial research: Started under this government and finished by the next one; the line opened in October 2022.",
+     "approved_by": "initial research (sourced)",
+     "automatic": false,
+     "evidence_source_ids": [
+      326
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 326,
+     "title": "Started under this government and finished by the next one; the line opened in October 2022.",
+     "url": "https://en.wikipedia.org/wiki/Airport_line,_Perth",
+     "publisher": "en.wikipedia.org",
+     "kind": "analysis",
+     "published_at": "2022-10-09",
+     "reliability": 68.5,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 75.0,
+       "I": 100.0,
+       "H": 70.0,
+       "C": 20.0,
+       "X": 25.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 68.5,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": null,
+     "label": null,
+     "government_claim": false,
+     "relation": null,
+     "ai_summary": "Started under this government and finished by the next one; the line opened in October 2022.",
+     "ai_quote": null,
+     "figures": []
+    }
+   ],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": [
+    {
+     "id": "nsw-lib-build-the-north-west-rail-link",
+     "title": "Build the North West Rail Link",
+     "jurisdiction": "NSW",
+     "party": "lib",
+     "status": "Delivered",
+     "made_on": "2011-03-26"
+    }
+   ]
+  },
+  "wa-alp-keep-western-power-in-public-hands-no-partial-sale": {
+   "id": "wa-alp-keep-western-power-in-public-hands-no-partial-sale",
+   "title": "Keep Western Power in public hands (no partial sale)",
+   "jurisdiction": "WA",
+   "party": "alp",
+   "portfolio": "Energy",
+   "topics": [
+    "energy"
+   ],
+   "issues": [
+    "energy-climate",
+    "budget-tax"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "2017-03-11",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Delivered",
+   "board_column": "Delivered",
+   "outcome": null,
+   "delivered_on": "2017-03-12",
+   "last_change": "2017-03-12",
+   "days_overdue": 0,
+   "confidence": 64.0,
+   "confidence_band": "Moderate",
+   "needs_primary_source": true,
+   "tried_elsewhere": [],
+   "in_government": false,
+   "past_government": "McGowan Labor Government",
+   "last_activity": "2017-03-17",
+   "inactive_days": 0,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://www.hawkerbritton.com/wp-content/uploads/2017/03/Hawker-Britton-Occasional-Paper_-West-Australian-election-results-and-McGowan-Government%E2%80%99s-priorities-and-policies.pdf",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2017-03-11",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "Delivered",
+     "outcome": null,
+     "date": "2017-03-12",
+     "reason": "Initial research: The proposed 51% sale was dropped after the election and Western Power stayed publicly owned.",
+     "approved_by": "initial research (sourced)",
+     "automatic": false,
+     "evidence_source_ids": [
+      327
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 327,
+     "title": "The proposed 51% sale was dropped after the election and Western Power stayed publicly owned.",
+     "url": "https://www.sbs.com.au/news/article/wa-wakes-to-a-powerful-labor-govt/n3f4ujc9v",
+     "publisher": "sbs.com.au",
+     "kind": "news",
+     "published_at": "2017-03-12",
+     "reliability": 64.0,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 70.0,
+       "I": 100.0,
+       "H": 50.0,
+       "C": 20.0,
+       "X": 25.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 64.0,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": null,
+     "label": null,
+     "government_claim": false,
+     "relation": null,
+     "ai_summary": "The proposed 51% sale was dropped after the election and Western Power stayed publicly owned.",
+     "ai_quote": null,
+     "figures": []
+    }
+   ],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
+  },
+  "sa-lib-abolish-payroll-tax-for-small-businesses-with-payrolls-up-to": {
+   "id": "sa-lib-abolish-payroll-tax-for-small-businesses-with-payrolls-up-to",
+   "title": "Abolish payroll tax for small businesses with payrolls up to $1.5 million",
+   "jurisdiction": "SA",
+   "party": "lib",
+   "portfolio": "Tax",
+   "topics": [
+    "tax"
+   ],
+   "issues": [
+    "budget-tax",
+    "jobs-economy"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "2018-03-17",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Delivered",
+   "board_column": "Delivered",
+   "outcome": null,
+   "delivered_on": "2019-01-01",
+   "last_change": "2019-01-01",
+   "days_overdue": 0,
+   "confidence": 61.2,
+   "confidence_band": "Moderate",
+   "needs_primary_source": true,
+   "tried_elsewhere": [],
+   "in_government": false,
+   "past_government": "Marshall Liberal Government",
+   "last_activity": "2019-01-01",
+   "inactive_days": 0,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://hansardsearch.parliament.sa.gov.au/daily/lh/2018-06-20/46",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2018-03-17",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "Delivered",
+     "outcome": null,
+     "date": "2019-01-01",
+     "reason": "Initial research: Legislated in 2018 and in effect from 1 January 2019 (Premier's statement to Parliament). Source is the government's own statement.",
+     "approved_by": "initial research (sourced)",
+     "automatic": false,
+     "evidence_source_ids": [
+      328
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 328,
+     "title": "Legislated in 2018 and in effect from 1 January 2019 (Premier's statement to Parliament).",
+     "url": "https://hansardsearch.parliament.sa.gov.au/daily/lh/2018-12-06/23",
+     "publisher": "hansardsearch.parliament.sa.gov.au",
+     "kind": "ministerial_release",
+     "published_at": "2019-01-01",
+     "reliability": 61.2,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 70.0,
+       "I": 40.0,
+       "H": 95.0,
+       "C": 20.0,
+       "X": 50.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 61.2,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": null,
+     "label": null,
+     "government_claim": true,
+     "relation": null,
+     "ai_summary": "Legislated in 2018 and in effect from 1 January 2019 (Premier's statement to Parliament).",
+     "ai_quote": null,
+     "figures": []
+    }
+   ],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": [
+    {
+     "id": "fed-lib-cut-company-tax-to-25-for-all-businesses",
+     "title": "Cut company tax to 25% for all businesses",
+     "jurisdiction": "FED",
+     "party": "lib",
+     "status": "Partly delivered",
+     "made_on": "2016-07-02"
+    }
+   ]
+  },
+  "tas-lib-tear-up-the-tasmanian-forest-agreement": {
+   "id": "tas-lib-tear-up-the-tasmanian-forest-agreement",
+   "title": "Tear up the Tasmanian Forest Agreement",
+   "jurisdiction": "TAS",
+   "party": "lib",
+   "portfolio": "Forestry",
+   "topics": [
+    "forestry"
+   ],
+   "issues": [
+    "environment",
+    "jobs-economy"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "2014-03-15",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Delivered",
+   "board_column": "Delivered",
+   "outcome": null,
+   "delivered_on": "2014-09-25",
+   "last_change": "2014-09-25",
+   "days_overdue": 0,
+   "confidence": 61.2,
+   "confidence_band": "Moderate",
+   "needs_primary_source": true,
+   "tried_elsewhere": [],
+   "in_government": false,
+   "past_government": "Hodgman Liberal Government",
+   "last_activity": "2014-09-25",
+   "inactive_days": 0,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://www.sbs.com.au/news/article/libs-to-form-government-in-tasmania/cpg2e8s9p",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2014-03-15",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "Delivered",
+     "outcome": null,
+     "date": "2014-09-25",
+     "reason": "Initial research: The Forestry (Rebuilding the Forest Industry) Act 2014 repealed the agreement's Act (Royal Assent 25 September 2014). Source is the government's own statement.",
+     "approved_by": "initial research (sourced)",
+     "automatic": false,
+     "evidence_source_ids": [
+      329
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 329,
+     "title": "The Forestry (Rebuilding the Forest Industry) Act 2014 repealed the agreement's Act (Royal Assent 25 September 2014).",
+     "url": "https://www.legislation.tas.gov.au/view/whole/html/asmade/act-2014-012",
+     "publisher": "legislation.tas.gov.au",
+     "kind": "ministerial_release",
+     "published_at": "2014-09-25",
+     "reliability": 61.2,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 70.0,
+       "I": 40.0,
+       "H": 95.0,
+       "C": 20.0,
+       "X": 50.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 61.2,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": null,
+     "label": null,
+     "government_claim": true,
+     "relation": null,
+     "ai_summary": "The Forestry (Rebuilding the Forest Industry) Act 2014 repealed the agreement's Act (Royal Assent 25 September 2014).",
+     "ai_quote": null,
+     "figures": []
+    }
+   ],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
+  },
+  "act-alp-build-stage-1-of-a-canberra-light-rail-network": {
+   "id": "act-alp-build-stage-1-of-a-canberra-light-rail-network",
+   "title": "Build Stage 1 of a Canberra light rail network",
+   "jurisdiction": "ACT",
+   "party": "alp",
+   "portfolio": "Transport",
+   "topics": [
+    "transport"
+   ],
+   "issues": [
+    "transport"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "2012-10-20",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Delivered",
+   "board_column": "Delivered",
+   "outcome": null,
+   "delivered_on": "2019-04-20",
+   "last_change": "2019-04-20",
+   "days_overdue": 0,
+   "confidence": 61.2,
+   "confidence_band": "Moderate",
+   "needs_primary_source": true,
+   "tried_elsewhere": [],
+   "in_government": false,
+   "past_government": "Gallagher Labor Government",
+   "last_activity": "2019-04-20",
+   "inactive_days": 0,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://hansard.act.gov.au/hansard/8th-assembly/2015/HTML/week05/1444.htm",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2012-10-20",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "Delivered",
+     "outcome": null,
+     "date": "2019-04-20",
+     "reason": "Initial research: Gungahlin to the City line opened on 20 April 2019, under the following Barr government. Source is the government's own statement.",
+     "approved_by": "initial research (sourced)",
+     "automatic": false,
+     "evidence_source_ids": [
+      330
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 330,
+     "title": "Gungahlin to the City line opened on 20 April 2019, under the following Barr government.",
+     "url": "https://hansard.act.gov.au/hansard/9th-assembly/2019/HTML/week05/1561.htm",
+     "publisher": "hansard.act.gov.au",
+     "kind": "ministerial_release",
+     "published_at": "2019-04-20",
+     "reliability": 61.2,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 70.0,
+       "I": 40.0,
+       "H": 95.0,
+       "C": 20.0,
+       "X": 50.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 61.2,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": null,
+     "label": null,
+     "government_claim": true,
+     "relation": null,
+     "ai_summary": "Gungahlin to the City line opened on 20 April 2019, under the following Barr government.",
+     "ai_quote": null,
+     "figures": []
+    }
+   ],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": [
+    {
+     "id": "wa-lib-build-the-max-light-rail-line-to-mirrabooka",
+     "title": "Build the MAX light rail line to Mirrabooka",
+     "jurisdiction": "WA",
+     "party": "lib",
+     "status": "Broken",
+     "made_on": "2013-03-09"
+    },
+    {
+     "id": "nsw-lib-build-the-north-west-rail-link",
+     "title": "Build the North West Rail Link",
+     "jurisdiction": "NSW",
+     "party": "lib",
+     "status": "Delivered",
+     "made_on": "2011-03-26"
+    }
+   ]
+  },
+  "nt-alp-a-moratorium-on-fracking-and-an-independent-scientific-inqui": {
+   "id": "nt-alp-a-moratorium-on-fracking-and-an-independent-scientific-inqui",
+   "title": "A moratorium on fracking and an independent scientific inquiry",
+   "jurisdiction": "NT",
+   "party": "alp",
+   "portfolio": "Environment",
+   "topics": [
+    "environment"
+   ],
+   "issues": [
+    "environment",
+    "energy-climate"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "2016-08-27",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Delivered",
+   "board_column": "Delivered",
+   "outcome": null,
+   "delivered_on": "2018-04-17",
+   "last_change": "2018-04-17",
+   "days_overdue": 0,
+   "confidence": 61.2,
+   "confidence_band": "Moderate",
+   "needs_primary_source": true,
+   "tried_elsewhere": [],
+   "in_government": false,
+   "past_government": "Gunner Labor Government",
+   "last_activity": "2018-04-17",
+   "inactive_days": 0,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://newsroom.nt.gov.au/article?id=21262",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2016-08-27",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "Delivered",
+     "outcome": null,
+     "date": "2018-04-17",
+     "reason": "Initial research: The moratorium and inquiry went ahead; the government accepted all 135 recommendations and lifted the moratorium in April 2018. Source is the government's own statement.",
+     "approved_by": "initial research (sourced)",
+     "automatic": false,
+     "evidence_source_ids": [
+      331
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 331,
+     "title": "The moratorium and inquiry went ahead; the government accepted all 135 recommendations and lifted the moratorium in April 2018.",
+     "url": "https://hydraulicfracturing.nt.gov.au/about/government-accepts-all-recommendations-of-the-inquiry",
+     "publisher": "hydraulicfracturing.nt.gov.au",
+     "kind": "ministerial_release",
+     "published_at": "2018-04-17",
+     "reliability": 61.2,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 70.0,
+       "I": 40.0,
+       "H": 95.0,
+       "C": 20.0,
+       "X": 50.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 61.2,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": null,
+     "label": null,
+     "government_claim": true,
+     "relation": null,
+     "ai_summary": "The moratorium and inquiry went ahead; the government accepted all 135 recommendations and lifted the moratorium in April 2018.",
+     "ai_quote": null,
+     "figures": []
+    }
+   ],
+   "comparisons": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
    "similar_elsewhere": []
   }
  },
@@ -6325,6 +8075,7 @@
         "England"
        ],
        "in_government": true,
+       "past_government": null,
        "last_activity": "2026-11-13",
        "inactive_days": 0,
        "milestones": [
@@ -6372,6 +8123,7 @@
         "New Zealand"
        ],
        "in_government": true,
+       "past_government": null,
        "last_activity": "2026-11-13",
        "inactive_days": 0,
        "milestones": [
@@ -6437,8 +8189,9 @@
        "needs_primary_source": false,
        "tried_elsewhere": [],
        "in_government": true,
+       "past_government": null,
        "last_activity": "2025-10-01",
-       "inactive_days": 430,
+       "inactive_days": 431,
        "milestones": []
       }
      ]
@@ -6478,6 +8231,7 @@
        "needs_primary_source": true,
        "tried_elsewhere": [],
        "in_government": true,
+       "past_government": null,
        "last_activity": "2023-09-19",
        "inactive_days": 0,
        "milestones": []
@@ -6510,6 +8264,7 @@
        "needs_primary_source": true,
        "tried_elsewhere": [],
        "in_government": true,
+       "past_government": null,
        "last_activity": "2024-03-25",
        "inactive_days": 0,
        "milestones": []
@@ -6542,6 +8297,7 @@
        "needs_primary_source": true,
        "tried_elsewhere": [],
        "in_government": true,
+       "past_government": null,
        "last_activity": "2023-09-19",
        "inactive_days": 0,
        "milestones": []
@@ -6574,6 +8330,7 @@
        "needs_primary_source": true,
        "tried_elsewhere": [],
        "in_government": true,
+       "past_government": null,
        "last_activity": "2023-09-19",
        "inactive_days": 0,
        "milestones": []
@@ -6631,8 +8388,9 @@
        "needs_primary_source": false,
        "tried_elsewhere": [],
        "in_government": true,
+       "past_government": null,
        "last_activity": "2026-11-28",
-       "inactive_days": 7,
+       "inactive_days": 8,
        "milestones": []
       },
       {
@@ -6663,8 +8421,9 @@
        "needs_primary_source": false,
        "tried_elsewhere": [],
        "in_government": true,
+       "past_government": null,
        "last_activity": "2026-11-28",
-       "inactive_days": 7,
+       "inactive_days": 8,
        "milestones": []
       },
       {
@@ -6695,8 +8454,9 @@
        "needs_primary_source": false,
        "tried_elsewhere": [],
        "in_government": true,
+       "past_government": null,
        "last_activity": "2026-11-28",
-       "inactive_days": 7,
+       "inactive_days": 8,
        "milestones": []
       },
       {
@@ -6727,8 +8487,9 @@
        "needs_primary_source": false,
        "tried_elsewhere": [],
        "in_government": true,
+       "past_government": null,
        "last_activity": "2026-11-28",
-       "inactive_days": 7,
+       "inactive_days": 8,
        "milestones": []
       },
       {
@@ -6757,8 +8518,9 @@
        "needs_primary_source": false,
        "tried_elsewhere": [],
        "in_government": true,
+       "past_government": null,
        "last_activity": "2026-11-28",
-       "inactive_days": 7,
+       "inactive_days": 8,
        "milestones": []
       }
      ]
@@ -6820,8 +8582,9 @@
      "needs_primary_source": false,
      "tried_elsewhere": [],
      "in_government": true,
+     "past_government": null,
      "last_activity": "2026-11-28",
-     "inactive_days": 7,
+     "inactive_days": 8,
      "milestones": []
     },
     {
@@ -6852,8 +8615,9 @@
      "needs_primary_source": false,
      "tried_elsewhere": [],
      "in_government": true,
+     "past_government": null,
      "last_activity": "2026-11-28",
-     "inactive_days": 7,
+     "inactive_days": 8,
      "milestones": []
     },
     {
@@ -6884,8 +8648,9 @@
      "needs_primary_source": false,
      "tried_elsewhere": [],
      "in_government": true,
+     "past_government": null,
      "last_activity": "2026-11-28",
-     "inactive_days": 7,
+     "inactive_days": 8,
      "milestones": []
     },
     {
@@ -6916,8 +8681,9 @@
      "needs_primary_source": false,
      "tried_elsewhere": [],
      "in_government": true,
+     "past_government": null,
      "last_activity": "2026-11-28",
-     "inactive_days": 7,
+     "inactive_days": 8,
      "milestones": []
     },
     {
@@ -6946,8 +8712,9 @@
      "needs_primary_source": false,
      "tried_elsewhere": [],
      "in_government": true,
+     "past_government": null,
      "last_activity": "2026-11-28",
-     "inactive_days": 7,
+     "inactive_days": 8,
      "milestones": []
     }
    ]
@@ -6998,6 +8765,7 @@
        "needs_primary_source": true,
        "tried_elsewhere": [],
        "in_government": true,
+       "past_government": null,
        "last_activity": "2024-12-12",
        "inactive_days": 0,
        "milestones": []
@@ -7030,6 +8798,7 @@
        "needs_primary_source": true,
        "tried_elsewhere": [],
        "in_government": true,
+       "past_government": null,
        "last_activity": "2025-02-09",
        "inactive_days": 0,
        "milestones": []
@@ -7062,6 +8831,7 @@
        "needs_primary_source": true,
        "tried_elsewhere": [],
        "in_government": true,
+       "past_government": null,
        "last_activity": "2025-02-09",
        "inactive_days": 0,
        "milestones": []
@@ -7094,6 +8864,7 @@
        "needs_primary_source": true,
        "tried_elsewhere": [],
        "in_government": true,
+       "past_government": null,
        "last_activity": "2025-06-12",
        "inactive_days": 0,
        "milestones": []
@@ -7126,6 +8897,7 @@
        "needs_primary_source": true,
        "tried_elsewhere": [],
        "in_government": true,
+       "past_government": null,
        "last_activity": "2024-12-10",
        "inactive_days": 0,
        "milestones": []
@@ -7190,8 +8962,9 @@
        "needs_primary_source": false,
        "tried_elsewhere": [],
        "in_government": true,
+       "past_government": null,
        "last_activity": "2025-06-19",
-       "inactive_days": 534,
+       "inactive_days": 535,
        "milestones": []
       },
       {
@@ -7222,8 +8995,9 @@
        "needs_primary_source": false,
        "tried_elsewhere": [],
        "in_government": true,
+       "past_government": null,
        "last_activity": "2025-06-16",
-       "inactive_days": 537,
+       "inactive_days": 538,
        "milestones": []
       },
       {
@@ -7254,8 +9028,9 @@
        "needs_primary_source": false,
        "tried_elsewhere": [],
        "in_government": true,
+       "past_government": null,
        "last_activity": "2025-06-19",
-       "inactive_days": 534,
+       "inactive_days": 535,
        "milestones": []
       }
      ]
@@ -7295,6 +9070,7 @@
        "needs_primary_source": true,
        "tried_elsewhere": [],
        "in_government": true,
+       "past_government": null,
        "last_activity": "2025-06-18",
        "inactive_days": 0,
        "milestones": []
@@ -7357,8 +9133,9 @@
        "needs_primary_source": false,
        "tried_elsewhere": [],
        "in_government": true,
+       "past_government": null,
        "last_activity": "2026-06-04",
-       "inactive_days": 184,
+       "inactive_days": 185,
        "milestones": []
       },
       {
@@ -7389,8 +9166,9 @@
        "needs_primary_source": false,
        "tried_elsewhere": [],
        "in_government": true,
+       "past_government": null,
        "last_activity": "2026-06-04",
-       "inactive_days": 184,
+       "inactive_days": 185,
        "milestones": []
       }
      ]
@@ -7464,6 +9242,7 @@
        "needs_primary_source": true,
        "tried_elsewhere": [],
        "in_government": true,
+       "past_government": null,
        "last_activity": "2025-11-07",
        "inactive_days": 0,
        "milestones": []
@@ -7496,6 +9275,7 @@
        "needs_primary_source": true,
        "tried_elsewhere": [],
        "in_government": true,
+       "past_government": null,
        "last_activity": "2025-12-12",
        "inactive_days": 0,
        "milestones": []
@@ -7528,6 +9308,7 @@
        "needs_primary_source": true,
        "tried_elsewhere": [],
        "in_government": true,
+       "past_government": null,
        "last_activity": "2025-11-28",
        "inactive_days": 0,
        "milestones": []
@@ -7588,8 +9369,9 @@
        "needs_primary_source": false,
        "tried_elsewhere": [],
        "in_government": true,
+       "past_government": null,
        "last_activity": "2025-07-31",
-       "inactive_days": 492,
+       "inactive_days": 493,
        "milestones": []
       },
       {
@@ -7620,8 +9402,9 @@
        "needs_primary_source": false,
        "tried_elsewhere": [],
        "in_government": true,
+       "past_government": null,
        "last_activity": "2025-07-31",
-       "inactive_days": 492,
+       "inactive_days": 493,
        "milestones": []
       },
       {
@@ -7652,8 +9435,9 @@
        "needs_primary_source": false,
        "tried_elsewhere": [],
        "in_government": true,
+       "past_government": null,
        "last_activity": "2025-07-31",
-       "inactive_days": 492,
+       "inactive_days": 493,
        "milestones": []
       },
       {
@@ -7684,8 +9468,9 @@
        "needs_primary_source": false,
        "tried_elsewhere": [],
        "in_government": true,
+       "past_government": null,
        "last_activity": "2025-07-31",
-       "inactive_days": 492,
+       "inactive_days": 493,
        "milestones": []
       },
       {
@@ -7716,8 +9501,9 @@
        "needs_primary_source": false,
        "tried_elsewhere": [],
        "in_government": true,
+       "past_government": null,
        "last_activity": "2025-07-31",
-       "inactive_days": 492,
+       "inactive_days": 493,
        "milestones": []
       }
      ]
@@ -7757,6 +9543,7 @@
        "needs_primary_source": true,
        "tried_elsewhere": [],
        "in_government": true,
+       "past_government": null,
        "last_activity": "2025-07-31",
        "inactive_days": 0,
        "milestones": []
@@ -7789,6 +9576,7 @@
        "needs_primary_source": true,
        "tried_elsewhere": [],
        "in_government": true,
+       "past_government": null,
        "last_activity": "2025-07-31",
        "inactive_days": 0,
        "milestones": []
@@ -7859,6 +9647,7 @@
        "needs_primary_source": true,
        "tried_elsewhere": [],
        "in_government": true,
+       "past_government": null,
        "last_activity": "2024-10-16",
        "inactive_days": 0,
        "milestones": []
@@ -7891,6 +9680,7 @@
        "needs_primary_source": true,
        "tried_elsewhere": [],
        "in_government": true,
+       "past_government": null,
        "last_activity": "2024-10-18",
        "inactive_days": 0,
        "milestones": []
@@ -7923,6 +9713,7 @@
        "needs_primary_source": true,
        "tried_elsewhere": [],
        "in_government": true,
+       "past_government": null,
        "last_activity": "2024-10-01",
        "inactive_days": 0,
        "milestones": []
@@ -7951,7 +9742,7 @@
    "month": {
     "zoom": "month",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "2024-12",
@@ -8144,7 +9935,7 @@
    "quarter": {
     "zoom": "quarter",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "2024-Q4",
@@ -8257,7 +10048,7 @@
    "fy": {
     "zoom": "fy",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "FY2025",
@@ -8331,7 +10122,7 @@
    "year": {
     "zoom": "year",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "2024",
@@ -8414,7 +10205,7 @@
    "term": {
     "zoom": "term",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "2022-05-23",
@@ -8621,7 +10412,7 @@
       "start": 2025.3616438356164,
       "party": "alp",
       "leader": "Anthony Albanese",
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "status": "government",
       "delivery_rate": 100,
       "promises": 2
@@ -8654,14 +10445,14 @@
       "x": 2020.0
      }
     ],
-    "today": 2026.9260273972602
+    "today": 2026.9287671232876
    }
   },
   "NSW": {
    "month": {
     "zoom": "month",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "2023-03",
@@ -8921,7 +10712,7 @@
       "lane": "Education",
       "status": "In progress",
       "start": 2023.227397260274,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -8967,7 +10758,7 @@
    "quarter": {
     "zoom": "quarter",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "2023-Q1",
@@ -9077,7 +10868,7 @@
       "lane": "Education",
       "status": "In progress",
       "start": 2023.227397260274,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -9123,7 +10914,7 @@
    "fy": {
     "zoom": "fy",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "FY2023",
@@ -9178,7 +10969,7 @@
       "lane": "Education",
       "status": "In progress",
       "start": 2023.227397260274,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -9224,7 +11015,7 @@
    "year": {
     "zoom": "year",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "2023",
@@ -9274,7 +11065,7 @@
       "lane": "Education",
       "status": "In progress",
       "start": 2023.227397260274,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -9320,7 +11111,7 @@
    "term": {
     "zoom": "term",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "2021-10-05",
@@ -9360,7 +11151,7 @@
       "lane": "Education",
       "status": "In progress",
       "start": 2023.227397260274,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -9436,8 +11227,8 @@
       "leader": "Nick Greiner",
       "end": 1992.4781420765028,
       "status": "government",
-      "delivery_rate": null,
-      "promises": 0
+      "delivery_rate": 100,
+      "promises": 1
      },
      {
       "id": "term-46",
@@ -9458,8 +11249,8 @@
       "leader": "Bob Carr",
       "end": 2005.5863013698631,
       "status": "government",
-      "delivery_rate": null,
-      "promises": 0
+      "delivery_rate": 100,
+      "promises": 1
      },
      {
       "id": "term-48",
@@ -9502,8 +11293,8 @@
       "leader": "Barry O'Farrell",
       "end": 2014.3068493150686,
       "status": "government",
-      "delivery_rate": null,
-      "promises": 0
+      "delivery_rate": 100,
+      "promises": 1
      },
      {
       "id": "term-20",
@@ -9544,7 +11335,7 @@
       "start": 2023.2356164383561,
       "party": "alp",
       "leader": "Chris Minns",
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "status": "government",
       "delivery_rate": 80,
       "promises": 5
@@ -9582,14 +11373,14 @@
       "x": 2020.0
      }
     ],
-    "today": 2026.9260273972602
+    "today": 2026.9287671232876
    }
   },
   "VIC": {
    "month": {
     "zoom": "month",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "2026-06",
@@ -9634,7 +11425,7 @@
       "lane": "Justice",
       "status": "Not started",
       "start": 2026.4136986301369,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -9644,7 +11435,7 @@
       "lane": "Justice",
       "status": "Not started",
       "start": 2026.4136986301369,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -9654,7 +11445,7 @@
       "lane": "Planning",
       "status": "Not started",
       "start": 2026.4136986301369,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -9664,7 +11455,7 @@
       "lane": "Local government",
       "status": "Not started",
       "start": 2026.4136986301369,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -9674,7 +11465,7 @@
       "lane": "Treasury",
       "status": "Not started",
       "start": 2026.4136986301369,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      }
@@ -9699,7 +11490,7 @@
    "quarter": {
     "zoom": "quarter",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "2026-Q2",
@@ -9724,7 +11515,7 @@
       "lane": "Justice",
       "status": "Not started",
       "start": 2026.4136986301369,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -9734,7 +11525,7 @@
       "lane": "Justice",
       "status": "Not started",
       "start": 2026.4136986301369,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -9744,7 +11535,7 @@
       "lane": "Planning",
       "status": "Not started",
       "start": 2026.4136986301369,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -9754,7 +11545,7 @@
       "lane": "Local government",
       "status": "Not started",
       "start": 2026.4136986301369,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -9764,7 +11555,7 @@
       "lane": "Treasury",
       "status": "Not started",
       "start": 2026.4136986301369,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      }
@@ -9789,7 +11580,7 @@
    "fy": {
     "zoom": "fy",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "FY2026",
@@ -9809,7 +11600,7 @@
       "lane": "Justice",
       "status": "Not started",
       "start": 2026.4136986301369,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -9819,7 +11610,7 @@
       "lane": "Justice",
       "status": "Not started",
       "start": 2026.4136986301369,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -9829,7 +11620,7 @@
       "lane": "Planning",
       "status": "Not started",
       "start": 2026.4136986301369,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -9839,7 +11630,7 @@
       "lane": "Local government",
       "status": "Not started",
       "start": 2026.4136986301369,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -9849,7 +11640,7 @@
       "lane": "Treasury",
       "status": "Not started",
       "start": 2026.4136986301369,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      }
@@ -9874,7 +11665,7 @@
    "year": {
     "zoom": "year",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "2026",
@@ -9889,7 +11680,7 @@
       "lane": "Justice",
       "status": "Not started",
       "start": 2026.4136986301369,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -9899,7 +11690,7 @@
       "lane": "Justice",
       "status": "Not started",
       "start": 2026.4136986301369,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -9909,7 +11700,7 @@
       "lane": "Planning",
       "status": "Not started",
       "start": 2026.4136986301369,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -9919,7 +11710,7 @@
       "lane": "Local government",
       "status": "Not started",
       "start": 2026.4136986301369,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -9929,7 +11720,7 @@
       "lane": "Treasury",
       "status": "Not started",
       "start": 2026.4136986301369,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      }
@@ -9954,7 +11745,7 @@
    "term": {
     "zoom": "term",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "2022-11-26",
@@ -9974,7 +11765,7 @@
       "lane": "Justice",
       "status": "Not started",
       "start": 2026.4136986301369,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -9984,7 +11775,7 @@
       "lane": "Justice",
       "status": "Not started",
       "start": 2026.4136986301369,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -9994,7 +11785,7 @@
       "lane": "Planning",
       "status": "Not started",
       "start": 2026.4136986301369,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -10004,7 +11795,7 @@
       "lane": "Local government",
       "status": "Not started",
       "start": 2026.4136986301369,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -10014,7 +11805,7 @@
       "lane": "Treasury",
       "status": "Not started",
       "start": 2026.4136986301369,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      }
@@ -10124,8 +11915,8 @@
       "leader": "Daniel Andrews",
       "end": 2022.9013698630138,
       "status": "government",
-      "delivery_rate": null,
-      "promises": 0
+      "delivery_rate": 100,
+      "promises": 2
      },
      {
       "id": "term-12",
@@ -10144,7 +11935,7 @@
       "start": 2026.9068493150685,
       "party": "lib",
       "leader": "Jess Wilson",
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "status": "government",
       "delivery_rate": 0,
       "promises": 5
@@ -10177,14 +11968,14 @@
       "x": 2020.0
      }
     ],
-    "today": 2026.9260273972602
+    "today": 2026.9287671232876
    }
   },
   "QLD": {
    "month": {
     "zoom": "month",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "2024-10",
@@ -10394,7 +12185,7 @@
    "quarter": {
     "zoom": "quarter",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "2024-Q4",
@@ -10514,7 +12305,7 @@
    "fy": {
     "zoom": "fy",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "FY2025",
@@ -10604,7 +12395,7 @@
    "year": {
     "zoom": "year",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "2024",
@@ -10694,7 +12485,7 @@
    "term": {
     "zoom": "term",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "2023-12-15",
@@ -10820,8 +12611,8 @@
       "leader": "Wayne Goss",
       "end": 1996.1338797814208,
       "status": "government",
-      "delivery_rate": null,
-      "promises": 0
+      "delivery_rate": 100,
+      "promises": 1
      },
      {
       "id": "term-63",
@@ -10864,8 +12655,8 @@
       "leader": "Campbell Newman",
       "end": 2015.1205479452055,
       "status": "government",
-      "delivery_rate": null,
-      "promises": 0
+      "delivery_rate": 0,
+      "promises": 1
      },
      {
       "id": "term-24",
@@ -10895,7 +12686,7 @@
       "start": 2024.8224043715848,
       "party": "lnp",
       "leader": "David Crisafulli",
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "status": "government",
       "delivery_rate": 100,
       "promises": 5
@@ -10938,14 +12729,14 @@
       "x": 2020.0
      }
     ],
-    "today": 2026.9260273972602
+    "today": 2026.9287671232876
    }
   },
   "WA": {
    "month": {
     "zoom": "month",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "2025-03",
@@ -11065,7 +12856,7 @@
       "lane": "Energy",
       "status": "In progress",
       "start": 2025.1808219178083,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -11085,7 +12876,7 @@
       "lane": "Housing",
       "status": "In progress",
       "start": 2025.1808219178083,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -11095,7 +12886,7 @@
       "lane": "Justice",
       "status": "In progress",
       "start": 2025.1808219178083,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      }
@@ -11120,7 +12911,7 @@
    "quarter": {
     "zoom": "quarter",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "2025-Q1",
@@ -11170,7 +12961,7 @@
       "lane": "Energy",
       "status": "In progress",
       "start": 2025.1808219178083,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -11190,7 +12981,7 @@
       "lane": "Housing",
       "status": "In progress",
       "start": 2025.1808219178083,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -11200,7 +12991,7 @@
       "lane": "Justice",
       "status": "In progress",
       "start": 2025.1808219178083,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      }
@@ -11225,7 +13016,7 @@
    "fy": {
     "zoom": "fy",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "FY2025",
@@ -11250,7 +13041,7 @@
       "lane": "Energy",
       "status": "In progress",
       "start": 2025.1808219178083,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -11270,7 +13061,7 @@
       "lane": "Housing",
       "status": "In progress",
       "start": 2025.1808219178083,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -11280,7 +13071,7 @@
       "lane": "Justice",
       "status": "In progress",
       "start": 2025.1808219178083,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      }
@@ -11305,7 +13096,7 @@
    "year": {
     "zoom": "year",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "2025",
@@ -11325,7 +13116,7 @@
       "lane": "Energy",
       "status": "In progress",
       "start": 2025.1808219178083,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -11345,7 +13136,7 @@
       "lane": "Housing",
       "status": "In progress",
       "start": 2025.1808219178083,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -11355,7 +13146,7 @@
       "lane": "Justice",
       "status": "In progress",
       "start": 2025.1808219178083,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      }
@@ -11380,7 +13171,7 @@
    "term": {
     "zoom": "term",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "2025-03-08",
@@ -11395,7 +13186,7 @@
       "lane": "Energy",
       "status": "In progress",
       "start": 2025.1808219178083,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -11415,7 +13206,7 @@
       "lane": "Housing",
       "status": "In progress",
       "start": 2025.1808219178083,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -11425,7 +13216,7 @@
       "lane": "Justice",
       "status": "In progress",
       "start": 2025.1808219178083,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      }
@@ -11524,8 +13315,8 @@
       "leader": "Colin Barnett",
       "end": 2017.2054794520548,
       "status": "government",
-      "delivery_rate": null,
-      "promises": 0
+      "delivery_rate": 50,
+      "promises": 2
      },
      {
       "id": "term-27",
@@ -11535,8 +13326,8 @@
       "leader": "Mark McGowan",
       "end": 2023.4328767123288,
       "status": "government",
-      "delivery_rate": null,
-      "promises": 0
+      "delivery_rate": 100,
+      "promises": 1
      },
      {
       "id": "term-28",
@@ -11555,7 +13346,7 @@
       "start": 2025.1808219178083,
       "party": "alp",
       "leader": "Roger Cook",
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "status": "government",
       "delivery_rate": 25,
       "promises": 4
@@ -11588,14 +13379,14 @@
       "x": 2020.0
      }
     ],
-    "today": 2026.9260273972602
+    "today": 2026.9287671232876
    }
   },
   "SA": {
    "month": {
     "zoom": "month",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "2026-03",
@@ -11655,7 +13446,7 @@
       "lane": "Housing",
       "status": "In progress",
       "start": 2026.2164383561644,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -11665,7 +13456,7 @@
       "lane": "Housing",
       "status": "In progress",
       "start": 2026.2164383561644,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      }
@@ -11687,7 +13478,7 @@
    "quarter": {
     "zoom": "quarter",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "2026-Q1",
@@ -11717,7 +13508,7 @@
       "lane": "Housing",
       "status": "In progress",
       "start": 2026.2164383561644,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -11727,7 +13518,7 @@
       "lane": "Housing",
       "status": "In progress",
       "start": 2026.2164383561644,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      }
@@ -11749,7 +13540,7 @@
    "fy": {
     "zoom": "fy",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "FY2026",
@@ -11769,7 +13560,7 @@
       "lane": "Housing",
       "status": "In progress",
       "start": 2026.2164383561644,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -11779,7 +13570,7 @@
       "lane": "Housing",
       "status": "In progress",
       "start": 2026.2164383561644,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      }
@@ -11801,7 +13592,7 @@
    "year": {
     "zoom": "year",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "2026",
@@ -11816,7 +13607,7 @@
       "lane": "Housing",
       "status": "In progress",
       "start": 2026.2164383561644,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -11826,7 +13617,7 @@
       "lane": "Housing",
       "status": "In progress",
       "start": 2026.2164383561644,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      }
@@ -11848,7 +13639,7 @@
    "term": {
     "zoom": "term",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "2026-03-21",
@@ -11863,7 +13654,7 @@
       "lane": "Housing",
       "status": "In progress",
       "start": 2026.2164383561644,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -11873,7 +13664,7 @@
       "lane": "Housing",
       "status": "In progress",
       "start": 2026.2164383561644,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      }
@@ -11980,8 +13771,8 @@
       "leader": "Steven Marshall",
       "end": 2022.2164383561644,
       "status": "government",
-      "delivery_rate": null,
-      "promises": 0
+      "delivery_rate": 100,
+      "promises": 1
      },
      {
       "id": "term-31",
@@ -12000,7 +13791,7 @@
       "start": 2026.2164383561644,
       "party": "alp",
       "leader": "Peter Malinauskas",
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "status": "government",
       "delivery_rate": 0,
       "promises": 2
@@ -12033,14 +13824,14 @@
       "x": 2020.0
      }
     ],
-    "today": 2026.9260273972602
+    "today": 2026.9287671232876
    }
   },
   "TAS": {
    "month": {
     "zoom": "month",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "2025-07",
@@ -12183,7 +13974,7 @@
    "quarter": {
     "zoom": "quarter",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "2025-Q3",
@@ -12266,7 +14057,7 @@
    "fy": {
     "zoom": "fy",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "FY2026",
@@ -12329,7 +14120,7 @@
    "year": {
     "zoom": "year",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "2025",
@@ -12392,7 +14183,7 @@
    "term": {
     "zoom": "term",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "2025-07-19",
@@ -12546,8 +14337,8 @@
       "leader": "Will Hodgman",
       "end": 2020.051912568306,
       "status": "government",
-      "delivery_rate": null,
-      "promises": 0
+      "delivery_rate": 100,
+      "promises": 1
      },
      {
       "id": "term-33",
@@ -12577,7 +14368,7 @@
       "start": 2025.545205479452,
       "party": "lib",
       "leader": "Jeremy Rockliff",
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "status": "government",
       "delivery_rate": 100,
       "promises": 3
@@ -12610,14 +14401,14 @@
       "x": 2020.0
      }
     ],
-    "today": 2026.9260273972602
+    "today": 2026.9287671232876
    }
   },
   "ACT": {
    "month": {
     "zoom": "month",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "2024-10",
@@ -12772,7 +14563,7 @@
       "lane": "Education",
       "status": "In progress",
       "start": 2024.7978142076502,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -12782,7 +14573,7 @@
       "lane": "Housing",
       "status": "In progress",
       "start": 2024.7978142076502,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -12792,7 +14583,7 @@
       "lane": "Health",
       "status": "In progress",
       "start": 2024.7978142076502,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -12802,7 +14593,7 @@
       "lane": "Transport",
       "status": "In progress",
       "start": 2024.7978142076502,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -12822,7 +14613,7 @@
       "lane": "Health",
       "status": "In progress",
       "start": 2024.7978142076502,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      }
@@ -12850,7 +14641,7 @@
    "quarter": {
     "zoom": "quarter",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "2024-Q4",
@@ -12915,7 +14706,7 @@
       "lane": "Education",
       "status": "In progress",
       "start": 2024.7978142076502,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -12925,7 +14716,7 @@
       "lane": "Housing",
       "status": "In progress",
       "start": 2024.7978142076502,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -12935,7 +14726,7 @@
       "lane": "Health",
       "status": "In progress",
       "start": 2024.7978142076502,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -12945,7 +14736,7 @@
       "lane": "Transport",
       "status": "In progress",
       "start": 2024.7978142076502,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -12965,7 +14756,7 @@
       "lane": "Health",
       "status": "In progress",
       "start": 2024.7978142076502,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      }
@@ -12993,7 +14784,7 @@
    "fy": {
     "zoom": "fy",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "FY2025",
@@ -13028,7 +14819,7 @@
       "lane": "Education",
       "status": "In progress",
       "start": 2024.7978142076502,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -13038,7 +14829,7 @@
       "lane": "Housing",
       "status": "In progress",
       "start": 2024.7978142076502,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -13048,7 +14839,7 @@
       "lane": "Health",
       "status": "In progress",
       "start": 2024.7978142076502,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -13058,7 +14849,7 @@
       "lane": "Transport",
       "status": "In progress",
       "start": 2024.7978142076502,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -13078,7 +14869,7 @@
       "lane": "Health",
       "status": "In progress",
       "start": 2024.7978142076502,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      }
@@ -13106,7 +14897,7 @@
    "year": {
     "zoom": "year",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "2024",
@@ -13141,7 +14932,7 @@
       "lane": "Education",
       "status": "In progress",
       "start": 2024.7978142076502,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -13151,7 +14942,7 @@
       "lane": "Housing",
       "status": "In progress",
       "start": 2024.7978142076502,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -13161,7 +14952,7 @@
       "lane": "Health",
       "status": "In progress",
       "start": 2024.7978142076502,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -13171,7 +14962,7 @@
       "lane": "Transport",
       "status": "In progress",
       "start": 2024.7978142076502,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -13191,7 +14982,7 @@
       "lane": "Health",
       "status": "In progress",
       "start": 2024.7978142076502,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      }
@@ -13219,7 +15010,7 @@
    "term": {
     "zoom": "term",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "2024-10-19",
@@ -13244,7 +15035,7 @@
       "lane": "Education",
       "status": "In progress",
       "start": 2024.7978142076502,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -13254,7 +15045,7 @@
       "lane": "Housing",
       "status": "In progress",
       "start": 2024.7978142076502,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -13264,7 +15055,7 @@
       "lane": "Health",
       "status": "In progress",
       "start": 2024.7978142076502,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -13274,7 +15065,7 @@
       "lane": "Transport",
       "status": "In progress",
       "start": 2024.7978142076502,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      },
@@ -13294,7 +15085,7 @@
       "lane": "Health",
       "status": "In progress",
       "start": 2024.7978142076502,
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
      }
@@ -13396,8 +15187,8 @@
       "leader": "Katy Gallagher",
       "end": 2014.9424657534246,
       "status": "government",
-      "delivery_rate": null,
-      "promises": 0
+      "delivery_rate": 100,
+      "promises": 1
      },
      {
       "id": "term-35",
@@ -13416,7 +15207,7 @@
       "start": 2024.7978142076502,
       "party": "alp",
       "leader": "Andrew Barr",
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "status": "government",
       "delivery_rate": 29,
       "promises": 7
@@ -13449,14 +15240,14 @@
       "x": 2020.0
      }
     ],
-    "today": 2026.9260273972602
+    "today": 2026.9287671232876
    }
   },
   "NT": {
    "month": {
     "zoom": "month",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "2024-08",
@@ -13654,7 +15445,7 @@
    "quarter": {
     "zoom": "quarter",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "2024-Q3",
@@ -13757,7 +15548,7 @@
    "fy": {
     "zoom": "fy",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "FY2025",
@@ -13825,7 +15616,7 @@
    "year": {
     "zoom": "year",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "2024",
@@ -13893,7 +15684,7 @@
    "term": {
     "zoom": "term",
     "date_field": "made_on",
-    "today": 2026.9260273972602,
+    "today": 2026.9287671232876,
     "ticks": [
      {
       "key": "2024-08-24",
@@ -14069,8 +15860,8 @@
       "leader": "Michael Gunner",
       "end": 2022.3616438356164,
       "status": "government",
-      "delivery_rate": null,
-      "promises": 0
+      "delivery_rate": 100,
+      "promises": 1
      },
      {
       "id": "term-38",
@@ -14100,7 +15891,7 @@
       "start": 2024.6448087431695,
       "party": "clp",
       "leader": "Lia Finocchiaro",
-      "end": 2026.9260273972602,
+      "end": 2026.9287671232876,
       "status": "government",
       "delivery_rate": 100,
       "promises": 3
@@ -14138,7 +15929,7 @@
       "x": 2020.0
      }
     ],
-    "today": 2026.9260273972602
+    "today": 2026.9287671232876
    }
   }
  },
@@ -14197,14 +15988,14 @@
    "name": "Housing",
    "description": "Supply, affordability, rent, homelessness, construction workforce",
    "origin": "config",
-   "promises": 11
+   "promises": 12
   },
   {
    "id": "cost-of-living",
    "name": "Cost of living",
    "description": "Prices, bills, household support, inflation relief",
    "origin": "config",
-   "promises": 3
+   "promises": 4
   },
   {
    "id": "health",
@@ -14225,42 +16016,42 @@
    "name": "Jobs & the economy",
    "description": "Wages, employment, industry, productivity, interest rates",
    "origin": "config",
-   "promises": 5
+   "promises": 8
   },
   {
    "id": "energy-climate",
    "name": "Energy & climate",
    "description": "Power prices, renewables, emissions, gas",
    "origin": "config",
-   "promises": 5
+   "promises": 7
   },
   {
    "id": "transport",
    "name": "Transport & infrastructure",
    "description": "Roads, rail, public transport, ports, public assets",
    "origin": "config",
-   "promises": 8
+   "promises": 15
   },
   {
    "id": "crime-justice",
    "name": "Crime & justice",
    "description": "Policing, bail, sentencing, courts, prisons",
    "origin": "config",
-   "promises": 6
+   "promises": 7
   },
   {
    "id": "environment",
    "name": "Environment",
    "description": "Land, water, waste, biodiversity",
    "origin": "config",
-   "promises": 0
+   "promises": 2
   },
   {
    "id": "integrity",
    "name": "Integrity & democracy",
    "description": "Anti-corruption, elections, donations, transparency",
    "origin": "config",
-   "promises": 3
+   "promises": 5
   },
   {
    "id": "first-nations",
@@ -14295,7 +16086,7 @@
    "name": "Budget & tax",
    "description": "Tax, spending, debt, public service size",
    "origin": "config",
-   "promises": 7
+   "promises": 10
   },
   {
    "id": "regions",
@@ -14692,9 +16483,15 @@
     "start": "1988-03-25",
     "end": "1992-06-24",
     "current": false,
-    "promises": 0,
-    "delivered_pct": null,
-    "promise_list": []
+    "promises": 1,
+    "delivered_pct": 100,
+    "promise_list": [
+     {
+      "id": "nsw-lib-set-up-a-permanent-independent-anti-corruption-commission-ic",
+      "title": "Set up a permanent, independent anti-corruption commission (ICAC)",
+      "status": "Delivered"
+     }
+    ]
    },
    {
     "id": 46,
@@ -14716,9 +16513,15 @@
     "start": "1995-04-04",
     "end": "2005-08-03",
     "current": false,
-    "promises": 0,
-    "delivered_pct": null,
-    "promise_list": []
+    "promises": 1,
+    "delivered_pct": 100,
+    "promise_list": [
+     {
+      "id": "nsw-alp-remove-the-tolls-on-the-m4-m5-and-f6",
+      "title": "Remove the tolls on the M4, M5 and F6",
+      "status": "Partly delivered"
+     }
+    ]
    },
    {
     "id": 48,
@@ -14764,9 +16567,15 @@
     "start": "2011-03-28",
     "end": "2014-04-23",
     "current": false,
-    "promises": 0,
-    "delivered_pct": null,
-    "promise_list": []
+    "promises": 1,
+    "delivered_pct": 100,
+    "promise_list": [
+     {
+      "id": "nsw-lib-build-the-north-west-rail-link",
+      "title": "Build the North West Rail Link",
+      "status": "Delivered"
+     }
+    ]
    },
    {
     "id": 20,
@@ -14910,9 +16719,20 @@
     "start": "2014-12-04",
     "end": "2022-11-26",
     "current": false,
-    "promises": 0,
-    "delivered_pct": null,
-    "promise_list": []
+    "promises": 2,
+    "delivered_pct": 100,
+    "promise_list": [
+     {
+      "id": "vic-alp-remove-50-level-crossings-by-2022",
+      "title": "Remove 50 level crossings by 2022",
+      "status": "Delivered"
+     },
+     {
+      "id": "vic-alp-don-t-build-the-east-west-link",
+      "title": "Don't build the East West Link",
+      "status": "Delivered"
+     }
+    ]
    },
    {
     "id": 12,
@@ -14984,9 +16804,15 @@
     "start": "1989-12-07",
     "end": "1996-02-19",
     "current": false,
-    "promises": 0,
-    "delivered_pct": null,
-    "promise_list": []
+    "promises": 1,
+    "delivered_pct": 100,
+    "promise_list": [
+     {
+      "id": "qld-alp-implement-the-fitzgerald-inquiry-s-anti-corruption-and-elect",
+      "title": "Implement the Fitzgerald Inquiry's anti-corruption and electoral reforms",
+      "status": "Delivered"
+     }
+    ]
    },
    {
     "id": 63,
@@ -15032,9 +16858,15 @@
     "start": "2012-03-26",
     "end": "2015-02-14",
     "current": false,
-    "promises": 0,
-    "delivered_pct": null,
-    "promise_list": []
+    "promises": 1,
+    "delivered_pct": 0,
+    "promise_list": [
+     {
+      "id": "qld-lnp-public-servants-have-nothing-to-fear-from-an-lnp-government",
+      "title": "Public servants have 'nothing to fear' from an LNP government",
+      "status": "Broken"
+     }
+    ]
    },
    {
     "id": 24,
@@ -15154,9 +16986,20 @@
     "start": "2008-09-23",
     "end": "2017-03-17",
     "current": false,
-    "promises": 0,
-    "delivered_pct": null,
-    "promise_list": []
+    "promises": 2,
+    "delivered_pct": 50,
+    "promise_list": [
+     {
+      "id": "wa-lib-build-the-max-light-rail-line-to-mirrabooka",
+      "title": "Build the MAX light rail line to Mirrabooka",
+      "status": "Broken"
+     },
+     {
+      "id": "wa-lib-build-a-rail-line-to-perth-airport-and-forrestfield",
+      "title": "Build a rail line to Perth Airport and Forrestfield",
+      "status": "Delivered"
+     }
+    ]
    },
    {
     "id": 27,
@@ -15166,9 +17009,15 @@
     "start": "2017-03-17",
     "end": "2023-06-08",
     "current": false,
-    "promises": 0,
-    "delivered_pct": null,
-    "promise_list": []
+    "promises": 1,
+    "delivered_pct": 100,
+    "promise_list": [
+     {
+      "id": "wa-alp-keep-western-power-in-public-hands-no-partial-sale",
+      "title": "Keep Western Power in public hands (no partial sale)",
+      "status": "Delivered"
+     }
+    ]
    },
    {
     "id": 28,
@@ -15288,9 +17137,15 @@
     "start": "2018-03-19",
     "end": "2022-03-21",
     "current": false,
-    "promises": 0,
-    "delivered_pct": null,
-    "promise_list": []
+    "promises": 1,
+    "delivered_pct": 100,
+    "promise_list": [
+     {
+      "id": "sa-lib-abolish-payroll-tax-for-small-businesses-with-payrolls-up-to",
+      "title": "Abolish payroll tax for small businesses with payrolls up to $1.5 million",
+      "status": "Delivered"
+     }
+    ]
    },
    {
     "id": 31,
@@ -15422,9 +17277,15 @@
     "start": "2014-03-31",
     "end": "2020-01-20",
     "current": false,
-    "promises": 0,
-    "delivered_pct": null,
-    "promise_list": []
+    "promises": 1,
+    "delivered_pct": 100,
+    "promise_list": [
+     {
+      "id": "tas-lib-tear-up-the-tasmanian-forest-agreement",
+      "title": "Tear up the Tasmanian Forest Agreement",
+      "status": "Delivered"
+     }
+    ]
    },
    {
     "id": 33,
@@ -15544,9 +17405,15 @@
     "start": "2011-05-12",
     "end": "2014-12-11",
     "current": false,
-    "promises": 0,
-    "delivered_pct": null,
-    "promise_list": []
+    "promises": 1,
+    "delivered_pct": 100,
+    "promise_list": [
+     {
+      "id": "act-alp-build-stage-1-of-a-canberra-light-rail-network",
+      "title": "Build Stage 1 of a Canberra light rail network",
+      "status": "Delivered"
+     }
+    ]
    },
    {
     "id": 35,
@@ -15702,9 +17569,15 @@
     "start": "2016-08-31",
     "end": "2022-05-13",
     "current": false,
-    "promises": 0,
-    "delivered_pct": null,
-    "promise_list": []
+    "promises": 1,
+    "delivered_pct": 100,
+    "promise_list": [
+     {
+      "id": "nt-alp-a-moratorium-on-fracking-and-an-independent-scientific-inqui",
+      "title": "A moratorium on fracking and an independent scientific inquiry",
+      "status": "Delivered"
+     }
+    ]
    },
    {
     "id": 38,

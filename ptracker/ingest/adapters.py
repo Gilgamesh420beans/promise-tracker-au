@@ -290,8 +290,9 @@ class CommitmentsTable(Adapter):
                 status_src = (row.get(c.get("status_source", "StatusSource")) or "").strip() or None
                 status_date = (row.get(c.get("status_date", "StatusDate")) or "").strip()
                 row_made = (row.get(c.get("made_on", "MadeOn")) or "").strip()   # per-row date for historical lists
+                row_jur = (row.get(c.get("jurisdiction", "Jurisdiction")) or "").strip().upper()   # per-row override
                 b.promises.append(PromiseRecord(
-                    t["jurisdiction"], party, title[:300], parse_date(row_made) if row_made else made,
+                    row_jur or t["jurisdiction"], party, title[:300], parse_date(row_made) if row_made else made,
                     f"{t.get('id_prefix', 'list')}:{(row.get(c['id']) or i)}".strip(),
                     (row.get(c.get("source", "Source")) or "").strip() or t.get("source_page", loc),
                     (row.get(c["portfolio"]) or None), cost_v,
