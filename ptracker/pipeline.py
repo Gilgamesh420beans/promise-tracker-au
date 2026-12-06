@@ -18,7 +18,7 @@ from sqlalchemy.orm import Session
 
 from . import models as m
 from .ingest.adapters import REGISTRY
-from .ingest.base import Batch, Fetcher
+from .ingest.base import Batch, Fetcher, source_kind_for_url
 from .matching import match
 from .scoring import ScoringContext, score_source
 from .status_rules import propose
@@ -105,7 +105,7 @@ def apply_batch(session: Session, batch: Batch, today: dt.date | None = None) ->
                                 title=ir.title)
             session.add(inst)
         for k in ("title", "url", "stage", "introduced_on", "passed_on", "commenced_on", "starts_on", "summary",
-                  "checked_on", "promise_ref"):
+                  "checked_on", "promise_ref", "relation"):
             v = getattr(ir, k)
             if v is not None:
                 setattr(inst, k, v)
@@ -271,17 +271,7 @@ def import_promises(session: Session, records) -> int:
     return n
 
 
-def _source_kind_for(url: str) -> tuple[m.SourceKind, m.Independence]:
-    host = url.split("/")[2].lower() if "//" in url else url.lower()
-    if "parliament" in host or host.startswith("hansard"):
-        return m.SourceKind.LEGISLATION if "legislation" in host else m.SourceKind.MINISTERIAL_RELEASE, m.Independence.MINISTER
-    if host.endswith("gov.au") or host in ("arr.news", "www.miragenews.com", "miragenews.com"):   # incl. republished releases
-        return m.SourceKind.MINISTERIAL_RELEASE, m.Independence.MINISTER
-    if host.endswith("wikipedia.org"):   # encyclopedia summary of the public record: a pointer, not a primary source
-        return m.SourceKind.ANALYSIS, m.Independence.INDEPENDENT
-    if any(p in host for p in ("alp.org.au", "liberal.org.au", "clp.org.au", "lnp.org.au", "actlabor")):
-        return m.SourceKind.PARTY, m.Independence.PARTY
-    return m.SourceKind.NEWS, m.Independence.INDEPENDENT
+_source_kind_for = source_kind_for_url   # moved to ingest.base so adapters can use it
 
 
 def _initial_status(session: Session, p: m.Promise, r) -> None:
@@ -337,8 +327,17 @@ def run_adapter(session: Session, name: str, cfg: dict | None = None, offline: b
                 fixture_dir: Path | None = None, today: dt.date | None = None) -> RunReport:
     cfg = cfg if cfg is not None else load_config().get(name, {})
     fetcher = Fetcher(name, offline=offline, fixture_dir=fixture_dir)
-    batch = REGISTRY[name](cfg, fetcher).run()
+    adapter = REGISTRY[name](cfg, fetcher)
+    batch = adapter.run()
     rep = apply_batch(session, batch, today)
+    owned = getattr(adapter, "owns_types", None)
+    if owned:  # hand-kept lists are the whole truth: an entry removed or renamed in the file leaves the site too
+        keep = {(i.jurisdiction, i.type, i.external_id) for i in batch.instruments}
+        for old in session.scalars(select(m.Instrument).where(m.Instrument.type.in_(owned),
+                                                              m.Instrument.external_id.like("csv:%"))):
+            if (old.jurisdiction_code, old.type, old.external_id) not in keep:
+                session.delete(old)
+        session.flush()
     log.info("%s: %s", name, rep)
     return rep
 

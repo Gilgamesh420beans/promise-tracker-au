@@ -420,3 +420,48 @@ def test_upcoming_lists_open_bills_and_future_changes_only(tmp_path):
         assert "Old bill" not in titles and "Started" not in titles and titles
         # once a listed change's start date passes it drops off by itself
         assert len(upcoming(sess, "QLD", dt.date(2027, 2, 2))) < len(qld)
+
+
+def test_major_changes_link_to_promises_and_governments(tmp_path):
+    from sqlalchemy.orm import Session
+    from ptracker import history
+    from ptracker.db import make_engine
+    from ptracker.queries import changes, changes_for_promise
+    eng = make_engine(f"sqlite:///{tmp_path}/ch.db")
+    init_db(eng)
+    cfg = load_config()
+    with Session(eng) as sess:
+        seed(sess)
+        sess.flush()
+        history.sync(sess)
+        run_adapter(sess, "commitments", cfg["commitments"], offline=False, today=dt.date(2026, 12, 6))
+        rep = run_adapter(sess, "changes", cfg["changes"], offline=False, today=dt.date(2026, 12, 6))
+        assert not rep.errors
+        qld = changes(sess, "QLD")
+        assert [c["date"] for c in qld] == sorted((c["date"] for c in qld), reverse=True)
+        stadium = next(c for c in qld if "Victoria Park" in c["title"])
+        assert stadium["relation"] == "breaks" and stadium["promise"] and stadium["government"] == "Crisafulli LNP Government"
+        # every change that names a promise must find it
+        for code in ("QLD", "VIC", "FED"):
+            for c in changes(sess, code):
+                assert c["relation"] == "not-promised" or c["promise"], c["title"]
+        p = sess.scalar(select(m.Promise).where(m.Promise.source_ref == "qld-2024:no-new-stadium"))
+        assert changes_for_promise(sess, p)[0]["relation"] == "breaks"
+        # Victoria's 2026 promises go to the new Wilson government, not the outgoing Labor term
+        vic = list(sess.scalars(select(m.Promise).where(m.Promise.source_ref.like("vic-2026:%"))))
+        assert vic and all(v.term.label.startswith("Wilson") for v in vic)
+
+
+def test_reddit_leads_keep_only_allowed_article_links(monkeypatch):
+    from ptracker.ingest.adapters import RedditLeads
+    from ptracker.ingest.base import Fetcher
+    cfg = {**load_config()["reddit_leads"], "subreddits": ["auspol"]}
+    monkeypatch.delenv("REDDIT_CLIENT_ID", raising=False)
+    b = RedditLeads(cfg, Fetcher("reddit_leads", offline=True, fixture_dir=FIX)).run()
+    assert not b.sources and "not set" in b.errors[0]          # no API app: skipped, clearly reported
+    monkeypatch.setenv("REDDIT_CLIENT_ID", "x")
+    monkeypatch.setenv("REDDIT_CLIENT_SECRET", "y")
+    b = RedditLeads(cfg, Fetcher("reddit_leads", offline=True, fixture_dir=FIX)).run()
+    urls = [s.url for s in b.sources]
+    assert urls == ["https://www.brisbanetimes.com.au/politics/queensland/example.html", "https://www.qao.qld.gov.au/reports/x"]
+    assert b.sources[1].kind.value == "audit" and b.sources[1].independence.value == "independent"

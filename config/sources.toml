@@ -59,6 +59,13 @@ enabled = true
   id_prefix = "fed-history"
   columns = { title = "Promise" }
   [[commitments.tables]]
+  path = "config/promises/vic-2026.csv"   # Wilson Coalition, 2026 election
+  jurisdiction = "VIC"
+  made_on = "2026-11-27"
+  id_prefix = "vic-2026"
+  columns = { title = "Promise" }
+
+  [[commitments.tables]]
   path = "config/promises/states-history.csv"   # past state governments (Jurisdiction and MadeOn per row)
   jurisdiction = "NSW"
   made_on = "1983-01-01"
@@ -78,6 +85,27 @@ enabled = true
 [upcoming]
 enabled = true
 path = "config/upcoming.csv"    # hand-checked bills and upcoming changes; automatic bill sources add to the same list
+
+[reddit_leads]
+# Community subreddits used ONLY to find article links. No Reddit text, comments or usernames are kept;
+# a link is kept only if it is on one of the sites below, and is then weighed like any other source.
+enabled = true
+max = 50
+subreddits = ["auspol", "friendlyjordies", "AustralianPolitics", "queensland", "melbourne"]
+allowed_domains = [
+  "abc.net.au", "sbs.com.au", "theguardian.com", "theconversation.com", "aap.com.au", "aapnews.aap.com.au",
+  "smh.com.au", "theage.com.au", "brisbanetimes.com.au", "watoday.com.au", "afr.com", "theaustralian.com.au",
+  "couriermail.com.au", "heraldsun.com.au", "dailytelegraph.com.au", "news.com.au", "adelaidenow.com.au",
+  "themercury.com.au", "ntnews.com.au", "canberratimes.com.au", "crikey.com.au", "thenewdaily.com.au",
+  "michaelwest.com.au", "thesaturdaypaper.com.au", "theurbandeveloper.com", "indailyqld.com.au", "indaily.com.au",
+  "thenightly.com.au", "inqld.com.au", "reneweconomy.com.au", "nit.com.au",
+  "gov.au", "parliament.qld.gov.au", "aph.gov.au", "legislation.gov.au", "abs.gov.au", "aec.gov.au", "pbo.gov.au",
+  "anao.gov.au", "qao.qld.gov.au", "audit.vic.gov.au", "austlii.edu.au", "transparency.aec.gov.au", "grattan.edu.au",
+]
+
+[changes]
+enabled = true
+path = "config/changes.csv"     # major decisions, each set against the governing party's promises
 
 [federal_legislation]
 enabled = true

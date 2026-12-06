@@ -7,6 +7,7 @@ import DonationsTracker from "@/components/DonationsTracker";
 import IssueGroups from "@/components/IssueGroups";
 import GovernmentHistory from "@/components/GovernmentHistory";
 import UpcomingChanges from "@/components/UpcomingChanges";
+import MajorChanges from "@/components/MajorChanges";
 
 type Props = { params: Promise<{ code: string }> };
 export const dynamicParams = false;
@@ -26,6 +27,7 @@ export default async function Gov({ params }: Props) {
     api.timelines(code), api.donations(code), api.issues(), api.promises({ jurisdiction: code })]);
   const governments = await api.governments(code);
   const upcoming = await api.upcoming(code);
+  const changes = await api.changes(code);
   const governing = all.filter((p) => p.in_government);
   const campaign = all.filter((p) => !p.in_government && !p.past_government && p.origin === "campaign coverage");
   const others = all.filter((p) => !p.in_government && !p.past_government && p.origin !== "campaign coverage");
@@ -58,6 +60,8 @@ export default async function Gov({ params }: Props) {
       </section>
 
       <GovViews board={board} timelines={timelines} label={j.government?.label ?? j.name} />
+
+      <MajorChanges items={changes} place={j.name} />
 
       <section className="card stack">
         <div className="stack" style={{ ["--gap" as string]: "4px" }}>

@@ -179,7 +179,8 @@ class Instrument(Base):
     starts_on: Mapped[dt.date | None] = mapped_column(Date)       # when a passed law (or an announced change) takes effect
     summary: Mapped[str | None] = mapped_column(Text)            # one plain-English line: what it would change
     checked_on: Mapped[dt.date | None] = mapped_column(Date)      # when the stage was last confirmed
-    promise_ref: Mapped[str | None] = mapped_column(String(120))  # source_ref of a promise it delivers, if any
+    promise_ref: Mapped[str | None] = mapped_column(String(120))  # source_ref of a related promise, if any
+    relation: Mapped[str | None] = mapped_column(String(20))      # decisions only: keeps | partly | breaks | not-promised
     updated_at: Mapped[dt.datetime] = mapped_column(DateTime(timezone=True), default=utcnow,
                                                     onupdate=utcnow)
     __table_args__ = (UniqueConstraint("jurisdiction_code", "type", "external_id"),)

@@ -67,6 +67,24 @@ export default async function PromisePage({ params }: Props) {
         )}
       </section>
 
+      {(p.changes?.length ?? 0) > 0 && (
+        <section className="card stack" style={{ ["--gap" as string]: "10px" }}>
+          <h2 style={{ fontSize: 18 }}>What the government actually did</h2>
+          <ul style={{ listStyle: "none", margin: 0, padding: 0 }}>
+            {p.changes!.map((c) => (
+              <li key={c.title} className="stack" style={{ ["--gap" as string]: "4px", padding: "10px 0", borderTop: "1px solid var(--line-2)" }}>
+                <span className="row" style={{ ["--gap" as string]: "8px" }}>
+                  <span className="mono subtle" style={{ fontSize: 13 }}>{date(c.date)}</span>
+                  <span className={`pill ${c.relation === "keeps" ? "s-done" : c.relation === "partly" ? "s-part" : c.relation === "breaks" ? "s-bad" : "s-none"}`}>{c.relation_label}</span>
+                </span>
+                {c.url ? <a href={c.url} target="_blank" rel="noopener noreferrer" style={{ color: "var(--ink)", fontWeight: 700 }}>{c.title}</a> : <b>{c.title}</b>}
+                {c.summary && <span style={{ fontSize: 14 }}>{c.summary}</span>}
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
       <section className="card stack">
         <h2 style={{ fontSize: 18 }}>Status history</h2>
         <ol style={{ listStyle: "none", margin: 0, padding: 0, display: "grid", gridTemplateColumns: `repeat(${p.status_history.length}, minmax(0, 1fr))` }}>

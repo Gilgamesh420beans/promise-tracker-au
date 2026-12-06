@@ -70,25 +70,25 @@
     "party": "lib",
     "colour": "#1C4F9C",
     "leader": "Jess Wilson",
-    "since": "2026-11-28"
+    "since": "2026-11-30"
    },
    "opposition": {
-    "party": "alp",
-    "leader": null
+    "party": "grn",
+    "leader": "Ellen Sandell"
    },
    "crossbench_note": null,
    "scorecard": {
-    "Not started": 5,
+    "Not started": 13,
     "In progress": 0,
     "Partly delivered": 0,
     "Delivered": 0,
     "Stalled": 0,
     "Off track": 0
    },
-   "total": 5,
+   "total": 13,
    "pace": {
     "delivered_pct": 0,
-    "term_elapsed_pct": 1
+    "term_elapsed_pct": 0
    }
   },
   {
@@ -111,13 +111,13 @@
     "Not started": 0,
     "In progress": 0,
     "Partly delivered": 1,
-    "Delivered": 11,
+    "Delivered": 12,
     "Stalled": 0,
     "Off track": 1
    },
-   "total": 13,
+   "total": 14,
    "pace": {
-    "delivered_pct": 92,
+    "delivered_pct": 93,
     "term_elapsed_pct": 53
    }
   },
@@ -633,6 +633,7 @@
      }
     }
    ],
+   "changes": [],
    "metrics": [
     {
      "id": "kap_housing_apprentices",
@@ -869,6 +870,7 @@
      }
     }
    ],
+   "changes": [],
    "metrics": [
     {
      "id": "free_tafe_construction",
@@ -922,8 +924,8 @@
    "tried_elsewhere": [],
    "in_government": true,
    "past_government": null,
-   "last_activity": "2026-11-28",
-   "inactive_days": 8,
+   "last_activity": "2026-11-30",
+   "inactive_days": 6,
    "milestones": [],
    "quote": null,
    "made_at_url": null,
@@ -942,6 +944,7 @@
    ],
    "evidence": [],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -980,8 +983,8 @@
    "tried_elsewhere": [],
    "in_government": true,
    "past_government": null,
-   "last_activity": "2026-11-28",
-   "inactive_days": 8,
+   "last_activity": "2026-11-30",
+   "inactive_days": 6,
    "milestones": [],
    "quote": null,
    "made_at_url": null,
@@ -1000,6 +1003,7 @@
    ],
    "evidence": [],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -1047,8 +1051,8 @@
    "tried_elsewhere": [],
    "in_government": true,
    "past_government": null,
-   "last_activity": "2026-11-28",
-   "inactive_days": 8,
+   "last_activity": "2026-11-30",
+   "inactive_days": 6,
    "milestones": [],
    "quote": null,
    "made_at_url": null,
@@ -1067,6 +1071,7 @@
    ],
    "evidence": [],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -1105,8 +1110,8 @@
    "tried_elsewhere": [],
    "in_government": true,
    "past_government": null,
-   "last_activity": "2026-11-28",
-   "inactive_days": 8,
+   "last_activity": "2026-11-30",
+   "inactive_days": 6,
    "milestones": [],
    "quote": null,
    "made_at_url": null,
@@ -1125,6 +1130,7 @@
    ],
    "evidence": [],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -1161,8 +1167,8 @@
    "tried_elsewhere": [],
    "in_government": true,
    "past_government": null,
-   "last_activity": "2026-11-28",
-   "inactive_days": 8,
+   "last_activity": "2026-11-30",
+   "inactive_days": 6,
    "milestones": [],
    "quote": null,
    "made_at_url": null,
@@ -1181,6 +1187,7 @@
    ],
    "evidence": [],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -1293,6 +1300,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -1405,6 +1413,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -1526,6 +1535,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -1638,6 +1648,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -1750,6 +1761,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -1862,6 +1874,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -1974,6 +1987,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -2086,6 +2100,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -2198,6 +2213,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -2327,6 +2343,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -2440,6 +2457,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -2552,6 +2570,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -2664,6 +2683,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -2776,6 +2796,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -2888,6 +2909,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -2903,6 +2925,14 @@
      "party": "lnp",
      "status": "Delivered",
      "made_on": "2024-10-26"
+    },
+    {
+     "id": "vic-lib-abolish-stamp-duty-for-first-home-buyers-on-homes-up-to-1-mi",
+     "title": "Abolish stamp duty for first home buyers on homes up to $1 million",
+     "jurisdiction": "VIC",
+     "party": "lib",
+     "status": "Not started",
+     "made_on": "2026-11-27"
     },
     {
      "id": "tas-lib-help-400-more-tasmanians-buy-a-first-home-through-stamp-duty",
@@ -3017,6 +3047,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -3129,6 +3160,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -3152,6 +3184,14 @@
      "party": "lnp",
      "status": "Delivered",
      "made_on": "2024-10-26"
+    },
+    {
+     "id": "vic-lib-abolish-stamp-duty-for-first-home-buyers-on-homes-up-to-1-mi",
+     "title": "Abolish stamp duty for first home buyers on homes up to $1 million",
+     "jurisdiction": "VIC",
+     "party": "lib",
+     "status": "Not started",
+     "made_on": "2026-11-27"
     }
    ]
   },
@@ -3258,6 +3298,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -3387,6 +3428,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -3499,6 +3541,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -3611,6 +3654,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -3723,6 +3767,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -3835,6 +3880,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -3947,6 +3993,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -4059,6 +4106,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -4180,6 +4228,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -4292,6 +4341,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -4413,6 +4463,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -4525,6 +4576,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -4662,6 +4714,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -4775,6 +4828,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -4887,6 +4941,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -5000,6 +5055,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -5112,6 +5168,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -5225,6 +5282,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -5337,6 +5395,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -5449,6 +5508,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -5562,6 +5622,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -5675,6 +5736,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -5787,6 +5849,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -5899,6 +5962,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -6012,6 +6076,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -6124,6 +6189,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -6245,6 +6311,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -6357,6 +6424,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -6478,6 +6546,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -6608,6 +6677,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -6721,6 +6791,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -6842,6 +6913,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -6963,6 +7035,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -7085,6 +7158,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -7198,6 +7272,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -7310,6 +7385,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -7447,6 +7523,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -7569,6 +7646,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -7682,6 +7760,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -7812,6 +7891,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -7924,6 +8004,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -8054,6 +8135,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -8168,6 +8250,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -8185,6 +8268,14 @@
      "made_on": "2026-03-21"
     },
     {
+     "id": "vic-lib-abolish-stamp-duty-for-first-home-buyers-on-homes-up-to-1-mi",
+     "title": "Abolish stamp duty for first home buyers on homes up to $1 million",
+     "jurisdiction": "VIC",
+     "party": "lib",
+     "status": "Not started",
+     "made_on": "2026-11-27"
+    },
+    {
      "id": "nt-clp-homegrown-territory-50-000-grant-for-first-home-buyers-build",
      "title": "HomeGrown Territory: $50,000 grant for first home buyers building or buying new",
      "jurisdiction": "NT",
@@ -8195,14 +8286,6 @@
     {
      "id": "tas-lib-help-400-more-tasmanians-buy-a-first-home-through-stamp-duty",
      "title": "Help 400 more Tasmanians buy a first home through stamp duty relief",
-     "jurisdiction": "TAS",
-     "party": "lib",
-     "status": "Delivered",
-     "made_on": "2025-07-19"
-    },
-    {
-     "id": "tas-lib-triple-the-first-home-owner-grant",
-     "title": "Triple the First Home Owner Grant",
      "jurisdiction": "TAS",
      "party": "lib",
      "status": "Delivered",
@@ -8315,6 +8398,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -8428,6 +8512,23 @@
     }
    ],
    "comparisons": [],
+   "changes": [
+    {
+     "title": "New Olympic stadium to be built at Victoria Park",
+     "date": "2025-03-25",
+     "summary": "A 63,000-seat stadium was announced after the 100-day Games review, despite the pre-election promise of no new stadium.",
+     "url": "https://www.rnz.co.nz/news/top/547487/new-brisbane-stadium-to-be-built-at-victoria-park-for-2032-olympic-and-paralympic-games",
+     "checked_on": "2026-12-06",
+     "relation": "breaks",
+     "relation_label": "Goes against a promise",
+     "government": "Crisafulli LNP Government",
+     "promise": {
+      "id": "qld-lnp-no-new-stadium-for-the-2032-olympics",
+      "title": "No new stadium for the 2032 Olympics",
+      "status": "Broken"
+     }
+    }
+   ],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -8540,6 +8641,23 @@
     }
    ],
    "comparisons": [],
+   "changes": [
+    {
+     "title": "Path to Treaty Act repealed",
+     "date": "2024-11-28",
+     "summary": "Repealed within weeks of taking office, ending the Truth-telling and Healing Inquiry.",
+     "url": "https://statements.qld.gov.au/statements/101654",
+     "checked_on": "2026-12-06",
+     "relation": "keeps",
+     "relation_label": "Keeps a promise",
+     "government": "Crisafulli LNP Government",
+     "promise": {
+      "id": "qld-lnp-repeal-the-path-to-treaty-act-and-end-the-truth-telling-inqu",
+      "title": "Repeal the Path to Treaty Act and end the Truth-telling Inquiry",
+      "status": "Delivered"
+     }
+    }
+   ],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -8652,6 +8770,23 @@
     }
    ],
    "comparisons": [],
+   "changes": [
+    {
+     "title": "Pioneer-Burdekin pumped hydro scrapped",
+     "date": "2024-11-04",
+     "summary": "Scrapped within days of the election; the smaller replacement projects had not been named at last check.",
+     "url": "https://reneweconomy.com.au/queensland-premier-says-costs-of-dumped-pioneer-pumped-hydro-project-blew-out-to-37-billion/amp/",
+     "checked_on": "2026-12-06",
+     "relation": "partly",
+     "relation_label": "Partly keeps a promise",
+     "government": "Crisafulli LNP Government",
+     "promise": {
+      "id": "qld-lnp-scrap-the-pioneer-burdekin-pumped-hydro-project-and-build-sm",
+      "title": "Scrap the Pioneer-Burdekin pumped hydro project and build smaller ones",
+      "status": "Partly delivered"
+     }
+    }
+   ],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -8764,6 +8899,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -8876,6 +9012,7 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -8989,6 +9126,665 @@
     }
    ],
    "comparisons": [],
+   "changes": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
+  },
+  "qld-lnp-repeal-the-legislated-renewable-energy-targets-50-by-2030-70": {
+   "id": "qld-lnp-repeal-the-legislated-renewable-energy-targets-50-by-2030-70",
+   "title": "Repeal the legislated renewable energy targets (50% by 2030, 70% by 2032, 80% by 2035)",
+   "jurisdiction": "QLD",
+   "party": "lnp",
+   "portfolio": "Energy",
+   "topics": [
+    "energy"
+   ],
+   "issues": [
+    "energy-climate"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "2024-10-26",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Delivered",
+   "board_column": "Delivered",
+   "outcome": null,
+   "delivered_on": "2025-12-10",
+   "last_change": "2025-12-10",
+   "days_overdue": 0,
+   "confidence": 61.2,
+   "confidence_band": "Moderate",
+   "needs_primary_source": true,
+   "tried_elsewhere": [],
+   "in_government": true,
+   "past_government": null,
+   "last_activity": "2025-12-10",
+   "inactive_days": 0,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://reneweconomy.com.au/coalkeeper-3-0-queenslands-fossil-fuel-roadmap-puts-renewables-at-risk/amp",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2024-10-26",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "Delivered",
+     "outcome": null,
+     "date": "2025-12-10",
+     "reason": "Initial research: Repealed by the Energy Roadmap Amendment Act 2025, passed in December 2025. Source is the government's own statement.",
+     "approved_by": "initial research (sourced)",
+     "automatic": false,
+     "evidence_source_ids": [
+      346
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 346,
+     "title": "Repealed by the Energy Roadmap Amendment Act 2025, passed in December 2025.",
+     "url": "https://statements.qld.gov.au/statements/104166",
+     "publisher": "statements.qld.gov.au",
+     "kind": "ministerial_release",
+     "published_at": "2025-12-10",
+     "reliability": 61.2,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 70.0,
+       "I": 40.0,
+       "H": 95.0,
+       "C": 20.0,
+       "X": 50.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 61.2,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": null,
+     "label": null,
+     "government_claim": true,
+     "relation": null,
+     "ai_summary": "Repealed by the Energy Roadmap Amendment Act 2025, passed in December 2025.",
+     "ai_quote": null,
+     "figures": []
+    }
+   ],
+   "comparisons": [],
+   "changes": [
+    {
+     "title": "Renewable energy targets repealed",
+     "date": "2025-12-10",
+     "summary": "The Energy Roadmap Amendment Act 2025 removed the legislated 50/70/80% renewable targets and set out longer lives for coal power stations.",
+     "url": "https://statements.qld.gov.au/statements/104166",
+     "checked_on": "2026-12-06",
+     "relation": "keeps",
+     "relation_label": "Keeps a promise",
+     "government": "Crisafulli LNP Government",
+     "promise": {
+      "id": "qld-lnp-repeal-the-legislated-renewable-energy-targets-50-by-2030-70",
+      "title": "Repeal the legislated renewable energy targets (50% by 2030, 70% by 2032, 80% by 2035)",
+      "status": "Delivered"
+     }
+    }
+   ],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
+  },
+  "vic-lib-introduce-legislation-to-repeal-the-statewide-treaty-within-": {
+   "id": "vic-lib-introduce-legislation-to-repeal-the-statewide-treaty-within-",
+   "title": "Introduce legislation to repeal the Statewide Treaty within 100 days",
+   "jurisdiction": "VIC",
+   "party": "lib",
+   "portfolio": "Aboriginal affairs",
+   "topics": [
+    "aboriginal affairs"
+   ],
+   "issues": [
+    "first-nations"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "2026-11-27",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Not started",
+   "board_column": "Not started",
+   "outcome": null,
+   "delivered_on": null,
+   "last_change": "2026-11-27",
+   "days_overdue": 0,
+   "confidence": null,
+   "confidence_band": null,
+   "needs_primary_source": false,
+   "tried_elsewhere": [],
+   "in_government": true,
+   "past_government": null,
+   "last_activity": "2026-11-30",
+   "inactive_days": 6,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://www.sbs.com.au/nitv/article/victorias-historic-treaty-threatened-instate-election/vdx3uc11e",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2026-11-27",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    }
+   ],
+   "evidence": [],
+   "comparisons": [],
+   "changes": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
+  },
+  "vic-lib-lease-melbourne-water-s-sewerage-treatment-plants-for-90-yea": {
+   "id": "vic-lib-lease-melbourne-water-s-sewerage-treatment-plants-for-90-yea",
+   "title": "Lease Melbourne Water's sewerage treatment plants for 90 years (about $9.2 billion) to cut debt",
+   "jurisdiction": "VIC",
+   "party": "lib",
+   "portfolio": "Water / Treasury",
+   "topics": [
+    "water / treasury"
+   ],
+   "issues": [
+    "budget-tax",
+    "environment"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "2026-11-27",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Not started",
+   "board_column": "Not started",
+   "outcome": null,
+   "delivered_on": null,
+   "last_change": "2026-11-27",
+   "days_overdue": 0,
+   "confidence": null,
+   "confidence_band": null,
+   "needs_primary_source": false,
+   "tried_elsewhere": [],
+   "in_government": true,
+   "past_government": null,
+   "last_activity": "2026-11-30",
+   "inactive_days": 6,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://thenightly.com.au/politics/vic-election-2026/victorian-coalition-plans-to-sell-off-sewer-works-for-92b-to-lower-debt-c-23216604",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2026-11-27",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    }
+   ],
+   "evidence": [],
+   "comparisons": [],
+   "changes": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
+  },
+  "vic-lib-abolish-stamp-duty-for-first-home-buyers-on-homes-up-to-1-mi": {
+   "id": "vic-lib-abolish-stamp-duty-for-first-home-buyers-on-homes-up-to-1-mi",
+   "title": "Abolish stamp duty for first home buyers on homes up to $1 million",
+   "jurisdiction": "VIC",
+   "party": "lib",
+   "portfolio": "Housing",
+   "topics": [
+    "housing"
+   ],
+   "issues": [
+    "housing",
+    "cost-of-living",
+    "budget-tax"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "2026-11-27",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Not started",
+   "board_column": "Not started",
+   "outcome": null,
+   "delivered_on": null,
+   "last_change": "2026-11-27",
+   "days_overdue": 0,
+   "confidence": null,
+   "confidence_band": null,
+   "needs_primary_source": false,
+   "tried_elsewhere": [],
+   "in_government": true,
+   "past_government": null,
+   "last_activity": "2026-11-30",
+   "inactive_days": 6,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://vic.liberal.org.au/Uploads/37417316674975808NRT_vicliberal/2026-economic-plan-booklet.pdf",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2026-11-27",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    }
+   ],
+   "evidence": [],
+   "comparisons": [],
+   "changes": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": [
+    {
+     "id": "sa-alp-abolish-stamp-duty-for-downsizers",
+     "title": "Abolish stamp duty for downsizers",
+     "jurisdiction": "SA",
+     "party": "alp",
+     "status": "In progress",
+     "made_on": "2026-03-21"
+    },
+    {
+     "id": "qld-lnp-abolish-stamp-duty-for-first-home-buyers-buying-or-building-",
+     "title": "Abolish stamp duty for first home buyers buying or building a new home",
+     "jurisdiction": "QLD",
+     "party": "lnp",
+     "status": "Delivered",
+     "made_on": "2024-10-26"
+    },
+    {
+     "id": "tas-lib-help-400-more-tasmanians-buy-a-first-home-through-stamp-duty",
+     "title": "Help 400 more Tasmanians buy a first home through stamp duty relief",
+     "jurisdiction": "TAS",
+     "party": "lib",
+     "status": "Delivered",
+     "made_on": "2025-07-19"
+    },
+    {
+     "id": "tas-lib-triple-the-first-home-owner-grant",
+     "title": "Triple the First Home Owner Grant",
+     "jurisdiction": "TAS",
+     "party": "lib",
+     "status": "Delivered",
+     "made_on": "2025-07-19"
+    }
+   ]
+  },
+  "vic-lib-lift-the-land-tax-free-threshold-to-300-000-by-july-2031": {
+   "id": "vic-lib-lift-the-land-tax-free-threshold-to-300-000-by-july-2031",
+   "title": "Lift the land tax-free threshold to $300,000 by July 2031",
+   "jurisdiction": "VIC",
+   "party": "lib",
+   "portfolio": "Tax",
+   "topics": [
+    "tax"
+   ],
+   "issues": [
+    "housing",
+    "budget-tax"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "2026-11-27",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Not started",
+   "board_column": "Not started",
+   "outcome": null,
+   "delivered_on": null,
+   "last_change": "2026-11-27",
+   "days_overdue": 0,
+   "confidence": null,
+   "confidence_band": null,
+   "needs_primary_source": false,
+   "tried_elsewhere": [],
+   "in_government": true,
+   "past_government": null,
+   "last_activity": "2026-11-30",
+   "inactive_days": 6,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://www.apimagazine.com.au/news/article/victorias-property-market-faces-a-reset-as-coalition-promises-tax-relief-housing-reform",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2026-11-27",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    }
+   ],
+   "evidence": [],
+   "comparisons": [],
+   "changes": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
+  },
+  "vic-lib-lift-the-payroll-tax-free-threshold-from-1-million-to-1-2-mi": {
+   "id": "vic-lib-lift-the-payroll-tax-free-threshold-from-1-million-to-1-2-mi",
+   "title": "Lift the payroll tax-free threshold from $1 million to $1.2 million over two years",
+   "jurisdiction": "VIC",
+   "party": "lib",
+   "portfolio": "Tax",
+   "topics": [
+    "tax"
+   ],
+   "issues": [
+    "budget-tax",
+    "jobs-economy"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "2026-11-27",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Not started",
+   "board_column": "Not started",
+   "outcome": null,
+   "delivered_on": null,
+   "last_change": "2026-11-27",
+   "days_overdue": 0,
+   "confidence": null,
+   "confidence_band": null,
+   "needs_primary_source": false,
+   "tried_elsewhere": [],
+   "in_government": true,
+   "past_government": null,
+   "last_activity": "2026-11-30",
+   "inactive_days": 6,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://smartcompany.com.au/tax/jess-wilson-payroll-tax-cut-for-victorian-businesses",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2026-11-27",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    }
+   ],
+   "evidence": [],
+   "comparisons": [],
+   "changes": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": [
+    {
+     "id": "sa-lib-abolish-payroll-tax-for-small-businesses-with-payrolls-up-to",
+     "title": "Abolish payroll tax for small businesses with payrolls up to $1.5 million",
+     "jurisdiction": "SA",
+     "party": "lib",
+     "status": "Delivered",
+     "made_on": "2018-03-17"
+    },
+    {
+     "id": "qld-lnp-stop-the-payroll-tax-on-gp-clinics-patients-tax",
+     "title": "Stop the payroll tax on GP clinics ('patients' tax')",
+     "jurisdiction": "QLD",
+     "party": "lnp",
+     "status": "Delivered",
+     "made_on": "2024-10-26"
+    }
+   ]
+  },
+  "vic-lib-scrap-the-expanded-emergency-services-levy": {
+   "id": "vic-lib-scrap-the-expanded-emergency-services-levy",
+   "title": "Scrap the expanded emergency services levy",
+   "jurisdiction": "VIC",
+   "party": "lib",
+   "portfolio": "Tax",
+   "topics": [
+    "tax"
+   ],
+   "issues": [
+    "cost-of-living",
+    "budget-tax"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "2026-11-27",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Not started",
+   "board_column": "Not started",
+   "outcome": null,
+   "delivered_on": null,
+   "last_change": "2026-11-27",
+   "days_overdue": 0,
+   "confidence": null,
+   "confidence_band": null,
+   "needs_primary_source": false,
+   "tried_elsewhere": [],
+   "in_government": true,
+   "past_government": null,
+   "last_activity": "2026-11-30",
+   "inactive_days": 6,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://aapnews.aap.com.au/news/budget-busting-labor-casts-tax-cut-cost-stone-at-rivals",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2026-11-27",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    }
+   ],
+   "evidence": [],
+   "comparisons": [],
+   "changes": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
+  },
+  "vic-lib-legislate-to-abolish-victoria-s-gas-ban": {
+   "id": "vic-lib-legislate-to-abolish-victoria-s-gas-ban",
+   "title": "Legislate to abolish Victoria's gas ban",
+   "jurisdiction": "VIC",
+   "party": "lib",
+   "portfolio": "Energy",
+   "topics": [
+    "energy"
+   ],
+   "issues": [
+    "energy-climate",
+    "cost-of-living"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "2026-11-27",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Not started",
+   "board_column": "Not started",
+   "outcome": null,
+   "delivered_on": null,
+   "last_change": "2026-11-27",
+   "days_overdue": 0,
+   "confidence": null,
+   "confidence_band": null,
+   "needs_primary_source": false,
+   "tried_elsewhere": [],
+   "in_government": true,
+   "past_government": null,
+   "last_activity": "2026-11-30",
+   "inactive_days": 6,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://www.sbs.com.au/news/article/who-is-jess-wilson-victorias-new-premier/keim9np1i",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2026-11-27",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    }
+   ],
+   "evidence": [],
+   "comparisons": [],
+   "changes": [],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
+  },
+  "vic-lib-hire-an-extra-3-000-police": {
+   "id": "vic-lib-hire-an-extra-3-000-police",
+   "title": "Hire an extra 3,000 police",
+   "jurisdiction": "VIC",
+   "party": "lib",
+   "portfolio": "Police",
+   "topics": [
+    "police"
+   ],
+   "issues": [
+    "crime-justice"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "2026-11-27",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "Not started",
+   "board_column": "Not started",
+   "outcome": null,
+   "delivered_on": null,
+   "last_change": "2026-11-27",
+   "days_overdue": 0,
+   "confidence": null,
+   "confidence_band": null,
+   "needs_primary_source": false,
+   "tried_elsewhere": [],
+   "in_government": true,
+   "past_government": null,
+   "last_activity": "2026-11-30",
+   "inactive_days": 6,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://timesnewsgroup.com.au/geelongtimes/news/coalition-target-debt-tax-in-state-budget-reply/",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2026-11-27",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    }
+   ],
+   "evidence": [],
+   "comparisons": [],
+   "changes": [],
    "metrics": [],
    "claims": [],
    "evidence_summary": {
@@ -9365,8 +10161,8 @@
        "tried_elsewhere": [],
        "in_government": true,
        "past_government": null,
-       "last_activity": "2026-11-28",
-       "inactive_days": 8,
+       "last_activity": "2026-11-30",
+       "inactive_days": 6,
        "milestones": []
       },
       {
@@ -9398,8 +10194,8 @@
        "tried_elsewhere": [],
        "in_government": true,
        "past_government": null,
-       "last_activity": "2026-11-28",
-       "inactive_days": 8,
+       "last_activity": "2026-11-30",
+       "inactive_days": 6,
        "milestones": []
       },
       {
@@ -9431,8 +10227,8 @@
        "tried_elsewhere": [],
        "in_government": true,
        "past_government": null,
-       "last_activity": "2026-11-28",
-       "inactive_days": 8,
+       "last_activity": "2026-11-30",
+       "inactive_days": 6,
        "milestones": []
       },
       {
@@ -9464,8 +10260,8 @@
        "tried_elsewhere": [],
        "in_government": true,
        "past_government": null,
-       "last_activity": "2026-11-28",
-       "inactive_days": 8,
+       "last_activity": "2026-11-30",
+       "inactive_days": 6,
        "milestones": []
       },
       {
@@ -9495,8 +10291,279 @@
        "tried_elsewhere": [],
        "in_government": true,
        "past_government": null,
-       "last_activity": "2026-11-28",
-       "inactive_days": 8,
+       "last_activity": "2026-11-30",
+       "inactive_days": 6,
+       "milestones": []
+      },
+      {
+       "id": "vic-lib-introduce-legislation-to-repeal-the-statewide-treaty-within-",
+       "title": "Introduce legislation to repeal the Statewide Treaty within 100 days",
+       "jurisdiction": "VIC",
+       "party": "lib",
+       "portfolio": "Aboriginal affairs",
+       "topics": [
+        "aboriginal affairs"
+       ],
+       "issues": [
+        "first-nations"
+       ],
+       "origin": "official list",
+       "is_aspiration": false,
+       "made_on": "2026-11-27",
+       "deadline": null,
+       "cost_aud": null,
+       "status": "Not started",
+       "board_column": "Not started",
+       "outcome": null,
+       "delivered_on": null,
+       "last_change": "2026-11-27",
+       "days_overdue": 0,
+       "confidence": null,
+       "confidence_band": null,
+       "needs_primary_source": false,
+       "tried_elsewhere": [],
+       "in_government": true,
+       "past_government": null,
+       "last_activity": "2026-11-30",
+       "inactive_days": 6,
+       "milestones": []
+      },
+      {
+       "id": "vic-lib-lease-melbourne-water-s-sewerage-treatment-plants-for-90-yea",
+       "title": "Lease Melbourne Water's sewerage treatment plants for 90 years (about $9.2 billion) to cut debt",
+       "jurisdiction": "VIC",
+       "party": "lib",
+       "portfolio": "Water / Treasury",
+       "topics": [
+        "water / treasury"
+       ],
+       "issues": [
+        "budget-tax",
+        "environment"
+       ],
+       "origin": "official list",
+       "is_aspiration": false,
+       "made_on": "2026-11-27",
+       "deadline": null,
+       "cost_aud": null,
+       "status": "Not started",
+       "board_column": "Not started",
+       "outcome": null,
+       "delivered_on": null,
+       "last_change": "2026-11-27",
+       "days_overdue": 0,
+       "confidence": null,
+       "confidence_band": null,
+       "needs_primary_source": false,
+       "tried_elsewhere": [],
+       "in_government": true,
+       "past_government": null,
+       "last_activity": "2026-11-30",
+       "inactive_days": 6,
+       "milestones": []
+      },
+      {
+       "id": "vic-lib-abolish-stamp-duty-for-first-home-buyers-on-homes-up-to-1-mi",
+       "title": "Abolish stamp duty for first home buyers on homes up to $1 million",
+       "jurisdiction": "VIC",
+       "party": "lib",
+       "portfolio": "Housing",
+       "topics": [
+        "housing"
+       ],
+       "issues": [
+        "housing",
+        "cost-of-living",
+        "budget-tax"
+       ],
+       "origin": "official list",
+       "is_aspiration": false,
+       "made_on": "2026-11-27",
+       "deadline": null,
+       "cost_aud": null,
+       "status": "Not started",
+       "board_column": "Not started",
+       "outcome": null,
+       "delivered_on": null,
+       "last_change": "2026-11-27",
+       "days_overdue": 0,
+       "confidence": null,
+       "confidence_band": null,
+       "needs_primary_source": false,
+       "tried_elsewhere": [],
+       "in_government": true,
+       "past_government": null,
+       "last_activity": "2026-11-30",
+       "inactive_days": 6,
+       "milestones": []
+      },
+      {
+       "id": "vic-lib-lift-the-land-tax-free-threshold-to-300-000-by-july-2031",
+       "title": "Lift the land tax-free threshold to $300,000 by July 2031",
+       "jurisdiction": "VIC",
+       "party": "lib",
+       "portfolio": "Tax",
+       "topics": [
+        "tax"
+       ],
+       "issues": [
+        "housing",
+        "budget-tax"
+       ],
+       "origin": "official list",
+       "is_aspiration": false,
+       "made_on": "2026-11-27",
+       "deadline": null,
+       "cost_aud": null,
+       "status": "Not started",
+       "board_column": "Not started",
+       "outcome": null,
+       "delivered_on": null,
+       "last_change": "2026-11-27",
+       "days_overdue": 0,
+       "confidence": null,
+       "confidence_band": null,
+       "needs_primary_source": false,
+       "tried_elsewhere": [],
+       "in_government": true,
+       "past_government": null,
+       "last_activity": "2026-11-30",
+       "inactive_days": 6,
+       "milestones": []
+      },
+      {
+       "id": "vic-lib-lift-the-payroll-tax-free-threshold-from-1-million-to-1-2-mi",
+       "title": "Lift the payroll tax-free threshold from $1 million to $1.2 million over two years",
+       "jurisdiction": "VIC",
+       "party": "lib",
+       "portfolio": "Tax",
+       "topics": [
+        "tax"
+       ],
+       "issues": [
+        "budget-tax",
+        "jobs-economy"
+       ],
+       "origin": "official list",
+       "is_aspiration": false,
+       "made_on": "2026-11-27",
+       "deadline": null,
+       "cost_aud": null,
+       "status": "Not started",
+       "board_column": "Not started",
+       "outcome": null,
+       "delivered_on": null,
+       "last_change": "2026-11-27",
+       "days_overdue": 0,
+       "confidence": null,
+       "confidence_band": null,
+       "needs_primary_source": false,
+       "tried_elsewhere": [],
+       "in_government": true,
+       "past_government": null,
+       "last_activity": "2026-11-30",
+       "inactive_days": 6,
+       "milestones": []
+      },
+      {
+       "id": "vic-lib-scrap-the-expanded-emergency-services-levy",
+       "title": "Scrap the expanded emergency services levy",
+       "jurisdiction": "VIC",
+       "party": "lib",
+       "portfolio": "Tax",
+       "topics": [
+        "tax"
+       ],
+       "issues": [
+        "cost-of-living",
+        "budget-tax"
+       ],
+       "origin": "official list",
+       "is_aspiration": false,
+       "made_on": "2026-11-27",
+       "deadline": null,
+       "cost_aud": null,
+       "status": "Not started",
+       "board_column": "Not started",
+       "outcome": null,
+       "delivered_on": null,
+       "last_change": "2026-11-27",
+       "days_overdue": 0,
+       "confidence": null,
+       "confidence_band": null,
+       "needs_primary_source": false,
+       "tried_elsewhere": [],
+       "in_government": true,
+       "past_government": null,
+       "last_activity": "2026-11-30",
+       "inactive_days": 6,
+       "milestones": []
+      },
+      {
+       "id": "vic-lib-legislate-to-abolish-victoria-s-gas-ban",
+       "title": "Legislate to abolish Victoria's gas ban",
+       "jurisdiction": "VIC",
+       "party": "lib",
+       "portfolio": "Energy",
+       "topics": [
+        "energy"
+       ],
+       "issues": [
+        "energy-climate",
+        "cost-of-living"
+       ],
+       "origin": "official list",
+       "is_aspiration": false,
+       "made_on": "2026-11-27",
+       "deadline": null,
+       "cost_aud": null,
+       "status": "Not started",
+       "board_column": "Not started",
+       "outcome": null,
+       "delivered_on": null,
+       "last_change": "2026-11-27",
+       "days_overdue": 0,
+       "confidence": null,
+       "confidence_band": null,
+       "needs_primary_source": false,
+       "tried_elsewhere": [],
+       "in_government": true,
+       "past_government": null,
+       "last_activity": "2026-11-30",
+       "inactive_days": 6,
+       "milestones": []
+      },
+      {
+       "id": "vic-lib-hire-an-extra-3-000-police",
+       "title": "Hire an extra 3,000 police",
+       "jurisdiction": "VIC",
+       "party": "lib",
+       "portfolio": "Police",
+       "topics": [
+        "police"
+       ],
+       "issues": [
+        "crime-justice"
+       ],
+       "origin": "official list",
+       "is_aspiration": false,
+       "made_on": "2026-11-27",
+       "deadline": null,
+       "cost_aud": null,
+       "status": "Not started",
+       "board_column": "Not started",
+       "outcome": null,
+       "delivered_on": null,
+       "last_change": "2026-11-27",
+       "days_overdue": 0,
+       "confidence": null,
+       "confidence_band": null,
+       "needs_primary_source": false,
+       "tried_elsewhere": [],
+       "in_government": true,
+       "past_government": null,
+       "last_activity": "2026-11-30",
+       "inactive_days": 6,
        "milestones": []
       }
      ]
@@ -9524,10 +10591,16 @@
    ],
    "swimlane": "portfolio",
    "lanes": [
+    "Aboriginal affairs",
+    "Energy",
+    "Housing",
     "Justice",
     "Local government",
     "Planning",
-    "Treasury"
+    "Police",
+    "Tax",
+    "Treasury",
+    "Water / Treasury"
    ],
    "what_moved": [
     {
@@ -9559,8 +10632,8 @@
      "tried_elsewhere": [],
      "in_government": true,
      "past_government": null,
-     "last_activity": "2026-11-28",
-     "inactive_days": 8,
+     "last_activity": "2026-11-30",
+     "inactive_days": 6,
      "milestones": []
     },
     {
@@ -9592,8 +10665,8 @@
      "tried_elsewhere": [],
      "in_government": true,
      "past_government": null,
-     "last_activity": "2026-11-28",
-     "inactive_days": 8,
+     "last_activity": "2026-11-30",
+     "inactive_days": 6,
      "milestones": []
     },
     {
@@ -9625,8 +10698,8 @@
      "tried_elsewhere": [],
      "in_government": true,
      "past_government": null,
-     "last_activity": "2026-11-28",
-     "inactive_days": 8,
+     "last_activity": "2026-11-30",
+     "inactive_days": 6,
      "milestones": []
     },
     {
@@ -9658,8 +10731,8 @@
      "tried_elsewhere": [],
      "in_government": true,
      "past_government": null,
-     "last_activity": "2026-11-28",
-     "inactive_days": 8,
+     "last_activity": "2026-11-30",
+     "inactive_days": 6,
      "milestones": []
     },
     {
@@ -9689,8 +10762,279 @@
      "tried_elsewhere": [],
      "in_government": true,
      "past_government": null,
-     "last_activity": "2026-11-28",
-     "inactive_days": 8,
+     "last_activity": "2026-11-30",
+     "inactive_days": 6,
+     "milestones": []
+    },
+    {
+     "id": "vic-lib-introduce-legislation-to-repeal-the-statewide-treaty-within-",
+     "title": "Introduce legislation to repeal the Statewide Treaty within 100 days",
+     "jurisdiction": "VIC",
+     "party": "lib",
+     "portfolio": "Aboriginal affairs",
+     "topics": [
+      "aboriginal affairs"
+     ],
+     "issues": [
+      "first-nations"
+     ],
+     "origin": "official list",
+     "is_aspiration": false,
+     "made_on": "2026-11-27",
+     "deadline": null,
+     "cost_aud": null,
+     "status": "Not started",
+     "board_column": "Not started",
+     "outcome": null,
+     "delivered_on": null,
+     "last_change": "2026-11-27",
+     "days_overdue": 0,
+     "confidence": null,
+     "confidence_band": null,
+     "needs_primary_source": false,
+     "tried_elsewhere": [],
+     "in_government": true,
+     "past_government": null,
+     "last_activity": "2026-11-30",
+     "inactive_days": 6,
+     "milestones": []
+    },
+    {
+     "id": "vic-lib-lease-melbourne-water-s-sewerage-treatment-plants-for-90-yea",
+     "title": "Lease Melbourne Water's sewerage treatment plants for 90 years (about $9.2 billion) to cut debt",
+     "jurisdiction": "VIC",
+     "party": "lib",
+     "portfolio": "Water / Treasury",
+     "topics": [
+      "water / treasury"
+     ],
+     "issues": [
+      "budget-tax",
+      "environment"
+     ],
+     "origin": "official list",
+     "is_aspiration": false,
+     "made_on": "2026-11-27",
+     "deadline": null,
+     "cost_aud": null,
+     "status": "Not started",
+     "board_column": "Not started",
+     "outcome": null,
+     "delivered_on": null,
+     "last_change": "2026-11-27",
+     "days_overdue": 0,
+     "confidence": null,
+     "confidence_band": null,
+     "needs_primary_source": false,
+     "tried_elsewhere": [],
+     "in_government": true,
+     "past_government": null,
+     "last_activity": "2026-11-30",
+     "inactive_days": 6,
+     "milestones": []
+    },
+    {
+     "id": "vic-lib-abolish-stamp-duty-for-first-home-buyers-on-homes-up-to-1-mi",
+     "title": "Abolish stamp duty for first home buyers on homes up to $1 million",
+     "jurisdiction": "VIC",
+     "party": "lib",
+     "portfolio": "Housing",
+     "topics": [
+      "housing"
+     ],
+     "issues": [
+      "housing",
+      "cost-of-living",
+      "budget-tax"
+     ],
+     "origin": "official list",
+     "is_aspiration": false,
+     "made_on": "2026-11-27",
+     "deadline": null,
+     "cost_aud": null,
+     "status": "Not started",
+     "board_column": "Not started",
+     "outcome": null,
+     "delivered_on": null,
+     "last_change": "2026-11-27",
+     "days_overdue": 0,
+     "confidence": null,
+     "confidence_band": null,
+     "needs_primary_source": false,
+     "tried_elsewhere": [],
+     "in_government": true,
+     "past_government": null,
+     "last_activity": "2026-11-30",
+     "inactive_days": 6,
+     "milestones": []
+    },
+    {
+     "id": "vic-lib-lift-the-land-tax-free-threshold-to-300-000-by-july-2031",
+     "title": "Lift the land tax-free threshold to $300,000 by July 2031",
+     "jurisdiction": "VIC",
+     "party": "lib",
+     "portfolio": "Tax",
+     "topics": [
+      "tax"
+     ],
+     "issues": [
+      "housing",
+      "budget-tax"
+     ],
+     "origin": "official list",
+     "is_aspiration": false,
+     "made_on": "2026-11-27",
+     "deadline": null,
+     "cost_aud": null,
+     "status": "Not started",
+     "board_column": "Not started",
+     "outcome": null,
+     "delivered_on": null,
+     "last_change": "2026-11-27",
+     "days_overdue": 0,
+     "confidence": null,
+     "confidence_band": null,
+     "needs_primary_source": false,
+     "tried_elsewhere": [],
+     "in_government": true,
+     "past_government": null,
+     "last_activity": "2026-11-30",
+     "inactive_days": 6,
+     "milestones": []
+    },
+    {
+     "id": "vic-lib-lift-the-payroll-tax-free-threshold-from-1-million-to-1-2-mi",
+     "title": "Lift the payroll tax-free threshold from $1 million to $1.2 million over two years",
+     "jurisdiction": "VIC",
+     "party": "lib",
+     "portfolio": "Tax",
+     "topics": [
+      "tax"
+     ],
+     "issues": [
+      "budget-tax",
+      "jobs-economy"
+     ],
+     "origin": "official list",
+     "is_aspiration": false,
+     "made_on": "2026-11-27",
+     "deadline": null,
+     "cost_aud": null,
+     "status": "Not started",
+     "board_column": "Not started",
+     "outcome": null,
+     "delivered_on": null,
+     "last_change": "2026-11-27",
+     "days_overdue": 0,
+     "confidence": null,
+     "confidence_band": null,
+     "needs_primary_source": false,
+     "tried_elsewhere": [],
+     "in_government": true,
+     "past_government": null,
+     "last_activity": "2026-11-30",
+     "inactive_days": 6,
+     "milestones": []
+    },
+    {
+     "id": "vic-lib-scrap-the-expanded-emergency-services-levy",
+     "title": "Scrap the expanded emergency services levy",
+     "jurisdiction": "VIC",
+     "party": "lib",
+     "portfolio": "Tax",
+     "topics": [
+      "tax"
+     ],
+     "issues": [
+      "cost-of-living",
+      "budget-tax"
+     ],
+     "origin": "official list",
+     "is_aspiration": false,
+     "made_on": "2026-11-27",
+     "deadline": null,
+     "cost_aud": null,
+     "status": "Not started",
+     "board_column": "Not started",
+     "outcome": null,
+     "delivered_on": null,
+     "last_change": "2026-11-27",
+     "days_overdue": 0,
+     "confidence": null,
+     "confidence_band": null,
+     "needs_primary_source": false,
+     "tried_elsewhere": [],
+     "in_government": true,
+     "past_government": null,
+     "last_activity": "2026-11-30",
+     "inactive_days": 6,
+     "milestones": []
+    },
+    {
+     "id": "vic-lib-legislate-to-abolish-victoria-s-gas-ban",
+     "title": "Legislate to abolish Victoria's gas ban",
+     "jurisdiction": "VIC",
+     "party": "lib",
+     "portfolio": "Energy",
+     "topics": [
+      "energy"
+     ],
+     "issues": [
+      "energy-climate",
+      "cost-of-living"
+     ],
+     "origin": "official list",
+     "is_aspiration": false,
+     "made_on": "2026-11-27",
+     "deadline": null,
+     "cost_aud": null,
+     "status": "Not started",
+     "board_column": "Not started",
+     "outcome": null,
+     "delivered_on": null,
+     "last_change": "2026-11-27",
+     "days_overdue": 0,
+     "confidence": null,
+     "confidence_band": null,
+     "needs_primary_source": false,
+     "tried_elsewhere": [],
+     "in_government": true,
+     "past_government": null,
+     "last_activity": "2026-11-30",
+     "inactive_days": 6,
+     "milestones": []
+    },
+    {
+     "id": "vic-lib-hire-an-extra-3-000-police",
+     "title": "Hire an extra 3,000 police",
+     "jurisdiction": "VIC",
+     "party": "lib",
+     "portfolio": "Police",
+     "topics": [
+      "police"
+     ],
+     "issues": [
+      "crime-justice"
+     ],
+     "origin": "official list",
+     "is_aspiration": false,
+     "made_on": "2026-11-27",
+     "deadline": null,
+     "cost_aud": null,
+     "status": "Not started",
+     "board_column": "Not started",
+     "outcome": null,
+     "delivered_on": null,
+     "last_change": "2026-11-27",
+     "days_overdue": 0,
+     "confidence": null,
+     "confidence_band": null,
+     "needs_primary_source": false,
+     "tried_elsewhere": [],
+     "in_government": true,
+     "past_government": null,
+     "last_activity": "2026-11-30",
+     "inactive_days": 6,
      "milestones": []
     }
    ]
@@ -10112,6 +11456,39 @@
        "in_government": true,
        "past_government": null,
        "last_activity": "2024-12-12",
+       "inactive_days": 0,
+       "milestones": []
+      },
+      {
+       "id": "qld-lnp-repeal-the-legislated-renewable-energy-targets-50-by-2030-70",
+       "title": "Repeal the legislated renewable energy targets (50% by 2030, 70% by 2032, 80% by 2035)",
+       "jurisdiction": "QLD",
+       "party": "lnp",
+       "portfolio": "Energy",
+       "topics": [
+        "energy"
+       ],
+       "issues": [
+        "energy-climate"
+       ],
+       "origin": "official list",
+       "is_aspiration": false,
+       "made_on": "2024-10-26",
+       "deadline": null,
+       "cost_aud": null,
+       "status": "Delivered",
+       "board_column": "Delivered",
+       "outcome": null,
+       "delivered_on": "2025-12-10",
+       "last_change": "2025-12-10",
+       "days_overdue": 0,
+       "confidence": 61.2,
+       "confidence_band": "Moderate",
+       "needs_primary_source": true,
+       "tried_elsewhere": [],
+       "in_government": true,
+       "past_government": null,
+       "last_activity": "2025-12-10",
        "inactive_days": 0,
        "milestones": []
       }
@@ -12721,9 +14098,106 @@
       "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
+     },
+     {
+      "id": "vic-lib-introduce-legislation-to-repeal-the-statewide-treaty-within-",
+      "title": "Introduce legislation to repeal the Statewide Treaty within 100 days",
+      "lane": "Aboriginal affairs",
+      "status": "Not started",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-lease-melbourne-water-s-sewerage-treatment-plants-for-90-yea",
+      "title": "Lease Melbourne Water's sewerage treatment plants for 90 years (about $9.2 billion) to cut debt",
+      "lane": "Water / Treasury",
+      "status": "Not started",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-abolish-stamp-duty-for-first-home-buyers-on-homes-up-to-1-mi",
+      "title": "Abolish stamp duty for first home buyers on homes up to $1 million",
+      "lane": "Housing",
+      "status": "Not started",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-lift-the-land-tax-free-threshold-to-300-000-by-july-2031",
+      "title": "Lift the land tax-free threshold to $300,000 by July 2031",
+      "lane": "Tax",
+      "status": "Not started",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-lift-the-payroll-tax-free-threshold-from-1-million-to-1-2-mi",
+      "title": "Lift the payroll tax-free threshold from $1 million to $1.2 million over two years",
+      "lane": "Tax",
+      "status": "Not started",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-scrap-the-expanded-emergency-services-levy",
+      "title": "Scrap the expanded emergency services levy",
+      "lane": "Tax",
+      "status": "Not started",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-legislate-to-abolish-victoria-s-gas-ban",
+      "title": "Legislate to abolish Victoria's gas ban",
+      "lane": "Energy",
+      "status": "Not started",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-hire-an-extra-3-000-police",
+      "title": "Hire an extra 3,000 police",
+      "lane": "Police",
+      "status": "Not started",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
      }
     ],
     "groups": [
+     {
+      "key": "2026-11",
+      "label": "Nov 2026",
+      "counts": {
+       "Not started": 8
+      },
+      "promise_ids": [
+       "vic-lib-introduce-legislation-to-repeal-the-statewide-treaty-within-",
+       "vic-lib-lease-melbourne-water-s-sewerage-treatment-plants-for-90-yea",
+       "vic-lib-abolish-stamp-duty-for-first-home-buyers-on-homes-up-to-1-mi",
+       "vic-lib-lift-the-land-tax-free-threshold-to-300-000-by-july-2031",
+       "vic-lib-lift-the-payroll-tax-free-threshold-from-1-million-to-1-2-mi",
+       "vic-lib-scrap-the-expanded-emergency-services-levy",
+       "vic-lib-legislate-to-abolish-victoria-s-gas-ban",
+       "vic-lib-hire-an-extra-3-000-police"
+      ]
+     },
      {
       "key": "2026-06",
       "label": "Jun 2026",
@@ -12811,9 +14285,106 @@
       "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
+     },
+     {
+      "id": "vic-lib-introduce-legislation-to-repeal-the-statewide-treaty-within-",
+      "title": "Introduce legislation to repeal the Statewide Treaty within 100 days",
+      "lane": "Aboriginal affairs",
+      "status": "Not started",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-lease-melbourne-water-s-sewerage-treatment-plants-for-90-yea",
+      "title": "Lease Melbourne Water's sewerage treatment plants for 90 years (about $9.2 billion) to cut debt",
+      "lane": "Water / Treasury",
+      "status": "Not started",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-abolish-stamp-duty-for-first-home-buyers-on-homes-up-to-1-mi",
+      "title": "Abolish stamp duty for first home buyers on homes up to $1 million",
+      "lane": "Housing",
+      "status": "Not started",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-lift-the-land-tax-free-threshold-to-300-000-by-july-2031",
+      "title": "Lift the land tax-free threshold to $300,000 by July 2031",
+      "lane": "Tax",
+      "status": "Not started",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-lift-the-payroll-tax-free-threshold-from-1-million-to-1-2-mi",
+      "title": "Lift the payroll tax-free threshold from $1 million to $1.2 million over two years",
+      "lane": "Tax",
+      "status": "Not started",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-scrap-the-expanded-emergency-services-levy",
+      "title": "Scrap the expanded emergency services levy",
+      "lane": "Tax",
+      "status": "Not started",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-legislate-to-abolish-victoria-s-gas-ban",
+      "title": "Legislate to abolish Victoria's gas ban",
+      "lane": "Energy",
+      "status": "Not started",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-hire-an-extra-3-000-police",
+      "title": "Hire an extra 3,000 police",
+      "lane": "Police",
+      "status": "Not started",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
      }
     ],
     "groups": [
+     {
+      "key": "2026-Q4",
+      "label": "Q4 2026",
+      "counts": {
+       "Not started": 8
+      },
+      "promise_ids": [
+       "vic-lib-introduce-legislation-to-repeal-the-statewide-treaty-within-",
+       "vic-lib-lease-melbourne-water-s-sewerage-treatment-plants-for-90-yea",
+       "vic-lib-abolish-stamp-duty-for-first-home-buyers-on-homes-up-to-1-mi",
+       "vic-lib-lift-the-land-tax-free-threshold-to-300-000-by-july-2031",
+       "vic-lib-lift-the-payroll-tax-free-threshold-from-1-million-to-1-2-mi",
+       "vic-lib-scrap-the-expanded-emergency-services-levy",
+       "vic-lib-legislate-to-abolish-victoria-s-gas-ban",
+       "vic-lib-hire-an-extra-3-000-police"
+      ]
+     },
      {
       "key": "2026-Q2",
       "label": "Q2 2026",
@@ -12896,9 +14467,106 @@
       "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
+     },
+     {
+      "id": "vic-lib-introduce-legislation-to-repeal-the-statewide-treaty-within-",
+      "title": "Introduce legislation to repeal the Statewide Treaty within 100 days",
+      "lane": "Aboriginal affairs",
+      "status": "Not started",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-lease-melbourne-water-s-sewerage-treatment-plants-for-90-yea",
+      "title": "Lease Melbourne Water's sewerage treatment plants for 90 years (about $9.2 billion) to cut debt",
+      "lane": "Water / Treasury",
+      "status": "Not started",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-abolish-stamp-duty-for-first-home-buyers-on-homes-up-to-1-mi",
+      "title": "Abolish stamp duty for first home buyers on homes up to $1 million",
+      "lane": "Housing",
+      "status": "Not started",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-lift-the-land-tax-free-threshold-to-300-000-by-july-2031",
+      "title": "Lift the land tax-free threshold to $300,000 by July 2031",
+      "lane": "Tax",
+      "status": "Not started",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-lift-the-payroll-tax-free-threshold-from-1-million-to-1-2-mi",
+      "title": "Lift the payroll tax-free threshold from $1 million to $1.2 million over two years",
+      "lane": "Tax",
+      "status": "Not started",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-scrap-the-expanded-emergency-services-levy",
+      "title": "Scrap the expanded emergency services levy",
+      "lane": "Tax",
+      "status": "Not started",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-legislate-to-abolish-victoria-s-gas-ban",
+      "title": "Legislate to abolish Victoria's gas ban",
+      "lane": "Energy",
+      "status": "Not started",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-hire-an-extra-3-000-police",
+      "title": "Hire an extra 3,000 police",
+      "lane": "Police",
+      "status": "Not started",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
      }
     ],
     "groups": [
+     {
+      "key": "FY2027",
+      "label": "FY27 (2026\u201327)",
+      "counts": {
+       "Not started": 8
+      },
+      "promise_ids": [
+       "vic-lib-introduce-legislation-to-repeal-the-statewide-treaty-within-",
+       "vic-lib-lease-melbourne-water-s-sewerage-treatment-plants-for-90-yea",
+       "vic-lib-abolish-stamp-duty-for-first-home-buyers-on-homes-up-to-1-mi",
+       "vic-lib-lift-the-land-tax-free-threshold-to-300-000-by-july-2031",
+       "vic-lib-lift-the-payroll-tax-free-threshold-from-1-million-to-1-2-mi",
+       "vic-lib-scrap-the-expanded-emergency-services-levy",
+       "vic-lib-legislate-to-abolish-victoria-s-gas-ban",
+       "vic-lib-hire-an-extra-3-000-police"
+      ]
+     },
      {
       "key": "FY2026",
       "label": "FY26 (2025\u201326)",
@@ -12976,6 +14644,86 @@
       "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
+     },
+     {
+      "id": "vic-lib-introduce-legislation-to-repeal-the-statewide-treaty-within-",
+      "title": "Introduce legislation to repeal the Statewide Treaty within 100 days",
+      "lane": "Aboriginal affairs",
+      "status": "Not started",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-lease-melbourne-water-s-sewerage-treatment-plants-for-90-yea",
+      "title": "Lease Melbourne Water's sewerage treatment plants for 90 years (about $9.2 billion) to cut debt",
+      "lane": "Water / Treasury",
+      "status": "Not started",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-abolish-stamp-duty-for-first-home-buyers-on-homes-up-to-1-mi",
+      "title": "Abolish stamp duty for first home buyers on homes up to $1 million",
+      "lane": "Housing",
+      "status": "Not started",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-lift-the-land-tax-free-threshold-to-300-000-by-july-2031",
+      "title": "Lift the land tax-free threshold to $300,000 by July 2031",
+      "lane": "Tax",
+      "status": "Not started",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-lift-the-payroll-tax-free-threshold-from-1-million-to-1-2-mi",
+      "title": "Lift the payroll tax-free threshold from $1 million to $1.2 million over two years",
+      "lane": "Tax",
+      "status": "Not started",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-scrap-the-expanded-emergency-services-levy",
+      "title": "Scrap the expanded emergency services levy",
+      "lane": "Tax",
+      "status": "Not started",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-legislate-to-abolish-victoria-s-gas-ban",
+      "title": "Legislate to abolish Victoria's gas ban",
+      "lane": "Energy",
+      "status": "Not started",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-hire-an-extra-3-000-police",
+      "title": "Hire an extra 3,000 police",
+      "lane": "Police",
+      "status": "Not started",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
      }
     ],
     "groups": [
@@ -12983,9 +14731,17 @@
       "key": "2026",
       "label": "2026",
       "counts": {
-       "Not started": 5
+       "Not started": 13
       },
       "promise_ids": [
+       "vic-lib-introduce-legislation-to-repeal-the-statewide-treaty-within-",
+       "vic-lib-lease-melbourne-water-s-sewerage-treatment-plants-for-90-yea",
+       "vic-lib-abolish-stamp-duty-for-first-home-buyers-on-homes-up-to-1-mi",
+       "vic-lib-lift-the-land-tax-free-threshold-to-300-000-by-july-2031",
+       "vic-lib-lift-the-payroll-tax-free-threshold-from-1-million-to-1-2-mi",
+       "vic-lib-scrap-the-expanded-emergency-services-levy",
+       "vic-lib-legislate-to-abolish-victoria-s-gas-ban",
+       "vic-lib-hire-an-extra-3-000-police",
        "vic-lib-2026-1",
        "vic-lib-2026-2",
        "vic-lib-2026-3",
@@ -13006,9 +14762,9 @@
       "x": 2026.4136986301369
      },
      {
-      "key": "2026-11-28",
+      "key": "2026-11-30",
       "label": "Wilson Liberal\u2013National Government",
-      "x": 2026.9068493150685
+      "x": 2026.9123287671232
      }
     ],
     "rows": [
@@ -13061,6 +14817,86 @@
       "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
+     },
+     {
+      "id": "vic-lib-introduce-legislation-to-repeal-the-statewide-treaty-within-",
+      "title": "Introduce legislation to repeal the Statewide Treaty within 100 days",
+      "lane": "Aboriginal affairs",
+      "status": "Not started",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-lease-melbourne-water-s-sewerage-treatment-plants-for-90-yea",
+      "title": "Lease Melbourne Water's sewerage treatment plants for 90 years (about $9.2 billion) to cut debt",
+      "lane": "Water / Treasury",
+      "status": "Not started",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-abolish-stamp-duty-for-first-home-buyers-on-homes-up-to-1-mi",
+      "title": "Abolish stamp duty for first home buyers on homes up to $1 million",
+      "lane": "Housing",
+      "status": "Not started",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-lift-the-land-tax-free-threshold-to-300-000-by-july-2031",
+      "title": "Lift the land tax-free threshold to $300,000 by July 2031",
+      "lane": "Tax",
+      "status": "Not started",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-lift-the-payroll-tax-free-threshold-from-1-million-to-1-2-mi",
+      "title": "Lift the payroll tax-free threshold from $1 million to $1.2 million over two years",
+      "lane": "Tax",
+      "status": "Not started",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-scrap-the-expanded-emergency-services-levy",
+      "title": "Scrap the expanded emergency services levy",
+      "lane": "Tax",
+      "status": "Not started",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-legislate-to-abolish-victoria-s-gas-ban",
+      "title": "Legislate to abolish Victoria's gas ban",
+      "lane": "Energy",
+      "status": "Not started",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
+     },
+     {
+      "id": "vic-lib-hire-an-extra-3-000-police",
+      "title": "Hire an extra 3,000 police",
+      "lane": "Police",
+      "status": "Not started",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
      }
     ],
     "groups": [
@@ -13068,9 +14904,17 @@
       "key": "2022-11-26",
       "label": "Andrews\u2013Allan\u2013Carroll Labor Government (2022\u201326 term)",
       "counts": {
-       "Not started": 5
+       "Not started": 13
       },
       "promise_ids": [
+       "vic-lib-introduce-legislation-to-repeal-the-statewide-treaty-within-",
+       "vic-lib-lease-melbourne-water-s-sewerage-treatment-plants-for-90-yea",
+       "vic-lib-abolish-stamp-duty-for-first-home-buyers-on-homes-up-to-1-mi",
+       "vic-lib-lift-the-land-tax-free-threshold-to-300-000-by-july-2031",
+       "vic-lib-lift-the-payroll-tax-free-threshold-from-1-million-to-1-2-mi",
+       "vic-lib-scrap-the-expanded-emergency-services-levy",
+       "vic-lib-legislate-to-abolish-victoria-s-gas-ban",
+       "vic-lib-hire-an-extra-3-000-police",
        "vic-lib-2026-1",
        "vic-lib-2026-2",
        "vic-lib-2026-3",
@@ -13177,7 +15021,7 @@
       "start": 2022.9013698630138,
       "party": "alp",
       "leader": "Ben Carroll",
-      "end": 2026.9068493150685,
+      "end": 2026.9123287671232,
       "status": "government",
       "delivery_rate": null,
       "promises": 0
@@ -13185,13 +15029,13 @@
      {
       "id": "term-3",
       "title": "Wilson Liberal\u2013National Government",
-      "start": 2026.9068493150685,
+      "start": 2026.9123287671232,
       "party": "lib",
       "leader": "Jess Wilson",
       "end": 2026.9287671232876,
       "status": "government",
       "delivery_rate": 0,
-      "promises": 5
+      "promises": 13
      }
     ],
     "ticks": [
@@ -13496,6 +15340,16 @@
       "end": 2025.1342465753426,
       "deadline": null,
       "milestones": []
+     },
+     {
+      "id": "qld-lnp-repeal-the-legislated-renewable-energy-targets-50-by-2030-70",
+      "title": "Repeal the legislated renewable energy targets (50% by 2030, 70% by 2032, 80% by 2035)",
+      "lane": "Energy",
+      "status": "Delivered",
+      "start": 2024.8169398907103,
+      "end": 2025.9397260273972,
+      "deadline": null,
+      "milestones": []
      }
     ],
     "groups": [
@@ -13503,7 +15357,7 @@
       "key": "2024-10",
       "label": "Oct 2024",
       "counts": {
-       "Delivered": 11,
+       "Delivered": 12,
        "Broken": 1,
        "Partly delivered": 1
       },
@@ -13520,7 +15374,8 @@
        "qld-lnp-scrap-the-pioneer-burdekin-pumped-hydro-project-and-build-sm",
        "qld-lnp-daniel-s-law-a-public-child-sex-offender-register",
        "qld-lnp-re-establish-the-bruce-highway-advisory-council",
-       "qld-lnp-publish-real-time-hospital-data"
+       "qld-lnp-publish-real-time-hospital-data",
+       "qld-lnp-repeal-the-legislated-renewable-energy-targets-50-by-2030-70"
       ]
      }
     ]
@@ -13706,6 +15561,16 @@
       "end": 2025.1342465753426,
       "deadline": null,
       "milestones": []
+     },
+     {
+      "id": "qld-lnp-repeal-the-legislated-renewable-energy-targets-50-by-2030-70",
+      "title": "Repeal the legislated renewable energy targets (50% by 2030, 70% by 2032, 80% by 2035)",
+      "lane": "Energy",
+      "status": "Delivered",
+      "start": 2024.8169398907103,
+      "end": 2025.9397260273972,
+      "deadline": null,
+      "milestones": []
      }
     ],
     "groups": [
@@ -13713,7 +15578,7 @@
       "key": "2024-Q4",
       "label": "Q4 2024",
       "counts": {
-       "Delivered": 11,
+       "Delivered": 12,
        "Broken": 1,
        "Partly delivered": 1
       },
@@ -13730,7 +15595,8 @@
        "qld-lnp-scrap-the-pioneer-burdekin-pumped-hydro-project-and-build-sm",
        "qld-lnp-daniel-s-law-a-public-child-sex-offender-register",
        "qld-lnp-re-establish-the-bruce-highway-advisory-council",
-       "qld-lnp-publish-real-time-hospital-data"
+       "qld-lnp-publish-real-time-hospital-data",
+       "qld-lnp-repeal-the-legislated-renewable-energy-targets-50-by-2030-70"
       ]
      }
     ]
@@ -13886,6 +15752,16 @@
       "end": 2025.1342465753426,
       "deadline": null,
       "milestones": []
+     },
+     {
+      "id": "qld-lnp-repeal-the-legislated-renewable-energy-targets-50-by-2030-70",
+      "title": "Repeal the legislated renewable energy targets (50% by 2030, 70% by 2032, 80% by 2035)",
+      "lane": "Energy",
+      "status": "Delivered",
+      "start": 2024.8169398907103,
+      "end": 2025.9397260273972,
+      "deadline": null,
+      "milestones": []
      }
     ],
     "groups": [
@@ -13893,7 +15769,7 @@
       "key": "FY2025",
       "label": "FY25 (2024\u201325)",
       "counts": {
-       "Delivered": 11,
+       "Delivered": 12,
        "Broken": 1,
        "Partly delivered": 1
       },
@@ -13910,7 +15786,8 @@
        "qld-lnp-scrap-the-pioneer-burdekin-pumped-hydro-project-and-build-sm",
        "qld-lnp-daniel-s-law-a-public-child-sex-offender-register",
        "qld-lnp-re-establish-the-bruce-highway-advisory-council",
-       "qld-lnp-publish-real-time-hospital-data"
+       "qld-lnp-publish-real-time-hospital-data",
+       "qld-lnp-repeal-the-legislated-renewable-energy-targets-50-by-2030-70"
       ]
      }
     ]
@@ -14066,6 +15943,16 @@
       "end": 2025.1342465753426,
       "deadline": null,
       "milestones": []
+     },
+     {
+      "id": "qld-lnp-repeal-the-legislated-renewable-energy-targets-50-by-2030-70",
+      "title": "Repeal the legislated renewable energy targets (50% by 2030, 70% by 2032, 80% by 2035)",
+      "lane": "Energy",
+      "status": "Delivered",
+      "start": 2024.8169398907103,
+      "end": 2025.9397260273972,
+      "deadline": null,
+      "milestones": []
      }
     ],
     "groups": [
@@ -14073,7 +15960,7 @@
       "key": "2024",
       "label": "2024",
       "counts": {
-       "Delivered": 11,
+       "Delivered": 12,
        "Broken": 1,
        "Partly delivered": 1
       },
@@ -14090,7 +15977,8 @@
        "qld-lnp-scrap-the-pioneer-burdekin-pumped-hydro-project-and-build-sm",
        "qld-lnp-daniel-s-law-a-public-child-sex-offender-register",
        "qld-lnp-re-establish-the-bruce-highway-advisory-council",
-       "qld-lnp-publish-real-time-hospital-data"
+       "qld-lnp-publish-real-time-hospital-data",
+       "qld-lnp-repeal-the-legislated-renewable-energy-targets-50-by-2030-70"
       ]
      }
     ]
@@ -14241,6 +16129,16 @@
       "end": 2025.1342465753426,
       "deadline": null,
       "milestones": []
+     },
+     {
+      "id": "qld-lnp-repeal-the-legislated-renewable-energy-targets-50-by-2030-70",
+      "title": "Repeal the legislated renewable energy targets (50% by 2030, 70% by 2032, 80% by 2035)",
+      "lane": "Energy",
+      "status": "Delivered",
+      "start": 2024.8169398907103,
+      "end": 2025.9397260273972,
+      "deadline": null,
+      "milestones": []
      }
     ],
     "groups": [
@@ -14248,7 +16146,7 @@
       "key": "2023-12-15",
       "label": "Miles Labor Government",
       "counts": {
-       "Delivered": 11,
+       "Delivered": 12,
        "Broken": 1,
        "Partly delivered": 1
       },
@@ -14265,7 +16163,8 @@
        "qld-lnp-scrap-the-pioneer-burdekin-pumped-hydro-project-and-build-sm",
        "qld-lnp-daniel-s-law-a-public-child-sex-offender-register",
        "qld-lnp-re-establish-the-bruce-highway-advisory-council",
-       "qld-lnp-publish-real-time-hospital-data"
+       "qld-lnp-publish-real-time-hospital-data",
+       "qld-lnp-repeal-the-legislated-renewable-energy-targets-50-by-2030-70"
       ]
      }
     ]
@@ -14391,8 +16290,8 @@
       "leader": "David Crisafulli",
       "end": 2026.9287671232876,
       "status": "government",
-      "delivery_rate": 92,
-      "promises": 13
+      "delivery_rate": 93,
+      "promises": 14
      }
     ],
     "ticks": [
@@ -17691,14 +19590,14 @@
    "name": "Housing",
    "description": "Supply, affordability, rent, homelessness, construction workforce",
    "origin": "config",
-   "promises": 13
+   "promises": 15
   },
   {
    "id": "cost-of-living",
    "name": "Cost of living",
    "description": "Prices, bills, household support, inflation relief",
    "origin": "config",
-   "promises": 6
+   "promises": 9
   },
   {
    "id": "health",
@@ -17719,14 +19618,14 @@
    "name": "Jobs & the economy",
    "description": "Wages, employment, industry, productivity, interest rates",
    "origin": "config",
-   "promises": 8
+   "promises": 9
   },
   {
    "id": "energy-climate",
    "name": "Energy & climate",
    "description": "Power prices, renewables, emissions, gas",
    "origin": "config",
-   "promises": 8
+   "promises": 10
   },
   {
    "id": "transport",
@@ -17740,14 +19639,14 @@
    "name": "Crime & justice",
    "description": "Policing, bail, sentencing, courts, prisons",
    "origin": "config",
-   "promises": 8
+   "promises": 9
   },
   {
    "id": "environment",
    "name": "Environment",
    "description": "Land, water, waste, biodiversity",
    "origin": "config",
-   "promises": 2
+   "promises": 3
   },
   {
    "id": "integrity",
@@ -17761,7 +19660,7 @@
    "name": "First Nations",
    "description": "Closing the Gap, land rights, representation",
    "origin": "config",
-   "promises": 1
+   "promises": 2
   },
   {
    "id": "migration",
@@ -17789,7 +19688,7 @@
    "name": "Budget & tax",
    "description": "Tax, spending, debt, public service size",
    "origin": "config",
-   "promises": 13
+   "promises": 18
   },
   {
    "id": "regions",
@@ -18443,7 +20342,7 @@
     "party": "alp",
     "leader": "Ben Carroll",
     "start": "2022-11-26",
-    "end": "2026-11-28",
+    "end": "2026-11-30",
     "current": false,
     "promises": 0,
     "delivered_pct": null,
@@ -18454,10 +20353,10 @@
     "label": "Wilson Liberal\u2013National Government",
     "party": "lib",
     "leader": "Jess Wilson",
-    "start": "2026-11-28",
+    "start": "2026-11-30",
     "end": null,
     "current": true,
-    "promises": 5,
+    "promises": 13,
     "delivered_pct": 0,
     "promise_list": []
    }
@@ -18603,8 +20502,8 @@
     "start": "2024-10-28",
     "end": null,
     "current": true,
-    "promises": 13,
-    "delivered_pct": 92,
+    "promises": 14,
+    "delivered_pct": 93,
     "promise_list": []
    }
   ],
@@ -19363,8 +21262,54 @@
    }
   ],
   "NSW": [],
-  "VIC": [],
+  "VIC": [
+   {
+    "title": "Payroll tax cut",
+    "kind": "plan",
+    "stage": "Announced; bill expected before Christmas",
+    "summary": "Lift the payroll tax-free threshold and cut the rate for metropolitan employers.",
+    "url": "https://smartcompany.com.au/tax/jess-wilson-payroll-tax-cut-for-victorian-businesses",
+    "introduced_on": null,
+    "passed_on": null,
+    "starts_on": null,
+    "checked_on": "2026-12-06",
+    "promise": {
+     "id": "vic-lib-lift-the-payroll-tax-free-threshold-from-1-million-to-1-2-mi",
+     "title": "Lift the payroll tax-free threshold from $1 million to $1.2 million over two years"
+    },
+    "passed": false
+   },
+   {
+    "title": "Repeal the Statewide Treaty",
+    "kind": "plan",
+    "stage": "Announced; bill promised within 100 days",
+    "summary": "The new government has confirmed it will introduce a bill to repeal the Treaty and replace its governance bodies.",
+    "url": "https://nit.com.au/02-12-2026/27833/the-new-victorian-government-has-vowed-to-repeal-the-first-nations-treaty-but-how-would-this-actually-work",
+    "introduced_on": null,
+    "passed_on": null,
+    "starts_on": null,
+    "checked_on": "2026-12-06",
+    "promise": {
+     "id": "vic-lib-introduce-legislation-to-repeal-the-statewide-treaty-within-",
+     "title": "Introduce legislation to repeal the Statewide Treaty within 100 days"
+    },
+    "passed": false
+   }
+  ],
   "QLD": [
+   {
+    "title": "Industrial Relations and Other Legislation Amendment Bill 2026",
+    "kind": "change",
+    "stage": "Passed 3 Dec 2026; key parts start 1 Jan 2027",
+    "summary": "WorkCover changes, including a higher bar for psychological injury claims and tighter fraud rules.",
+    "url": "https://statements.qld.gov.au/statements/106564",
+    "introduced_on": "2026-10-14",
+    "passed_on": "2026-12-03",
+    "starts_on": "2027-01-01",
+    "checked_on": "2026-12-06",
+    "promise": null,
+    "passed": true
+   },
    {
     "title": "Interconnected photoelectric smoke alarms required in all homes",
     "kind": "change",
@@ -19416,19 +21361,146 @@
     "checked_on": "2026-12-06",
     "promise": null,
     "passed": false
+   }
+  ],
+  "WA": [],
+  "SA": [],
+  "TAS": [],
+  "ACT": [],
+  "NT": []
+ },
+ "changes": {
+  "FED": [
+   {
+    "title": "Minimum 30% tax on discretionary trust income passed",
+    "date": "2026-11-26",
+    "summary": "Legislated in November 2026 and starting 1 July 2028. It was a budget measure rather than a 2025 election promise.",
+    "url": "https://www.pwc.com.au/tax/tax-alerts/trust-minimum-tax-and-cgt-changes-pass-parliament-with-more-law-still-to-come.html",
+    "checked_on": "2026-12-06",
+    "relation": "not-promised",
+    "relation_label": "Not an election promise",
+    "government": "Albanese Labor Government (term 2)",
+    "promise": null
+   }
+  ],
+  "NSW": [],
+  "VIC": [
+   {
+    "title": "Royal commission into the construction industry",
+    "date": "2026-07-28",
+    "summary": "New Premier Ben Carroll announced a royal commission into construction as his first act, after reports that bikies had infiltrated the government's infrastructure program.",
+    "url": "https://www.capitalbrief.com/briefing/new-victoria-premier-ben-carroll-to-call-construction-royal-commission-as-allan-resigns-0d1b1f6c-fb05-407f-8066-48831721ab09/",
+    "checked_on": "2026-12-06",
+    "relation": "not-promised",
+    "relation_label": "Not an election promise",
+    "government": "Andrews\u2013Allan\u2013Carroll Labor Government (2022\u201326 term)",
+    "promise": null
+   }
+  ],
+  "QLD": [
+   {
+    "title": "Higher bar for psychological injury WorkCover claims",
+    "date": "2026-12-03",
+    "summary": "Work must now be 'the major significant contributing factor' for a psychological or psychiatric injury claim, not just 'a significant contributing factor'. Part of a wider WorkCover package passed in December 2026; key parts start 1 January 2027.",
+    "url": "https://statements.qld.gov.au/statements/106564",
+    "checked_on": "2026-12-06",
+    "relation": "not-promised",
+    "relation_label": "Not an election promise",
+    "government": "Crisafulli LNP Government",
+    "promise": null
    },
    {
-    "title": "Industrial Relations and Other Legislation Amendment Bill 2026",
-    "kind": "bill",
-    "stage": "Before committee",
-    "summary": "Broad changes including the workers' compensation scheme; referred to the State Development, Infrastructure and Works Committee.",
-    "url": "https://knowledge.dlapiper.com/dlapiperknowledge/globalemploymentlatestdevelopments/2026/queensland-australia-government-introduces-bill-to-strengthen-workers-compensation-regime",
-    "introduced_on": "2026-10-14",
-    "passed_on": null,
-    "starts_on": null,
+    "title": "Gabba pitch to be moved to the new stadium; cost not disclosed",
+    "date": "2026-09-21",
+    "summary": "The government announced a hybrid pitch carrying the Gabba wicket to Brisbane Stadium after 2032 but did not say what it will cost, saying only that it is funded within the $7.1 billion Games infrastructure budget.",
+    "url": "https://www.ausleisure.com.au/news/gabba-wicket-to-be-relocated-to-new-brisbane-stadium",
     "checked_on": "2026-12-06",
-    "promise": null,
-    "passed": false
+    "relation": "not-promised",
+    "relation_label": "Not an election promise",
+    "government": "Crisafulli LNP Government",
+    "promise": null
+   },
+   {
+    "title": "Zero-emission bus rule dropped; 630 new buses with no electric requirement",
+    "date": "2026-09-01",
+    "summary": "The previous rule that every new South East Queensland bus be zero-emission from 2025 was dropped. The 630-bus tender doesn't require electric buses, and the transport minister called electric buses 'big, expensive paperweights'.",
+    "url": "https://www.evinfrastructurenews.com/ev-regulations/-big-expensive-paperweights-australia-s-queensland-scraps-labor-s-electric-bus-mandate",
+    "checked_on": "2026-12-06",
+    "relation": "not-promised",
+    "relation_label": "Not an election promise",
+    "government": "Crisafulli LNP Government",
+    "promise": null
+   },
+   {
+    "title": "Renewable energy targets repealed",
+    "date": "2025-12-10",
+    "summary": "The Energy Roadmap Amendment Act 2025 removed the legislated 50/70/80% renewable targets and set out longer lives for coal power stations.",
+    "url": "https://statements.qld.gov.au/statements/104166",
+    "checked_on": "2026-12-06",
+    "relation": "keeps",
+    "relation_label": "Keeps a promise",
+    "government": "Crisafulli LNP Government",
+    "promise": {
+     "id": "qld-lnp-repeal-the-legislated-renewable-energy-targets-50-by-2030-70",
+     "title": "Repeal the legislated renewable energy targets (50% by 2030, 70% by 2032, 80% by 2035)",
+     "status": "Delivered"
+    }
+   },
+   {
+    "title": "Gold Coast Light Rail Stage 4 (Burleigh to Coolangatta) cancelled",
+    "date": "2025-09-01",
+    "summary": "Planning stopped after the review and community consultation the LNP promised at the election. Enhanced buses and a regional transport study replace it.",
+    "url": "https://statements.qld.gov.au/statements/103428",
+    "checked_on": "2026-12-06",
+    "relation": "not-promised",
+    "relation_label": "Not an election promise",
+    "government": "Crisafulli LNP Government",
+    "promise": null
+   },
+   {
+    "title": "New Olympic stadium to be built at Victoria Park",
+    "date": "2025-03-25",
+    "summary": "A 63,000-seat stadium was announced after the 100-day Games review, despite the pre-election promise of no new stadium.",
+    "url": "https://www.rnz.co.nz/news/top/547487/new-brisbane-stadium-to-be-built-at-victoria-park-for-2032-olympic-and-paralympic-games",
+    "checked_on": "2026-12-06",
+    "relation": "breaks",
+    "relation_label": "Goes against a promise",
+    "government": "Crisafulli LNP Government",
+    "promise": {
+     "id": "qld-lnp-no-new-stadium-for-the-2032-olympics",
+     "title": "No new stadium for the 2032 Olympics",
+     "status": "Broken"
+    }
+   },
+   {
+    "title": "Path to Treaty Act repealed",
+    "date": "2024-11-28",
+    "summary": "Repealed within weeks of taking office, ending the Truth-telling and Healing Inquiry.",
+    "url": "https://statements.qld.gov.au/statements/101654",
+    "checked_on": "2026-12-06",
+    "relation": "keeps",
+    "relation_label": "Keeps a promise",
+    "government": "Crisafulli LNP Government",
+    "promise": {
+     "id": "qld-lnp-repeal-the-path-to-treaty-act-and-end-the-truth-telling-inqu",
+     "title": "Repeal the Path to Treaty Act and end the Truth-telling Inquiry",
+     "status": "Delivered"
+    }
+   },
+   {
+    "title": "Pioneer-Burdekin pumped hydro scrapped",
+    "date": "2024-11-04",
+    "summary": "Scrapped within days of the election; the smaller replacement projects had not been named at last check.",
+    "url": "https://reneweconomy.com.au/queensland-premier-says-costs-of-dumped-pioneer-pumped-hydro-project-blew-out-to-37-billion/amp/",
+    "checked_on": "2026-12-06",
+    "relation": "partly",
+    "relation_label": "Partly keeps a promise",
+    "government": "Crisafulli LNP Government",
+    "promise": {
+     "id": "qld-lnp-scrap-the-pioneer-burdekin-pumped-hydro-project-and-build-sm",
+     "title": "Scrap the Pioneer-Burdekin pumped hydro project and build smaller ones",
+     "status": "Partly delivered"
+    }
    }
   ],
   "WA": [],

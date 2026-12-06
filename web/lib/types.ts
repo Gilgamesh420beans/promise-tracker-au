@@ -134,6 +134,7 @@ export interface PromiseDetail extends PromiseSummary {
   made_at_url: string | null;
   target_metric: string | null;
   target_value: number | null;
+  changes?: MajorChange[];
   status_history: { status: string; outcome: string | null; date: string; reason: string; approved_by: string; automatic: boolean }[];
   evidence: Evidence[];
   comparisons: Comparison[];
@@ -192,7 +193,14 @@ export interface Government {
 }
 
 export interface Upcoming {
-  title: string; kind: "bill" | "change"; stage: string | null; summary: string | null; url: string | null;
+  title: string; kind: "bill" | "change" | "plan"; stage: string | null; summary: string | null; url: string | null;
   introduced_on: string | null; passed_on: string | null; starts_on: string | null; checked_on: string | null;
   promise: { id: string; title: string } | null; passed: boolean;
+}
+
+export type ChangeRelation = "keeps" | "partly" | "breaks" | "not-promised";
+export interface MajorChange {
+  title: string; date: string | null; summary: string | null; url: string | null; checked_on: string | null;
+  relation: ChangeRelation; relation_label: string; government: string | null;
+  promise: { id: string; title: string; status: string | null } | null;
 }
