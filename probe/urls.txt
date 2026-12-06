@@ -21,3 +21,14 @@ https://data.api.abs.gov.au/rest/dataflow/ABS/CPI
 https://data.api.abs.gov.au/rest/data/ABS,CPI,2.0.0/3.10001.10.50.Q?startPeriod=2022-Q1&format=jsondata
 https://data.gov.au/data/api/3/action/package_search?q=apprentices%20trainees&rows=5
 https://www.ncver.edu.au/research-and-statistics/data/all-data
+# News feeds
+https://www.abc.net.au/news/feed/104217372/rss.xml
+https://www.abc.net.au/news/feed/51120/rss.xml
+https://www.theguardian.com/australia-news/queensland/rss
+https://www.theguardian.com/australia-news/victoria/rss
+https://www.theguardian.com/australia-news/new-south-wales/rss
+https://www.theguardian.com/australia-news/western-australia/rss
+https://www.theguardian.com/australia-news/south-australia/rss
+https://www.theguardian.com/australia-news/tasmania/rss
+https://www.crikey.com.au/politics/feed/
+https://www.sbs.com.au/news/topic/australia/feed

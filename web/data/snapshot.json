@@ -79,13 +79,13 @@
    "crossbench_note": null,
    "scorecard": {
     "Not started": 13,
-    "In progress": 0,
+    "In progress": 1,
     "Partly delivered": 0,
     "Delivered": 0,
     "Stalled": 0,
     "Off track": 0
    },
-   "total": 13,
+   "total": 14,
    "pace": {
     "delivered_pct": 0,
     "term_elapsed_pct": 0
@@ -9793,6 +9793,158 @@
     "unsupported": 0
    },
    "similar_elsewhere": []
+  },
+  "vic-lib-pause-and-review-the-suburban-rail-loop": {
+   "id": "vic-lib-pause-and-review-the-suburban-rail-loop",
+   "title": "Pause and review the Suburban Rail Loop",
+   "jurisdiction": "VIC",
+   "party": "lib",
+   "portfolio": "Transport",
+   "topics": [
+    "transport"
+   ],
+   "issues": [
+    "transport",
+    "budget-tax"
+   ],
+   "origin": "official list",
+   "is_aspiration": false,
+   "made_on": "2026-11-27",
+   "deadline": null,
+   "cost_aud": null,
+   "status": "In progress",
+   "board_column": "In progress",
+   "outcome": null,
+   "delivered_on": null,
+   "last_change": "2026-12-06",
+   "days_overdue": 0,
+   "confidence": 69.5,
+   "confidence_band": "Moderate",
+   "needs_primary_source": false,
+   "tried_elsewhere": [],
+   "in_government": true,
+   "past_government": null,
+   "last_activity": "2026-12-05",
+   "inactive_days": 1,
+   "milestones": [],
+   "quote": null,
+   "made_at_url": "https://beat.com.au/?p=462053",
+   "target_metric": null,
+   "target_value": null,
+   "status_history": [
+    {
+     "status": "Not started",
+     "outcome": null,
+     "date": "2026-11-27",
+     "reason": "Imported from a list of election commitments.",
+     "approved_by": "automatic import",
+     "automatic": true,
+     "evidence_source_ids": []
+    },
+    {
+     "status": "In progress",
+     "outcome": null,
+     "date": "2026-12-06",
+     "reason": "Initial research: Review of SRL East by Sir Rod Eddington announced 6 Dec 2026; contracted works continue but no new contracts while it runs. Report due end of February, to be made public.",
+     "approved_by": "initial research (sourced)",
+     "automatic": false,
+     "evidence_source_ids": [
+      296
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "id": 296,
+     "title": "Transport infrastructure expert to lead review of Suburban Rail Loop",
+     "url": "https://www.abc.net.au/news/2026-12-06/suburban-rail-loop-review-jess-wilson/107466924",
+     "publisher": "ABC News",
+     "kind": "news",
+     "published_at": "2026-12-05",
+     "reliability": 69.5,
+     "band": "Moderate",
+     "layer": 3,
+     "stance": "supports",
+     "breakdown": {
+      "factors": {
+       "T": 70.0,
+       "I": 100.0,
+       "H": 70.0,
+       "C": 20.0,
+       "X": 50.0,
+       "F": 100.0
+      },
+      "weights": {
+       "T": 0.3,
+       "I": 0.2,
+       "H": 0.15,
+       "C": 0.15,
+       "X": 0.1,
+       "F": 0.1
+      },
+      "total": 69.5,
+      "band": "Moderate",
+      "method_version": "1.0.0",
+      "override_reason": null
+     },
+     "flags": [],
+     "summary": null,
+     "label": "news report",
+     "government_claim": false,
+     "relation": null,
+     "ai_summary": "Review of SRL East by Sir Rod Eddington announced 6 Dec 2026; contracted works continue but no new contracts while it runs. Report due end of February, to be made public.",
+     "ai_quote": null,
+     "figures": [],
+     "outlet": {
+      "id": "abc",
+      "name": "ABC",
+      "owner_chain": [
+       {
+        "entity": "Commonwealth of Australia",
+        "stake": "statutory corporation",
+        "note": "ABC Act 1983"
+       }
+      ],
+      "commercial_interests": [],
+      "funding_model": "Public (Commonwealth appropriation)",
+      "track_record_reviewed": false
+     },
+     "author": {
+      "name": "Larissa Ham",
+      "beat": null,
+      "corrections_3y": 0,
+      "findings_upheld_3y": 0,
+      "factcheck_negative_3y": 0,
+      "declared_affiliations": []
+     }
+    }
+   ],
+   "comparisons": [],
+   "changes": [
+    {
+     "title": "Suburban Rail Loop East put under review",
+     "date": "2026-12-06",
+     "summary": "Sir Rod Eddington will review whether continuing SRL East (26km, six stations, Cheltenham to Box Hill, original budget $34.5 billion) is in the state's interest. Contracted works continue; no new contracts are signed during the review.",
+     "url": "https://www.abc.net.au/news/2026-12-06/suburban-rail-loop-review-jess-wilson/107466924",
+     "checked_on": "2026-12-06",
+     "relation": "keeps",
+     "relation_label": "Keeps a promise",
+     "government": "Wilson Liberal\u2013National Government",
+     "promise": {
+      "id": "vic-lib-pause-and-review-the-suburban-rail-loop",
+      "title": "Pause and review the Suburban Rail Loop",
+      "status": "In progress"
+     }
+    }
+   ],
+   "metrics": [],
+   "claims": [],
+   "evidence_summary": {
+    "worked": 0,
+    "did_not_work": 0,
+    "unsupported": 0
+   },
+   "similar_elsewhere": []
   }
  },
  "boards": {
@@ -10570,7 +10722,42 @@
     },
     {
      "name": "In progress",
-     "items": []
+     "items": [
+      {
+       "id": "vic-lib-pause-and-review-the-suburban-rail-loop",
+       "title": "Pause and review the Suburban Rail Loop",
+       "jurisdiction": "VIC",
+       "party": "lib",
+       "portfolio": "Transport",
+       "topics": [
+        "transport"
+       ],
+       "issues": [
+        "transport",
+        "budget-tax"
+       ],
+       "origin": "official list",
+       "is_aspiration": false,
+       "made_on": "2026-11-27",
+       "deadline": null,
+       "cost_aud": null,
+       "status": "In progress",
+       "board_column": "In progress",
+       "outcome": null,
+       "delivered_on": null,
+       "last_change": "2026-12-06",
+       "days_overdue": 0,
+       "confidence": 69.5,
+       "confidence_band": "Moderate",
+       "needs_primary_source": false,
+       "tried_elsewhere": [],
+       "in_government": true,
+       "past_government": null,
+       "last_activity": "2026-12-05",
+       "inactive_days": 1,
+       "milestones": []
+      }
+     ]
     },
     {
      "name": "Partly delivered",
@@ -10599,6 +10786,7 @@
     "Planning",
     "Police",
     "Tax",
+    "Transport",
     "Treasury",
     "Water / Treasury"
    ],
@@ -11035,6 +11223,40 @@
      "past_government": null,
      "last_activity": "2026-11-30",
      "inactive_days": 6,
+     "milestones": []
+    },
+    {
+     "id": "vic-lib-pause-and-review-the-suburban-rail-loop",
+     "title": "Pause and review the Suburban Rail Loop",
+     "jurisdiction": "VIC",
+     "party": "lib",
+     "portfolio": "Transport",
+     "topics": [
+      "transport"
+     ],
+     "issues": [
+      "transport",
+      "budget-tax"
+     ],
+     "origin": "official list",
+     "is_aspiration": false,
+     "made_on": "2026-11-27",
+     "deadline": null,
+     "cost_aud": null,
+     "status": "In progress",
+     "board_column": "In progress",
+     "outcome": null,
+     "delivered_on": null,
+     "last_change": "2026-12-06",
+     "days_overdue": 0,
+     "confidence": 69.5,
+     "confidence_band": "Moderate",
+     "needs_primary_source": false,
+     "tried_elsewhere": [],
+     "in_government": true,
+     "past_government": null,
+     "last_activity": "2026-12-05",
+     "inactive_days": 1,
      "milestones": []
     }
    ]
@@ -14178,6 +14400,16 @@
       "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
+     },
+     {
+      "id": "vic-lib-pause-and-review-the-suburban-rail-loop",
+      "title": "Pause and review the Suburban Rail Loop",
+      "lane": "Transport",
+      "status": "In progress",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
      }
     ],
     "groups": [
@@ -14185,7 +14417,8 @@
       "key": "2026-11",
       "label": "Nov 2026",
       "counts": {
-       "Not started": 8
+       "Not started": 8,
+       "In progress": 1
       },
       "promise_ids": [
        "vic-lib-introduce-legislation-to-repeal-the-statewide-treaty-within-",
@@ -14195,7 +14428,8 @@
        "vic-lib-lift-the-payroll-tax-free-threshold-from-1-million-to-1-2-mi",
        "vic-lib-scrap-the-expanded-emergency-services-levy",
        "vic-lib-legislate-to-abolish-victoria-s-gas-ban",
-       "vic-lib-hire-an-extra-3-000-police"
+       "vic-lib-hire-an-extra-3-000-police",
+       "vic-lib-pause-and-review-the-suburban-rail-loop"
       ]
      },
      {
@@ -14365,6 +14599,16 @@
       "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
+     },
+     {
+      "id": "vic-lib-pause-and-review-the-suburban-rail-loop",
+      "title": "Pause and review the Suburban Rail Loop",
+      "lane": "Transport",
+      "status": "In progress",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
      }
     ],
     "groups": [
@@ -14372,7 +14616,8 @@
       "key": "2026-Q4",
       "label": "Q4 2026",
       "counts": {
-       "Not started": 8
+       "Not started": 8,
+       "In progress": 1
       },
       "promise_ids": [
        "vic-lib-introduce-legislation-to-repeal-the-statewide-treaty-within-",
@@ -14382,7 +14627,8 @@
        "vic-lib-lift-the-payroll-tax-free-threshold-from-1-million-to-1-2-mi",
        "vic-lib-scrap-the-expanded-emergency-services-levy",
        "vic-lib-legislate-to-abolish-victoria-s-gas-ban",
-       "vic-lib-hire-an-extra-3-000-police"
+       "vic-lib-hire-an-extra-3-000-police",
+       "vic-lib-pause-and-review-the-suburban-rail-loop"
       ]
      },
      {
@@ -14547,6 +14793,16 @@
       "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
+     },
+     {
+      "id": "vic-lib-pause-and-review-the-suburban-rail-loop",
+      "title": "Pause and review the Suburban Rail Loop",
+      "lane": "Transport",
+      "status": "In progress",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
      }
     ],
     "groups": [
@@ -14554,7 +14810,8 @@
       "key": "FY2027",
       "label": "FY27 (2026\u201327)",
       "counts": {
-       "Not started": 8
+       "Not started": 8,
+       "In progress": 1
       },
       "promise_ids": [
        "vic-lib-introduce-legislation-to-repeal-the-statewide-treaty-within-",
@@ -14564,7 +14821,8 @@
        "vic-lib-lift-the-payroll-tax-free-threshold-from-1-million-to-1-2-mi",
        "vic-lib-scrap-the-expanded-emergency-services-levy",
        "vic-lib-legislate-to-abolish-victoria-s-gas-ban",
-       "vic-lib-hire-an-extra-3-000-police"
+       "vic-lib-hire-an-extra-3-000-police",
+       "vic-lib-pause-and-review-the-suburban-rail-loop"
       ]
      },
      {
@@ -14724,6 +14982,16 @@
       "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
+     },
+     {
+      "id": "vic-lib-pause-and-review-the-suburban-rail-loop",
+      "title": "Pause and review the Suburban Rail Loop",
+      "lane": "Transport",
+      "status": "In progress",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
      }
     ],
     "groups": [
@@ -14731,7 +14999,8 @@
       "key": "2026",
       "label": "2026",
       "counts": {
-       "Not started": 13
+       "Not started": 13,
+       "In progress": 1
       },
       "promise_ids": [
        "vic-lib-introduce-legislation-to-repeal-the-statewide-treaty-within-",
@@ -14742,6 +15011,7 @@
        "vic-lib-scrap-the-expanded-emergency-services-levy",
        "vic-lib-legislate-to-abolish-victoria-s-gas-ban",
        "vic-lib-hire-an-extra-3-000-police",
+       "vic-lib-pause-and-review-the-suburban-rail-loop",
        "vic-lib-2026-1",
        "vic-lib-2026-2",
        "vic-lib-2026-3",
@@ -14897,6 +15167,16 @@
       "end": 2026.9287671232876,
       "deadline": null,
       "milestones": []
+     },
+     {
+      "id": "vic-lib-pause-and-review-the-suburban-rail-loop",
+      "title": "Pause and review the Suburban Rail Loop",
+      "lane": "Transport",
+      "status": "In progress",
+      "start": 2026.9041095890411,
+      "end": 2026.9287671232876,
+      "deadline": null,
+      "milestones": []
      }
     ],
     "groups": [
@@ -14904,7 +15184,8 @@
       "key": "2022-11-26",
       "label": "Andrews\u2013Allan\u2013Carroll Labor Government (2022\u201326 term)",
       "counts": {
-       "Not started": 13
+       "Not started": 13,
+       "In progress": 1
       },
       "promise_ids": [
        "vic-lib-introduce-legislation-to-repeal-the-statewide-treaty-within-",
@@ -14915,6 +15196,7 @@
        "vic-lib-scrap-the-expanded-emergency-services-levy",
        "vic-lib-legislate-to-abolish-victoria-s-gas-ban",
        "vic-lib-hire-an-extra-3-000-police",
+       "vic-lib-pause-and-review-the-suburban-rail-loop",
        "vic-lib-2026-1",
        "vic-lib-2026-2",
        "vic-lib-2026-3",
@@ -15035,7 +15317,7 @@
       "end": 2026.9287671232876,
       "status": "government",
       "delivery_rate": 0,
-      "promises": 13
+      "promises": 14
      }
     ],
     "ticks": [
@@ -19632,7 +19914,7 @@
    "name": "Transport & infrastructure",
    "description": "Roads, rail, public transport, ports, public assets",
    "origin": "config",
-   "promises": 17
+   "promises": 18
   },
   {
    "id": "crime-justice",
@@ -19688,7 +19970,7 @@
    "name": "Budget & tax",
    "description": "Tax, spending, debt, public service size",
    "origin": "config",
-   "promises": 18
+   "promises": 19
   },
   {
    "id": "regions",
@@ -20356,7 +20638,7 @@
     "start": "2026-11-30",
     "end": null,
     "current": true,
-    "promises": 13,
+    "promises": 14,
     "delivered_pct": 0,
     "promise_list": []
    }
@@ -21294,6 +21576,22 @@
      "title": "Introduce legislation to repeal the Statewide Treaty within 100 days"
     },
     "passed": false
+   },
+   {
+    "title": "Suburban Rail Loop East review report",
+    "kind": "plan",
+    "stage": "Review under way; report due end of February 2027, to be published",
+    "summary": "Will recommend whether to continue SRL East, covering benefits, contracts, costs and funding.",
+    "url": "https://www.abc.net.au/news/2026-12-06/suburban-rail-loop-review-jess-wilson/107466924",
+    "introduced_on": null,
+    "passed_on": null,
+    "starts_on": null,
+    "checked_on": "2026-12-06",
+    "promise": {
+     "id": "vic-lib-pause-and-review-the-suburban-rail-loop",
+     "title": "Pause and review the Suburban Rail Loop"
+    },
+    "passed": false
    }
   ],
   "QLD": [
@@ -21385,6 +21683,21 @@
   ],
   "NSW": [],
   "VIC": [
+   {
+    "title": "Suburban Rail Loop East put under review",
+    "date": "2026-12-06",
+    "summary": "Sir Rod Eddington will review whether continuing SRL East (26km, six stations, Cheltenham to Box Hill, original budget $34.5 billion) is in the state's interest. Contracted works continue; no new contracts are signed during the review.",
+    "url": "https://www.abc.net.au/news/2026-12-06/suburban-rail-loop-review-jess-wilson/107466924",
+    "checked_on": "2026-12-06",
+    "relation": "keeps",
+    "relation_label": "Keeps a promise",
+    "government": "Wilson Liberal\u2013National Government",
+    "promise": {
+     "id": "vic-lib-pause-and-review-the-suburban-rail-loop",
+     "title": "Pause and review the Suburban Rail Loop",
+     "status": "In progress"
+    }
+   },
    {
     "title": "Royal commission into the construction industry",
     "date": "2026-07-28",

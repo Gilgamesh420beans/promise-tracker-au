@@ -195,11 +195,63 @@ cron = "5 * * * *"                                    # hourly
   independence = "independent"
   publisher = "Guardian Australia"
   jurisdiction = "FED"
+  # News feeds: checked by the 'Check data sources' run; a feed that stops working is reported, not fatal.
   [[rss.feeds]]
-  url = "https://www.abc.net.au/news/feed/51120/rss.xml"   # ABC 'Just In'; VERIFY / swap for a politics feed
+  url = "https://www.abc.net.au/news/feed/104217372/rss.xml"
   kind = "news"
   independence = "independent"
-  publisher = "ABC News"
+  publisher = "ABC News: Politics"
+  [[rss.feeds]]
+  url = "https://www.abc.net.au/news/feed/51120/rss.xml"
+  kind = "news"
+  independence = "independent"
+  publisher = "ABC News: Just In"
+  [[rss.feeds]]
+  url = "https://www.theguardian.com/australia-news/queensland/rss"
+  kind = "news"
+  independence = "independent"
+  publisher = "Guardian Australia: Queensland"
+  jurisdiction = "QLD"
+  [[rss.feeds]]
+  url = "https://www.theguardian.com/australia-news/victoria/rss"
+  kind = "news"
+  independence = "independent"
+  publisher = "Guardian Australia: Victoria"
+  jurisdiction = "VIC"
+  [[rss.feeds]]
+  url = "https://www.theguardian.com/australia-news/new-south-wales/rss"
+  kind = "news"
+  independence = "independent"
+  publisher = "Guardian Australia: New South Wales"
+  jurisdiction = "NSW"
+  [[rss.feeds]]
+  url = "https://www.theguardian.com/australia-news/western-australia/rss"
+  kind = "news"
+  independence = "independent"
+  publisher = "Guardian Australia: Western Australia"
+  jurisdiction = "WA"
+  [[rss.feeds]]
+  url = "https://www.theguardian.com/australia-news/south-australia/rss"
+  kind = "news"
+  independence = "independent"
+  publisher = "Guardian Australia: South Australia"
+  jurisdiction = "SA"
+  [[rss.feeds]]
+  url = "https://www.theguardian.com/australia-news/tasmania/rss"
+  kind = "news"
+  independence = "independent"
+  publisher = "Guardian Australia: Tasmania"
+  jurisdiction = "TAS"
+  [[rss.feeds]]
+  url = "https://www.crikey.com.au/politics/feed/"
+  kind = "news"
+  independence = "independent"
+  publisher = "Crikey: Politics"
+  [[rss.feeds]]
+  url = "https://www.sbs.com.au/news/topic/australia/feed"
+  kind = "news"
+  independence = "independent"
+  publisher = "SBS News: Australia"
   # Ministerial media releases: add each minister's/department's RSS feed (VERIFY availability)
   # [[rss.feeds]]
   # url = "https://ministers.dewr.gov.au/rss.xml"
