@@ -54,6 +54,11 @@ class InstrumentRecord:
     introduced_on: dt.date | None = None
     passed_on: dt.date | None = None
     commenced_on: dt.date | None = None
+    starts_on: dt.date | None = None
+    summary: str | None = None
+    checked_on: dt.date | None = None
+    promise_ref: str | None = None
+    relation: str | None = None
 
 
 @dataclass
@@ -188,3 +193,29 @@ def parse_date(value: str | None) -> dt.date | None:
         return dt.date.fromisoformat(value[:10])
     except ValueError:
         return None
+
+
+# Independent auditors and statistics agencies sit on gov.au but are not the minister's own voice.
+AUDITORS = {"anao.gov.au", "qao.qld.gov.au", "audit.vic.gov.au", "audit.nsw.gov.au", "audit.wa.gov.au",
+            "audit.sa.gov.au", "audit.tas.gov.au", "audit.act.gov.au", "ago.nt.gov.au"}
+STATS = {"abs.gov.au", "aihw.gov.au", "ncver.edu.au", "aec.gov.au", "transparency.aec.gov.au"}
+
+
+def source_kind_for_url(url: str) -> tuple[SourceKind, Independence]:
+    """Best guess at what kind of source a URL is, from its host alone."""
+    host = url.split("/")[2].lower() if "//" in url else url.lower()
+    if host.removeprefix("www.") in AUDITORS or host.endswith("pbo.gov.au"):
+        return SourceKind.AUDIT, Independence.INDEPENDENT
+    if host.removeprefix("www.") in STATS:
+        return SourceKind.OFFICIAL_DATA, Independence.STATISTICAL_AGENCY
+    if host.endswith("legislation.gov.au") or host.startswith("legislation.") or ".legislation." in host:
+        return SourceKind.LEGISLATION, Independence.INDEPENDENT
+    if "parliament" in host or host.startswith("hansard"):
+        return SourceKind.LEGISLATION if "legislation" in host else SourceKind.MINISTERIAL_RELEASE, Independence.MINISTER
+    if host.endswith("gov.au") or host in ("arr.news", "www.miragenews.com", "miragenews.com"):   # incl. republished releases
+        return SourceKind.MINISTERIAL_RELEASE, Independence.MINISTER
+    if host.endswith("wikipedia.org"):   # encyclopedia summary of the public record: a pointer, not a primary source
+        return SourceKind.ANALYSIS, Independence.INDEPENDENT
+    if any(p in host for p in ("alp.org.au", "liberal.org.au", "clp.org.au", "lnp.org.au", "actlabor")):
+        return SourceKind.PARTY, Independence.PARTY
+    return SourceKind.NEWS, Independence.INDEPENDENT

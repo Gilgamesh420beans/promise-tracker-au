@@ -6,6 +6,8 @@ import GovViews from "@/components/GovViews";
 import DonationsTracker from "@/components/DonationsTracker";
 import IssueGroups from "@/components/IssueGroups";
 import GovernmentHistory from "@/components/GovernmentHistory";
+import UpcomingChanges from "@/components/UpcomingChanges";
+import MajorChanges from "@/components/MajorChanges";
 
 type Props = { params: Promise<{ code: string }> };
 export const dynamicParams = false;
@@ -24,9 +26,11 @@ export default async function Gov({ params }: Props) {
   const [j, board, timelines, donations, issues, all] = await Promise.all([api.jurisdiction(code), api.board(code),
     api.timelines(code), api.donations(code), api.issues(), api.promises({ jurisdiction: code })]);
   const governments = await api.governments(code);
+  const upcoming = await api.upcoming(code);
+  const changes = await api.changes(code);
   const governing = all.filter((p) => p.in_government);
-  const campaign = all.filter((p) => !p.in_government && p.origin === "campaign coverage");
-  const others = all.filter((p) => !p.in_government && p.origin !== "campaign coverage");
+  const campaign = all.filter((p) => !p.in_government && !p.past_government && p.origin === "campaign coverage");
+  const others = all.filter((p) => !p.in_government && !p.past_government && p.origin !== "campaign coverage");
   const gov = party(j.government?.party);
 
   return (
@@ -38,11 +42,11 @@ export default async function Gov({ params }: Props) {
           <span style={{ width: 64, height: 64, borderRadius: 16, background: gov.colour, color: gov.ink, display: "grid", placeItems: "center", fontWeight: 900, fontSize: 20, flex: "none" }}>{gov.short}</span>
           <div className="stack" style={{ ["--gap" as string]: "4px" }}>
             <span className="kicker">{j.name}</span>
-            <h1 style={{ fontSize: 34 }}>{j.government?.label}</h1>
+            <h1 style={{ fontSize: "clamp(24px, 6vw, 34px)" }}>{j.government?.label}</h1>
             <span className="muted">Since {date(j.government?.since)} · Opposition: {party(j.opposition.party).name}{j.opposition.leader ? ` (${j.opposition.leader})` : ""}</span>
           </div>
         </div>
-        <div className="stack" style={{ minWidth: 300, ["--gap" as string]: "10px" }}>
+        <div className="stack" style={{ flex: "1 1 280px", maxWidth: 460, ["--gap" as string]: "10px" }}>
           <span className="kicker">Pace · delivered vs term elapsed</span>
           {([["Delivered", j.pace.delivered_pct, "var(--s-done)"], ["Term gone", j.pace.term_elapsed_pct, "var(--subtle)"]] as const).map(([label, pct, c]) => (
             <div key={label} style={{ display: "grid", gridTemplateColumns: "96px 1fr 48px", gap: 10, alignItems: "center", fontSize: 14 }}>
@@ -56,6 +60,8 @@ export default async function Gov({ params }: Props) {
       </section>
 
       <GovViews board={board} timelines={timelines} label={j.government?.label ?? j.name} />
+
+      <MajorChanges items={changes} place={j.name} />
 
       <section className="card stack">
         <div className="stack" style={{ ["--gap" as string]: "4px" }}>
@@ -77,6 +83,8 @@ export default async function Gov({ params }: Props) {
           </details>
         )}
       </section>
+
+      <UpcomingChanges items={upcoming} place={j.name} />
 
       <GovernmentHistory governments={governments} generated={api.generated()} />
 

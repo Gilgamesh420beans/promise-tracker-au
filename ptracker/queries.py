@@ -48,7 +48,8 @@ def promise_dict(p: m.Promise, today: dt.date, full: bool = False) -> dict:
         "needs_primary_source": p.status in (m.Status.DELIVERED, m.Status.BROKEN)
                                 and not any((s or 0) >= STRONG_EVIDENCE for s in status_scores),
         "tried_elsewhere": sorted({c.country for c in p.comparisons}),
-        "in_government": p.term_id is not None,
+        "in_government": p.term_id is not None and p.term is not None and p.term.ended is None,
+        "past_government": p.term.label if p.term is not None and p.term.ended is not None else None,
         "last_activity": last_activity,
         "inactive_days": (today - last_activity).days if p.status in (m.Status.NOT_STARTED, m.Status.IN_PROGRESS) else 0,
         "milestones": [{"type": x.type, "date": x.date, "label": x.label} for x in p.milestones],
@@ -379,3 +380,61 @@ def recent_claims(s: Session, limit: int = 200) -> list[dict]:
     """Every graded claim in media coverage, newest first, for the 'Claims checked' page."""
     rows = sorted(s.scalars(select(m.Claim)), key=lambda c: (c.source.published_at or dt.date.min), reverse=True)
     return [claim_dict(c) for c in rows[:limit]]
+
+
+_FINISHED = ("act", "assent", "not proceeding", "lapsed", "negatived", "withdrawn", "failed", "removed")
+
+
+def upcoming(s: Session, code: str, today: dt.date) -> list[dict]:
+    """Bills still before parliament, and passed laws or announced changes that haven't started yet."""
+    out = []
+    for i in s.scalars(select(m.Instrument).where(m.Instrument.jurisdiction_code == code,
+                                                  m.Instrument.type.in_(("bill", "change", "plan")))):
+        stage = (i.stage or "").lower()
+        started = i.starts_on is not None and i.starts_on <= today
+        finished_bill = i.type == "bill" and any(w in stage for w in _FINISHED)
+        if started or finished_bill or (i.commenced_on and i.commenced_on <= today):
+            continue
+        promise = None
+        if i.promise_ref:
+            p = s.scalar(select(m.Promise).where(m.Promise.source_ref == i.promise_ref))
+            promise = {"id": p.id, "title": p.title} if p else None
+        out.append({"title": i.title, "kind": i.type, "stage": i.stage, "summary": i.summary, "url": i.url,
+                    "introduced_on": i.introduced_on, "passed_on": i.passed_on, "starts_on": i.starts_on,
+                    "checked_on": i.checked_on, "promise": promise,
+                    "passed": i.passed_on is not None})
+    # starting soonest first, then bills newest first
+    out.sort(key=lambda d: (d["starts_on"] is None, d["starts_on"] or dt.date.max,
+                            -(d["introduced_on"] or dt.date.min).toordinal()))
+    return out
+
+
+RELATION_LABEL = {"keeps": "Keeps a promise", "partly": "Partly keeps a promise", "breaks": "Goes against a promise",
+                  "not-promised": "Not an election promise"}
+
+
+def _change_dict(s: Session, i: m.Instrument) -> dict:
+    p = s.scalar(select(m.Promise).where(m.Promise.source_ref == i.promise_ref)) if i.promise_ref else None
+    term = s.scalar(select(m.GovernmentTerm).where(
+        m.GovernmentTerm.jurisdiction_code == i.jurisdiction_code, m.GovernmentTerm.sworn_in <= i.passed_on,
+        (m.GovernmentTerm.ended.is_(None)) | (m.GovernmentTerm.ended > i.passed_on))
+        .order_by(m.GovernmentTerm.sworn_in.desc())) if i.passed_on else None
+    return {"title": i.title, "date": i.passed_on, "summary": i.summary, "url": i.url, "checked_on": i.checked_on,
+            "relation": i.relation or "not-promised", "relation_label": RELATION_LABEL.get(i.relation or "not-promised"),
+            "government": term.label if term else None,
+            "promise": {"id": p.id, "title": p.title, "status": p.current.status.value if p.current else None} if p else None}
+
+
+def changes(s: Session, code: str) -> list[dict]:
+    """Major decisions, newest first, each set against the governing party's election promises."""
+    rows = s.scalars(select(m.Instrument).where(m.Instrument.jurisdiction_code == code, m.Instrument.type == "decision")
+                     .order_by(m.Instrument.passed_on.desc()))
+    return [_change_dict(s, i) for i in rows]
+
+
+def changes_for_promise(s: Session, p: m.Promise) -> list[dict]:
+    if not p.source_ref:
+        return []
+    rows = s.scalars(select(m.Instrument).where(m.Instrument.promise_ref == p.source_ref, m.Instrument.type == "decision")
+                     .order_by(m.Instrument.passed_on.desc()))
+    return [_change_dict(s, i) for i in rows]

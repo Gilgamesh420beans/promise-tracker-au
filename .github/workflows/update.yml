@@ -4,6 +4,7 @@
 # One-time setup (repo Settings):
 #   Secrets:   CLOUDFLARE_API_TOKEN (permission: Cloudflare Pages - Edit), CLOUDFLARE_ACCOUNT_ID
 #   Optional:  ANTHROPIC_API_KEY (turns on AI-assisted reading; capped by max_usd_per_run in config/ai.toml)
+#              REDDIT_CLIENT_ID + REDDIT_CLIENT_SECRET (lets the lead-finder read r/auspol etc. through Reddit's API)
 #   Optional variable: AUTHORISED_BY (footer authorisation line, e.g. "A. Surname, Brisbane")
 #   Variables: CF_WORKER_NAME (the Cloudflare Worker's name, e.g. promise-tracker-au), KOFI_USERNAME, PT_USER_AGENT (include a contact email)
 # GitHub emails the repo owner if a scheduled run fails - that is the monitoring.
@@ -34,6 +35,8 @@ jobs:
       PT_RAW_DIR: /tmp/raw                         # raw fetched pages, kept as a run artifact
       PT_USER_AGENT: ${{ vars.PT_USER_AGENT }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
+      REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
       REGULAR_DAYS: "1,15"
     steps:
       - uses: actions/checkout@v4

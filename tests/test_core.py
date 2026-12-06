@@ -367,3 +367,101 @@ def test_history_adds_past_governments_once(tmp_path):
             assert g[0]["start"] <= dt.date(2016, 12, 5), code
             for a, b in zip(g, g[1:]):            # no gaps or overlaps between consecutive governments
                 assert a["end"] == b["start"], (code, a["label"], b["label"])
+
+
+def test_past_state_promises_land_on_the_right_ended_term(tmp_path):
+    """Each row of the past-state list names its own jurisdiction and date, and is kept out of
+    the current government's lists."""
+    from sqlalchemy.orm import Session
+    from ptracker import history
+    from ptracker.db import make_engine
+    from ptracker.pipeline import load_config, run_adapter
+    from ptracker.queries import promise_dict
+    eng = make_engine(f"sqlite:///{tmp_path}/sh.db")
+    init_db(eng)
+    cfg = load_config()["commitments"]
+    cfg = {**cfg, "tables": [t for t in cfg["tables"] if "states-history" in t.get("path", "")]}
+    with Session(eng) as sess:
+        seed(sess)
+        sess.flush()
+        history.sync(sess)
+        run_adapter(sess, "commitments", cfg, offline=False, today=dt.date(2026, 12, 6))
+        ps = list(sess.scalars(select(m.Promise).where(m.Promise.source_ref.like("states-history%"))))
+        assert len(ps) >= 14 and {p.jurisdiction_code for p in ps} >= {"NSW", "VIC", "QLD", "WA", "SA", "TAS", "ACT", "NT"}
+        for p in ps:
+            assert p.term is not None and p.term.jurisdiction_code == p.jurisdiction_code, p.title
+            assert p.term.sworn_in <= p.made_on + dt.timedelta(days=150), p.title
+            assert any(c.reason.startswith("Initial research") for c in p.statuses), p.title
+        ended = [p for p in ps if p.term.ended is not None]
+        assert ended and all(promise_dict(p, dt.date(2026, 12, 6))["past_government"] for p in ended)
+        assert not any(promise_dict(p, dt.date(2026, 12, 6))["in_government"] for p in ended)
+
+
+def test_upcoming_lists_open_bills_and_future_changes_only(tmp_path):
+    from sqlalchemy.orm import Session
+    from ptracker.db import make_engine
+    from ptracker.queries import upcoming
+    eng = make_engine(f"sqlite:///{tmp_path}/up.db")
+    init_db(eng)
+    with Session(eng) as sess:
+        seed(sess)
+        sess.flush()
+        rep = run_adapter(sess, "upcoming", load_config()["upcoming"], offline=False, today=dt.date(2026, 12, 6))
+        assert rep.instruments >= 6 and not rep.errors
+        today = dt.date(2026, 12, 6)
+        qld = upcoming(sess, "QLD", today)
+        assert any(i["kind"] == "bill" and not i["passed"] for i in qld)
+        assert all(i["starts_on"] is None or i["starts_on"] > today for i in qld)
+        sess.add(m.Instrument(jurisdiction_code="FED", type="bill", external_id="x", title="Old bill", stage="Act"))
+        sess.add(m.Instrument(jurisdiction_code="FED", type="change", external_id="y", title="Started",
+                              starts_on=dt.date(2026, 1, 1)))
+        sess.flush()
+        titles = [i["title"] for i in upcoming(sess, "FED", today)]
+        assert "Old bill" not in titles and "Started" not in titles and titles
+        # once a listed change's start date passes it drops off by itself
+        assert len(upcoming(sess, "QLD", dt.date(2027, 2, 2))) < len(qld)
+
+
+def test_major_changes_link_to_promises_and_governments(tmp_path):
+    from sqlalchemy.orm import Session
+    from ptracker import history
+    from ptracker.db import make_engine
+    from ptracker.queries import changes, changes_for_promise
+    eng = make_engine(f"sqlite:///{tmp_path}/ch.db")
+    init_db(eng)
+    cfg = load_config()
+    with Session(eng) as sess:
+        seed(sess)
+        sess.flush()
+        history.sync(sess)
+        run_adapter(sess, "commitments", cfg["commitments"], offline=False, today=dt.date(2026, 12, 6))
+        rep = run_adapter(sess, "changes", cfg["changes"], offline=False, today=dt.date(2026, 12, 6))
+        assert not rep.errors
+        qld = changes(sess, "QLD")
+        assert [c["date"] for c in qld] == sorted((c["date"] for c in qld), reverse=True)
+        stadium = next(c for c in qld if "Victoria Park" in c["title"])
+        assert stadium["relation"] == "breaks" and stadium["promise"] and stadium["government"] == "Crisafulli LNP Government"
+        # every change that names a promise must find it
+        for code in ("QLD", "VIC", "FED"):
+            for c in changes(sess, code):
+                assert c["relation"] == "not-promised" or c["promise"], c["title"]
+        p = sess.scalar(select(m.Promise).where(m.Promise.source_ref == "qld-2024:no-new-stadium"))
+        assert changes_for_promise(sess, p)[0]["relation"] == "breaks"
+        # Victoria's 2026 promises go to the new Wilson government, not the outgoing Labor term
+        vic = list(sess.scalars(select(m.Promise).where(m.Promise.source_ref.like("vic-2026:%"))))
+        assert vic and all(v.term.label.startswith("Wilson") for v in vic)
+
+
+def test_reddit_leads_keep_only_allowed_article_links(monkeypatch):
+    from ptracker.ingest.adapters import RedditLeads
+    from ptracker.ingest.base import Fetcher
+    cfg = {**load_config()["reddit_leads"], "subreddits": ["auspol"]}
+    monkeypatch.delenv("REDDIT_CLIENT_ID", raising=False)
+    b = RedditLeads(cfg, Fetcher("reddit_leads", offline=True, fixture_dir=FIX)).run()
+    assert not b.sources and "not set" in b.errors[0]          # no API app: skipped, clearly reported
+    monkeypatch.setenv("REDDIT_CLIENT_ID", "x")
+    monkeypatch.setenv("REDDIT_CLIENT_SECRET", "y")
+    b = RedditLeads(cfg, Fetcher("reddit_leads", offline=True, fixture_dir=FIX)).run()
+    urls = [s.url for s in b.sources]
+    assert urls == ["https://www.brisbanetimes.com.au/politics/queensland/example.html", "https://www.qao.qld.gov.au/reports/x"]
+    assert b.sources[1].kind.value == "audit" and b.sources[1].independence.value == "independent"

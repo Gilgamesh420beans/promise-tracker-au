@@ -58,6 +58,7 @@ def export(path: Path, today: dt.date) -> None:
                                "bands": [{"min": lo, "label": name} for lo, name in BANDS]}
         for p in s.scalars(select(m.Promise)):
             d = q.promise_dict(p, today, full=True)
+            d["changes"] = q.changes_for_promise(s, p)
             d["metrics"] = [{"id": ser.id, "name": ser.name, "unit": ser.unit, "publisher": ser.publisher,
                              "government_reported": ser.independence == m.Independence.MINISTER,
                              "points": [{"date": pt.date, "value": pt.value, "label": pt.label} for pt in ser.points]}
@@ -80,6 +81,8 @@ def export(path: Path, today: dt.date) -> None:
             snap.setdefault("donations", {})[j["code"]] = q.donations_summary(s, j["code"])
             j.pop("verify_note", None)
             snap.setdefault("governments", {})[j["code"]] = history.governments(s, j["code"], today)
+            snap.setdefault("upcoming", {})[j["code"]] = q.upcoming(s, j["code"], today)
+            snap.setdefault("changes", {})[j["code"]] = q.changes(s, j["code"])
             snap["timelines"][j["code"]] = {z: q.timeline(s, j["code"], today, z)
                                             for z in ("month", "quarter", "fy", "year", "term", "decade")}
     path.parent.mkdir(parents=True, exist_ok=True)

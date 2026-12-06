@@ -32,9 +32,9 @@ JURISDICTIONS = [
      "Albanese Labor Government (term 2)", "2025-05-13", None),
     ("NSW", "New South Wales", "state", "alp", "Chris Minns", "lib", "Kellie Sloane",
      "Minns Labor Government", "2023-03-28", None),
-    ("VIC", "Victoria", "state", "lib", "Jess Wilson", "alp", None,
-     "Wilson Liberal–National Government", "2026-11-28",
-     "Elected 28 Nov 2026; use swearing-in date once known. Labor opposition leader TBC."),
+    ("VIC", "Victoria", "state", "lib", "Jess Wilson", "grn", "Ellen Sandell",
+     "Wilson Liberal–National Government", "2026-11-30",
+     "Sworn in 30 Nov 2026. The Greens became the official opposition after Labor's seat losses."),
     ("QLD", "Queensland", "state", "lnp", "David Crisafulli", "alp", "Steven Miles",
      "Crisafulli LNP Government", "2024-10-28", None),
     ("WA", "Western Australia", "state", "alp", "Roger Cook", "lib", "Basil Zempilas",
@@ -52,7 +52,7 @@ JURISDICTIONS = [
 EARLIER_TERMS = [
     ("FED", "alp", "Anthony Albanese", "Albanese Labor Government (term 1)", "2022-05-23", "2025-05-13"),
     ("FED", "lib", "Scott Morrison", "Morrison Coalition Government", "2019-05-29", "2022-05-23"),
-    ("VIC", "alp", "Ben Carroll", "Andrews–Allan–Carroll Labor Government (2022–26 term)", "2022-11-26", "2026-11-28"),
+    ("VIC", "alp", "Ben Carroll", "Andrews–Allan–Carroll Labor Government (2022–26 term)", "2022-11-26", "2026-11-30"),
 ]
 
 OUTLETS = [

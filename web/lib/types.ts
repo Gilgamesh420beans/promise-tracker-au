@@ -19,6 +19,7 @@ export interface Milestone { type: string; date: string; label: string | null }
 
 export interface PromiseSummary {
   in_government: boolean;
+  past_government?: string | null;   // label of the ended term the promise belongs to
   last_activity: string;
   inactive_days: number;
   id: string;
@@ -133,6 +134,7 @@ export interface PromiseDetail extends PromiseSummary {
   made_at_url: string | null;
   target_metric: string | null;
   target_value: number | null;
+  changes?: MajorChange[];
   status_history: { status: string; outcome: string | null; date: string; reason: string; approved_by: string; automatic: boolean }[];
   evidence: Evidence[];
   comparisons: Comparison[];
@@ -188,4 +190,17 @@ export interface Government {
   id: number; label: string; party: string; leader: string | null; start: string; end: string | null;
   current: boolean; promises: number; delivered_pct: number | null;
   promise_list: { id: string; title: string; status: string }[];
+}
+
+export interface Upcoming {
+  title: string; kind: "bill" | "change" | "plan"; stage: string | null; summary: string | null; url: string | null;
+  introduced_on: string | null; passed_on: string | null; starts_on: string | null; checked_on: string | null;
+  promise: { id: string; title: string } | null; passed: boolean;
+}
+
+export type ChangeRelation = "keeps" | "partly" | "breaks" | "not-promised";
+export interface MajorChange {
+  title: string; date: string | null; summary: string | null; url: string | null; checked_on: string | null;
+  relation: ChangeRelation; relation_label: string; government: string | null;
+  promise: { id: string; title: string; status: string | null } | null;
 }

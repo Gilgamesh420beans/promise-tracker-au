@@ -7,19 +7,22 @@ config/sources.toml if a field name differs.
 """
 from __future__ import annotations
 
+import os
+import datetime as dt
 import csv
 import io
 import json
 import re
 import zipfile
 from pathlib import Path
-from urllib.parse import urlencode, urljoin
+from urllib.parse import urlparse, urlencode, urljoin
 
 import feedparser
+import httpx
 from bs4 import BeautifulSoup
 
 from ..models import Independence, SourceKind
-from .base import (Batch, DonationRecord, Fetcher, InstrumentRecord, MetricRecord, PartyReturnRecord,
+from .base import (USER_AGENT, Batch, source_kind_for_url, DonationRecord, Fetcher, InstrumentRecord, MetricRecord, PartyReturnRecord,
                    PromiseRecord, SourceRecord, parse_date)
 
 ROOT = Path(__file__).resolve().parents[2]   # repository root, for CSVs kept in config/
@@ -152,6 +155,143 @@ class StateBillsHtml(Adapter):
                                               publisher=p.get("publisher"), published_at=date,
                                               text_for_matching=title))
         return b
+
+
+@register
+class UpcomingChanges(Adapter):
+    """Hand-checked list of bills before parliament and laws or changes that start soon.
+
+    One CSV (config path), columns: Jurisdiction, Kind (bill | change), Title, Stage, Introduced,
+    Passed, Starts, Summary, Source, Checked, Promise (optional promise ID it would deliver).
+    The automatic bill sources (aph_bills, state_bills) add to the same list as they are switched on.
+    """
+    name = "upcoming"
+    owns_types = ("bill", "change", "plan")
+
+    def run(self) -> Batch:
+        b = Batch(self.name)
+        path = ROOT / self.cfg["path"]
+        for row in csv.DictReader(io.StringIO(path.read_text(encoding="utf-8-sig"))):
+            title = (row.get("Title") or "").strip()
+            if not title:
+                continue
+            jur, kind = row["Jurisdiction"].strip().upper(), (row.get("Kind") or "bill").strip().lower()
+            url = (row.get("Source") or "").strip() or None
+            ext = "csv:" + re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")[:80]
+            g = lambda k: parse_date(row[k]) if (row.get(k) or "").strip() else None  # noqa: E731
+            b.instruments.append(InstrumentRecord(jur, kind, ext, title, url, stage=(row.get("Stage") or "").strip() or None,
+                                                  introduced_on=g("Introduced"), passed_on=g("Passed"),
+                                                  starts_on=g("Starts"), summary=(row.get("Summary") or "").strip() or None,
+                                                  checked_on=g("Checked"),
+                                                  promise_ref=(row.get("Promise") or "").strip() or None))
+            if url:
+                b.sources.append(SourceRecord(url=url, title=title, kind=SourceKind.LEGISLATION if kind == "bill" else SourceKind.NEWS,
+                                              independence=Independence.INDEPENDENT, jurisdiction=jur,
+                                              published_at=g("Introduced") or g("Passed"), text_for_matching=title))
+        return b
+
+
+RELATIONS = ("keeps", "partly", "breaks", "not-promised")
+
+
+@register
+class MajorChanges(Adapter):
+    """Hand-checked list of major decisions a government has made, promised or not.
+
+    One CSV (config path), columns: Jurisdiction, Date, Title, Summary, Relation (keeps | partly | breaks |
+    not-promised), Promise (source_ref such as qld-2024:no-new-stadium, optional), Source, Checked.
+    Relation describes the decision against the governing party's own election promises; "not-promised"
+    means no matching election promise was found, which the page says in those words.
+    """
+    name = "changes"
+    owns_types = ("decision",)
+
+    def run(self) -> Batch:
+        b = Batch(self.name)
+        for row in csv.DictReader(io.StringIO((ROOT / self.cfg["path"]).read_text(encoding="utf-8-sig"))):
+            title = (row.get("Title") or "").strip()
+            if not title:
+                continue
+            rel = (row.get("Relation") or "not-promised").strip().lower()
+            if rel not in RELATIONS:
+                raise ValueError(f"changes: unknown Relation {rel!r} for {title!r}")
+            jur, url, when = row["Jurisdiction"].strip().upper(), (row.get("Source") or "").strip() or None, parse_date(row["Date"])
+            ext = "csv:" + when.isoformat() + "-" + re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")[:70]
+            b.instruments.append(InstrumentRecord(jur, "decision", ext, title, url, passed_on=when,
+                                                  summary=(row.get("Summary") or "").strip() or None,
+                                                  checked_on=parse_date(row["Checked"]) if (row.get("Checked") or "").strip() else None,
+                                                  promise_ref=(row.get("Promise") or "").strip() or None, relation=rel))
+            if url:
+                b.sources.append(SourceRecord(url=url, title=title, kind=SourceKind.NEWS, independence=Independence.INDEPENDENT,
+                                              jurisdiction=jur, published_at=when, text_for_matching=title))
+        return b
+
+
+@register
+class RedditLeads(Adapter):
+    """Uses community subreddits only to FIND articles: it takes the outside link each post points to.
+
+    Nothing written on Reddit is stored or shown: no post text, comments, scores or usernames. A link is kept
+    only if it points to a site on the allow-list (news outlets, parliaments, government, courts, data
+    publishers). The article then goes through the same matching, reliability scoring and (when switched on)
+    AI reading as any other source, so a link found on Reddit is weighed exactly like one found anywhere else.
+    """
+    name = "reddit_leads"
+
+    def run(self) -> Batch:
+        b = Batch(self.name)
+        allowed = tuple(d.lower() for d in self.cfg.get("allowed_domains", []))
+        seen: set[str] = set()
+        token = self._token(b)
+        for sub in self.cfg.get("subreddits", []):
+            for title, link, when in self._posts(sub, token, b):
+                if not link or link in seen:
+                    continue
+                host = urlparse(link).netloc.lower().removeprefix("www.")
+                if not any(host == d or host.endswith("." + d) for d in allowed):
+                    continue   # self posts, images, videos, unknown sites: not leads
+                seen.add(link)
+                kind, ind = source_kind_for_url(link)
+                # the post title stands in until the article itself is read; it is used for matching only
+                b.sources.append(SourceRecord(url=link, title=title, kind=kind, independence=ind,
+                                              published_at=when, text_for_matching=title))
+        return b
+
+    def _token(self, b: Batch) -> str | None:
+        """Reddit's robots.txt turns away automated readers, so posts are read only through Reddit's own API,
+        with an app the site owner registers (REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET). Without it: skipped."""
+        cid, secret = os.environ.get("REDDIT_CLIENT_ID"), os.environ.get("REDDIT_CLIENT_SECRET")
+        if not (cid and secret):
+            b.errors.append("reddit_leads: skipped; REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET not set")
+            return None
+        if self.f.offline:
+            return "offline"
+        r = httpx.post("https://www.reddit.com/api/v1/access_token", auth=(cid, secret),
+                       data={"grant_type": "client_credentials"}, headers={"User-Agent": USER_AGENT}, timeout=30)
+        if r.status_code != 200:
+            b.errors.append(f"reddit_leads: sign-in refused ({r.status_code})")
+            return None
+        return r.json().get("access_token")
+
+    def _posts(self, sub: str, token: str | None, b: Batch):
+        if token is None:
+            return
+        if token == "offline":
+            raw = self.f.get(f"reddit:{sub}", fixture=f"reddit_{sub}.json", batch=b)
+        else:
+            r = httpx.get(f"https://oauth.reddit.com/r/{sub}/new", params={"limit": self.cfg.get("max", 50), "raw_json": 1},
+                          headers={"Authorization": f"Bearer {token}", "User-Agent": USER_AGENT}, timeout=30)
+            raw = r.text if r.status_code == 200 else None
+            if raw is None:
+                b.errors.append(f"reddit_leads: r/{sub} returned {r.status_code}")
+        if not raw:
+            return
+        for c in json.loads(raw).get("data", {}).get("children", []):
+            d = c.get("data", {})
+            if d.get("is_self") or d.get("over_18"):
+                continue
+            yield (d.get("title") or "").strip(), d.get("url_overridden_by_dest") or d.get("url"), \
+                dt.date.fromtimestamp(d["created_utc"]) if d.get("created_utc") else None
 
 
 # ------------------------------------------------------------- official data
@@ -290,8 +430,9 @@ class CommitmentsTable(Adapter):
                 status_src = (row.get(c.get("status_source", "StatusSource")) or "").strip() or None
                 status_date = (row.get(c.get("status_date", "StatusDate")) or "").strip()
                 row_made = (row.get(c.get("made_on", "MadeOn")) or "").strip()   # per-row date for historical lists
+                row_jur = (row.get(c.get("jurisdiction", "Jurisdiction")) or "").strip().upper()   # per-row override
                 b.promises.append(PromiseRecord(
-                    t["jurisdiction"], party, title[:300], parse_date(row_made) if row_made else made,
+                    row_jur or t["jurisdiction"], party, title[:300], parse_date(row_made) if row_made else made,
                     f"{t.get('id_prefix', 'list')}:{(row.get(c['id']) or i)}".strip(),
                     (row.get(c.get("source", "Source")) or "").strip() or t.get("source_page", loc),
                     (row.get(c["portfolio"]) or None), cost_v,
